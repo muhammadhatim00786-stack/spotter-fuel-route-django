@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spotter Fuel Route — Django API</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#06222b; color:#e6f2f2; }
+  header { padding:20px 16px 8px; max-width:980px; margin:0 auto; }
+  h1 { margin:0 0 4px; font-size:26px; }
+  header p { margin:0; color:#9fc3c9; }
+  main { max-width:980px; margin:0 auto; padding:12px 16px 32px; }
+  .card { background:#0b2f3a; border:1px solid #14505f; border-radius:12px; padding:14px; margin-bottom:12px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; }
+  .field { position:relative; flex:1 1 220px; }
+  input { width:100%; padding:11px 12px; border-radius:8px; border:1px solid #1d6a7d; background:#06222b; color:#fff; font-size:15px; }
+  .suggest { position:absolute; left:0; right:0; top:calc(100% + 4px); margin:0; padding:4px; list-style:none;
+             background:#0b2f3a; border:1px solid #1d6a7d; border-radius:8px; z-index:1000;
+             box-shadow:0 10px 24px rgba(0,0,0,.45); max-height:260px; overflow:auto; }
+  .suggest li { padding:9px 10px; border-radius:6px; cursor:pointer; font-size:15px; }
+  .suggest li:hover, .suggest li.active { background:#14505f; }
+  button { padding:11px 22px; border:0; border-radius:8px; background:#14b8a6; color:#04222b; font-weight:700; font-size:15px; cursor:pointer; }
+  button:disabled { opacity:.55; cursor:wait; }
+  #map { height:380px; border-radius:10px; overflow:hidden; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px; }
+  .stat { background:#06222b; border:1px solid #14505f; border-radius:8px; padding:10px; text-align:center; }
+  .stat b { font-size:19px; display:block; }
+  .stat span { color:#9fc3c9; font-size:12px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:7px 6px; border-bottom:1px solid #14505f; }
+  th { color:#9fc3c9; font-weight:600; }
+  .err { color:#fca5a5; }
+  .muted { color:#9fc3c9; font-size:13px; }
+.city-label{background:rgba(255,255,255,.85);border:1px solid #99f6e4;border-radius:999px;box-shadow:none;font-size:13px;font-weight:700;color:#0f172a;padding:1px 7px}.city-label:before{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Spotter Fuel Route</h1>
+  <p>Smart trucking fuel planner: US routes</p>
+</header>
+<main>
+  <div class="card">
+    <div class="row">
+      <div class="field">
+        <input id="start" aria-label="Start location" placeholder="From city" autocomplete="off">
+        <ul class="suggest" id="startSuggest" hidden></ul>
+      </div>
+      <div class="field">
+        <input id="finish" aria-label="Finish location" placeholder="To city" autocomplete="off">
+        <ul class="suggest" id="finishSuggest" hidden></ul>
+      </div>
+      <button id="go">Plan route</button>
+    </div>
+    <p class="muted" id="status"></p>
+  </div>
+  <div class="card"><div id="map"></div></div>
+  <div class="card stats" id="stats">
+    <div class="stat"><b id="sDist">–</b><span>miles</span></div>
+    <div class="stat"><b id="sStops">–</b><span>fuel stops</span></div>
+    <div class="stat"><b id="sCost">–</b><span>total fuel cost</span></div>
+    <div class="stat"><b id="sCalls">–</b><span>routing call</span></div>
+  </div>
+  <div class="card">
+    <h2 style="margin:0 0 4px;font-size:18px">Update fuel prices</h2>
+    <p class="muted" style="margin:0 0 10px">Upload the new price file and all stop prices update automatically. Protected by an upload key, so only your team can change prices.</p>
+    <div class="row">
+      <input type="file" id="priceFile" accept=".csv" aria-label="Price CSV file" style="flex:1 1 220px">
+      <input type="password" id="uploadToken" placeholder="Upload key" aria-label="Upload key" style="flex:1 1 160px">
+      <button id="uploadBtn" type="button">Upload prices</button>
+    </div>
+    <p class="muted" id="uploadStatus"></p>
+  </div>
+  <div class="card" id="stopsCard" hidden>
+    <table>
+      <thead><tr><th>#</th><th>Stop</th><th>Price</th><th>Mile</th><th>Gallons</th><th>Cost</th></tr></thead>
+      <tbody id="stopsBody"></tbody>
+    </table>
+    <p class="muted" id="note"></p>
+  </div>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const map = L.map('map', {zoomControl: false}).setView([39.5, -98.35], 5);
+L.control.zoom({position: 'bottomleft'}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution: '© OpenStreetMap'}).addTo(map);
+[['Los Angeles',34.05,-118.24],['San Francisco',37.77,-122.42],['Seattle',47.61,-122.33],['Las Vegas',36.17,-115.14],['Phoenix',33.45,-112.07],['Salt Lake City',40.76,-111.89],['Denver',39.74,-104.99],['Dallas',32.78,-96.80],['Houston',29.76,-95.37],['Kansas City',39.10,-94.58],['Chicago',41.88,-87.63],['Minneapolis',44.98,-93.27],['St. Louis',38.63,-90.20],['Nashville',36.16,-86.78],['Atlanta',33.75,-84.39],['Miami',25.76,-80.19],['New York',40.71,-74.01],['Washington',38.90,-77.04],['Boston',42.36,-71.06],['Detroit',42.33,-83.05]].forEach(([name,lat,lon]) => {
+  L.circleMarker([lat,lon], {radius:3, color:'#0f766e', weight:2, fillColor:'#14b8a6', fillOpacity:1})
+    .bindTooltip(name, {permanent:true, direction:'right', offset:[6,0], className:'city-label'}).addTo(map);
+});
+let layer = null;
+
+const $ = id => document.getElementById(id);
+async function plan() {
+  const btn = $('go'), status = $('status');
+  btn.disabled = true; status.textContent = 'Planning route…'; status.className = 'muted';
+  try {
+    const res = await fetch('/api/route/', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({start: $('start').value, finish: $('finish').value})});
+    const d = await res.json();
+    if (!res.ok) throw new Error(d.error || ('HTTP ' + res.status));
+    if (layer) map.removeLayer(layer);
+    layer = L.layerGroup().addTo(map);
+    const line = L.geoJSON(d.geometry, {style:{color:'#14b8a6', weight:4}}).addTo(layer);
+    L.marker([d.start.lat, d.start.lon]).addTo(layer);
+    L.marker([d.finish.lat, d.finish.lon]).addTo(layer);
+    d.fuelPlan.stops.forEach(st => L.circleMarker([st.lat, st.lon],
+      {radius:6, color:'#92400e', weight:2, fillColor:'#f59e0b', fillOpacity:1})
+      .bindPopup(st.name + '<br>' + st.city + ', ' + st.state + '<br>$' + st.pricePerGallon)
+      .addTo(layer));
+    map.fitBounds(line.getBounds(), {padding:[30,30]});
+    $('stats').hidden = false;
+    $('sDist').textContent = Math.round(d.distanceMiles).toLocaleString();
+    $('sStops').textContent = d.fuelPlan.stops.length;
+    $('sCost').textContent = '$' + d.fuelPlan.totalFuelCost.toFixed(2);
+    $('sCalls').textContent = d.routingMeta.osrmCalls;
+    $('stopsBody').innerHTML = d.fuelPlan.stops.map(st =>
+      '<tr><td>' + st.stopNumber + '</td><td>' + st.name + '<br><span class="muted">' +
+      st.city + ', ' + st.state + '</span></td><td>$' + st.pricePerGallon + '</td><td>' +
+      st.mileMarker + '</td><td>' + st.gallonsPurchased + '</td><td>$' + st.cost.toFixed(2) +
+      '</td></tr>').join('');
+    $('stopsCard').hidden = d.fuelPlan.stops.length === 0;
+    $('note').textContent = 'Checked ' + d.routingMeta.corridorStopsConsidered +
+      ' stops near the route · ' + d.fuelPlan.totalGallonsConsumed + ' gal consumed · ' +
+      d.fuelPlan.totalGallonsPurchased + ' gal purchased · response ' +
+      d.routingMeta.responseTimeMs + ' ms';
+    status.textContent = 'Done.'; status.className = 'muted';
+  } catch (e) {
+    status.textContent = e.message; status.className = 'err';
+  } finally { btn.disabled = false; }
+}
+$('go').addEventListener('click', plan);
+
+function attachSuggest(inputId, listId) {
+  const input = $(inputId), list = $(listId);
+  let timer = null, active = -1;
+  function hide() { list.hidden = true; active = -1; }
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    const q = input.value.trim();
+    if (q.length < 2) { hide(); return; }
+    timer = setTimeout(async () => {
+      try {
+        const res = await fetch('/api/places/?q=' + encodeURIComponent(q));
+        const d = await res.json();
+        list.innerHTML = '';
+        d.suggestions.forEach(sg => {
+          const li = document.createElement('li');
+          li.textContent = sg.label;
+          li.addEventListener('mousedown', ev => {
+            ev.preventDefault(); input.value = sg.label; hide();
+          });
+          list.appendChild(li);
+        });
+        list.hidden = d.suggestions.length === 0; active = -1;
+      } catch (e) { hide(); }
+    }, 200);
+  });
+  input.addEventListener('keydown', ev => {
+    const items = [...list.children];
+    if (list.hidden || !items.length) return;
+    if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+      ev.preventDefault();
+      active = ev.key === 'ArrowDown' ? Math.min(active + 1, items.length - 1)
+                                      : Math.max(active - 1, 0);
+      items.forEach((li, i) => li.classList.toggle('active', i === active));
+    } else if (ev.key === 'Enter' && active >= 0) {
+      ev.preventDefault(); input.value = items[active].textContent; hide();
+    } else if (ev.key === 'Escape') { hide(); }
+  });
+  input.addEventListener('blur', () => setTimeout(hide, 150));
+}
+attachSuggest('start', 'startSuggest');
+attachSuggest('finish', 'finishSuggest');
+
+$('uploadBtn').addEventListener('click', async () => {
+  const status = $('uploadStatus');
+  const file = $('priceFile').files[0];
+  if (!file) { status.textContent = 'Choose the price CSV file first.'; status.className = 'err'; return; }
+  const form = new FormData(); form.append('file', file);
+  status.textContent = 'Uploading prices…'; status.className = 'muted';
+  try {
+    const res = await fetch('/api/prices/upload/', {method:'POST',
+      headers:{'X-Upload-Token': $('uploadToken').value}, body: form});
+    const d = await res.json();
+    if (!res.ok) throw new Error(d.error || ('HTTP ' + res.status));
+    status.textContent = 'Done. ' + d.pricesUpdated + ' prices updated, ' +
+      d.pricesUnchanged + ' unchanged, ' + d.fuelStopsLoaded + ' stops loaded.';
+    status.className = 'muted';
+  } catch (e) { status.textContent = e.message; status.className = 'err'; }
+});
+
+</script>
+</body>
+</html>

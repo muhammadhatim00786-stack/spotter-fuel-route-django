@@ -1,0 +1,3801 @@
+city,state,lat,lon,source
+Abbeville,AL,31.57184,-85.25049,geonames
+Alabaster,AL,33.24428,-86.81638,geonames
+Altoona,AL,34.02621,-86.32609,geonames
+Andalusia,AL,31.30808,-86.48243,geonames
+Ashford,AL,31.18296,-85.23632,geonames
+Atmore,AL,31.02379,-87.49387,geonames
+Bessemer,AL,33.40178,-86.95444,geonames
+Birmingham,AL,33.52066,-86.80249,geonames
+Boaz,AL,34.20065,-86.16637,geonames
+Brent,AL,32.93735,-87.16472,geonames
+Brewton,AL,31.10518,-87.07219,geonames
+Brundidge,AL,31.72016,-85.81606,geonames
+Calera,AL,33.10290,-86.75360,geonames
+Centre,AL,34.15204,-85.67885,geonames
+Childersburg,AL,33.27817,-86.35498,geonames
+Clanton,AL,32.83874,-86.62943,geonames
+Cottondale,AL,31.20518,-85.38188,geonames
+Courtland,AL,34.66898,-87.30946,geonames
+Creola,AL,30.89185,-88.03972,geonames
+Cullman,AL,34.17482,-86.84361,geonames
+Cusseta,AL,32.78485,-85.30578,geonames
+Daleville,AL,31.31017,-85.71299,geonames
+Decatur,AL,34.60593,-86.98334,geonames
+Demopolis,AL,32.51764,-87.83640,geonames
+Dothan,AL,31.22323,-85.39049,geonames
+Eastaboga,AL,33.60594,-86.02136,geonames
+Enterprise,AL,31.31517,-85.85522,geonames
+Eutaw,AL,32.84059,-87.88762,geonames
+Evergreen,AL,31.43350,-86.95692,geonames
+Fackler,AL,34.79258,-85.90998,geonames
+Falkville,AL,34.36843,-86.90862,geonames
+Foley,AL,30.40659,-87.68360,geonames
+Fort Payne,AL,34.44425,-85.71969,geonames
+Gadsden,AL,34.01434,-86.00639,geonames
+Gordon,AL,31.14129,-85.09660,geonames
+Grand Bay,AL,30.47631,-88.34223,geonames
+Grove Hill,AL,31.70877,-87.77722,geonames
+Hamilton,AL,34.14232,-87.98864,geonames
+Hanceville,AL,34.06065,-86.76750,geonames
+Hartford,AL,31.10240,-85.69688,geonames
+Headland,AL,31.35128,-85.34216,geonames
+Heflin,AL,33.64899,-85.58746,geonames
+Hope Hull,AL,32.26986,-86.35719,geonames
+Huntsville,AL,34.73040,-86.58594,geonames
+Irvington,AL,34.63981,-86.92917,geonames
+Jackson,AL,31.50905,-87.89444,geonames
+Jasper,AL,33.83122,-87.27751,geonames
+Jemison,AL,32.95985,-86.74665,geonames
+Knoxville,AL,33.59177,-85.89719,geonames
+Lincoln,AL,33.61316,-86.11831,geonames
+Lineville,AL,33.31067,-85.75441,geonames
+Livingston,AL,32.58430,-88.18725,geonames
+Loxley,AL,30.61825,-87.75305,geonames
+Lynn,AL,34.04705,-87.54974,geonames
+Madison,AL,34.69926,-86.74833,geonames
+Maplesville,AL,32.78897,-86.87353,geonames
+Millbrook,AL,32.47986,-86.36192,geonames
+Mobile,AL,30.69436,-88.04305,geonames
+Monroeville,AL,31.52794,-87.32471,geonames
+Montgomery,AL,32.36681,-86.29997,geonames
+Moody,AL,33.59094,-86.49082,geonames
+Moulton,AL,34.48121,-87.29335,geonames
+Mount Vernon,AL,31.08518,-88.01333,geonames
+Northport,AL,33.22901,-87.57723,geonames
+Opelika,AL,32.64541,-85.37828,geonames
+Oxford,AL,33.61427,-85.83496,geonames
+Ozark,AL,31.45906,-85.64049,geonames
+Pelham,AL,33.28567,-86.80999,geonames
+Pell City,AL,33.58621,-86.28609,geonames
+Pennington,AL,32.20709,-88.05613,geonames
+Phenix City,AL,32.47098,-85.00077,geonames
+Prattville,AL,32.46402,-86.45970,geonames
+Robertsdale,AL,30.55380,-87.71193,geonames
+SAMSON,AL,31.11295,-86.04605,geonames
+Saraland,AL,30.82074,-88.07056,geonames
+Satsuma,AL,30.85324,-88.05611,geonames
+Scottsboro,AL,34.67231,-86.03415,geonames
+Selma,AL,32.40736,-87.02110,geonames
+Shorter,AL,32.39486,-85.91690,geonames
+Smiths Station,AL,32.54014,-85.09855,geonames
+Steele,AL,33.93982,-86.20164,geonames
+Sylacauga,AL,33.17317,-86.25164,geonames
+Theodore,AL,30.54769,-88.17528,geonames
+Thomasville,AL,31.91349,-87.73584,geonames
+Troy,AL,31.80877,-85.96995,geonames
+Tuscaloosa,AL,33.20984,-87.56917,geonames
+Tuscumbia,AL,34.73120,-87.70253,geonames
+Tuskegee,AL,32.42415,-85.69096,geonames
+Valley,AL,32.81874,-85.17939,geonames
+Vance,AL,33.17428,-87.23361,geonames
+Warrior,AL,33.81427,-86.80944,geonames
+Wetumpka,AL,32.54374,-86.21191,geonames
+Winfield,AL,33.92899,-87.81725,geonames
+Alma,AR,35.47787,-94.22188,geonames
+Arkadelphia,AR,34.12093,-93.05378,geonames
+Ashdown,AR,33.67429,-94.13131,geonames
+Atkins,AR,35.24647,-92.93656,geonames
+Bald Knob,AR,35.30981,-91.56791,geonames
+Batesville,AR,35.76980,-91.64097,geonames
+Beebe,AR,35.07064,-91.87959,geonames
+Benton,AR,34.56454,-92.58683,geonames
+Black Rock,AR,36.10840,-91.09735,geonames
+Blytheville,AR,35.92730,-89.91898,geonames
+Boles,AR,34.77955,-94.04910,geonames
+Brinkley,AR,34.88787,-91.19457,geonames
+Bryant,AR,34.59593,-92.48905,geonames
+Cabot,AR,34.97453,-92.01653,geonames
+Carlisle,AR,34.78315,-91.74652,geonames
+Cave City,AR,35.94174,-91.54847,geonames
+Clarksville,AR,35.47147,-93.46657,geonames
+Clinton,AR,35.59147,-92.46044,geonames
+Conway,AR,35.08870,-92.44210,geonames
+Corning,AR,36.40784,-90.57983,geonames
+Dumas,AR,33.88705,-91.49179,geonames
+Earle,AR,35.27509,-90.46677,geonames
+El Dorado,AR,33.20763,-92.66627,geonames
+Fayetteville,AR,36.06258,-94.15743,geonames
+Forrest City,AR,35.00815,-90.78983,geonames
+Fort Smith,AR,35.38592,-94.39855,geonames
+Gassville,AR,36.28312,-92.49405,geonames
+Greenbrier,AR,35.23397,-92.38765,geonames
+Gurdon,AR,33.92094,-93.15406,geonames
+Hardy,AR,36.31590,-91.48264,geonames
+Harrison,AR,36.22979,-93.10768,geonames
+Hazen,AR,34.78093,-91.58097,geonames
+Hensley,AR,34.50537,-92.20570,geonames
+Hot Springs National Park,AR,34.50370,-93.05518,geonames
+Huntsville,AR,36.08619,-93.74130,geonames
+Jacksonville,AR,34.86620,-92.11015,geonames
+Jonesboro,AR,35.84230,-90.70428,geonames
+Lake City,AR,35.81619,-90.43427,geonames
+Lake Village,AR,33.32873,-91.28178,geonames
+Little Rock,AR,34.74648,-92.28959,geonames
+Lonoke,AR,34.78398,-91.89986,geonames
+Lowell,AR,36.25535,-94.13076,geonames
+Magnolia,AR,33.26707,-93.23933,geonames
+Malvern,AR,34.36231,-92.81295,geonames
+Mansfield,AR,35.05954,-94.25271,geonames
+Marion,AR,35.21453,-90.19648,geonames
+Maumelle,AR,34.86676,-92.40432,geonames
+Morrilton,AR,35.15092,-92.74405,geonames
+Mulberry,AR,35.50064,-94.05159,geonames
+Newport,AR,35.60480,-91.28180,geonames
+North Little Rock,AR,34.76954,-92.26709,geonames
+Osceola,AR,35.70508,-89.96953,geonames
+Ozark,AR,35.48703,-93.82770,geonames
+Palestine,AR,34.97232,-90.90262,geonames
+Pine Bluff,AR,34.22843,-92.00320,geonames
+Pocahontas,AR,36.26146,-90.97123,geonames
+Portia,AR,36.08646,-91.06735,geonames
+Prescott,AR,33.80261,-93.38101,geonames
+Rogers,AR,36.33202,-94.11854,geonames
+Russellville,AR,35.27842,-93.13379,geonames
+Searcy,AR,35.25064,-91.73625,geonames
+Sheridan,AR,34.30704,-92.40127,geonames
+Springdale,AR,36.18674,-94.12881,geonames
+Stuttgart,AR,34.50037,-91.55263,geonames
+Texarkana,AR,33.44179,-94.03769,geonames
+Trumann,AR,35.67369,-90.50733,geonames
+Turrell,AR,35.37981,-90.25787,geonames
+Warren,AR,33.61261,-92.06458,geonames
+West Helena,AR,34.55066,-90.64177,geonames
+West Memphis,AR,35.14648,-90.18454,geonames
+Wheatley,AR,34.91287,-91.11012,geonames
+White Hall,AR,34.27399,-92.09098,geonames
+Widener,AR,35.02343,-90.68483,geonames
+Apache Junction,AZ,33.41505,-111.54958,geonames
+Ash Fork,AZ,35.22501,-112.48407,geonames
+Avondale,AZ,33.43560,-112.34960,geonames
+Bellemont,AZ,35.23807,-111.83350,geonames
+Benson,AZ,31.96786,-110.29452,geonames
+Bowie,AZ,32.32647,-109.48701,geonames
+Buckeye,AZ,33.37032,-112.58378,geonames
+Chandler,AZ,33.30616,-111.84125,geonames
+Claypool,AZ,33.41117,-110.84261,geonames
+Dewey,AZ,34.53003,-112.24127,geonames
+Ehrenberg,AZ,33.60419,-114.52523,geonames
+Eloy,AZ,32.75590,-111.55484,geonames
+Flagstaff,AZ,35.19807,-111.65127,geonames
+Gila Bend,AZ,32.94782,-112.71683,geonames
+Glendale,AZ,33.53865,-112.18599,geonames
+Globe,AZ,33.39422,-110.78650,geonames
+Holbrook,AZ,34.90225,-110.15818,geonames
+Joseph City,AZ,34.95586,-110.33401,geonames
+Kingman,AZ,35.18944,-114.05301,geonames
+Lake Havasu City,AZ,34.48390,-114.32245,geonames
+Litchfield Park,AZ,33.49337,-112.35794,geonames
+Littlefield,AZ,36.88720,-113.92969,geonames
+Lupton,AZ,35.35391,-109.05370,geonames
+Marana,AZ,32.43674,-111.22538,geonames
+Mayer,AZ,34.39781,-112.23627,geonames
+Mesa,AZ,33.42227,-111.82264,geonames
+Nogales,AZ,31.34038,-110.93425,geonames
+Page,AZ,36.91472,-111.45583,geonames
+Payson,AZ,34.23087,-111.32514,geonames
+Phoenix,AZ,33.44838,-112.07404,geonames
+Prescott,AZ,34.54002,-112.46850,geonames
+Quartzsite,AZ,33.66391,-114.22995,geonames
+Rio Rico,AZ,31.47148,-110.97648,geonames
+Safford,AZ,32.83395,-109.70758,geonames
+Salome,AZ,33.78114,-113.61465,geonames
+San Simon,AZ,32.26786,-109.22756,geonames
+Show Low,AZ,34.25421,-110.02983,geonames
+Sierra Vista,AZ,31.55454,-110.30369,geonames
+Springerville,AZ,34.13355,-109.28834,geonames
+Surprise,AZ,33.63059,-112.33322,geonames
+Tacna,AZ,32.69755,-113.95354,geonames
+Tolleson,AZ,33.45004,-112.25932,geonames
+Tonopah,AZ,33.49365,-112.93712,geonames
+Tucson,AZ,32.22174,-110.92648,geonames
+Wikieup,AZ,34.70335,-113.61132,geonames
+Willcox,AZ,32.25285,-109.83201,geonames
+Williams,AZ,35.24946,-112.19100,geonames
+Willow Beach,AZ,35.86978,-114.66007,nominatim
+Winslow,AZ,35.02419,-110.69736,geonames
+Wittmann,AZ,33.77642,-112.52850,geonames
+Yucca,AZ,34.87223,-114.14940,geonames
+Yuma,AZ,32.72532,-114.62440,geonames
+Brawley,CA,32.97866,-115.53027,geonames
+Calexico,CA,32.67895,-115.49888,geonames
+Coachella,CA,33.68030,-116.17389,geonames
+El Centro,CA,32.79200,-115.56305,geonames
+Jacumba,CA,32.61756,-116.18974,geonames
+Thermal,CA,33.64030,-116.13945,geonames
+Westmorland,CA,33.03727,-115.62138,geonames
+Alamosa,CO,37.46945,-105.87002,geonames
+Atwood,CO,40.54776,-103.26966,geonames
+Aurora,CO,39.72943,-104.83192,geonames
+Bennett,CO,39.75887,-104.42746,geonames
+Berthoud,CO,40.30832,-105.08109,geonames
+Brighton,CO,39.98526,-104.82053,geonames
+Brush,CO,40.25887,-103.62384,geonames
+Burlington,CO,39.30611,-102.26936,geonames
+Canon City,CO,38.44098,-105.24245,geonames
+Colorado City,CO,37.94529,-104.83526,geonames
+Colorado Springs,CO,38.83388,-104.82136,geonames
+Commerce City,CO,39.80832,-104.93387,geonames
+Cortez,CO,37.34888,-108.58593,geonames
+Craig,CO,40.51525,-107.54645,geonames
+Crook,CO,40.85888,-102.80103,geonames
+De Beque,CO,39.33442,-108.21508,geonames
+Denver,CO,39.73915,-104.98470,geonames
+Dumont,CO,39.76471,-105.60028,geonames
+Durango,CO,37.27528,-107.88007,geonames
+Eads,CO,38.48056,-102.78186,geonames
+Eaton,CO,40.53026,-104.71135,geonames
+Erie,CO,40.05026,-105.04998,geonames
+Evans,CO,40.37637,-104.69219,geonames
+Fort Collins,CO,40.58526,-105.08442,geonames
+Fort Morgan,CO,40.25026,-103.79995,geonames
+Fountain,CO,38.68222,-104.70081,geonames
+Fruita,CO,39.15887,-108.72899,geonames
+Golden,CO,39.75554,-105.22110,geonames
+Grand Junction,CO,39.06387,-108.55065,geonames
+Greeley,CO,40.42331,-104.70913,geonames
+Hudson,CO,40.07359,-104.64302,geonames
+Johnstown,CO,40.33693,-104.91220,geonames
+Keenesburg,CO,40.10832,-104.51996,geonames
+Kersey,CO,40.38748,-104.56163,geonames
+Kremmling,CO,40.05887,-106.38892,geonames
+Lamar,CO,38.08723,-102.62075,geonames
+Limon,CO,39.26388,-103.69217,geonames
+Longmont,CO,40.16721,-105.10193,geonames
+Mead,CO,40.23332,-104.99859,geonames
+Meeker,CO,40.03747,-107.91313,geonames
+Montrose,CO,38.47832,-107.87617,geonames
+Monument,CO,39.09166,-104.87276,geonames
+Palisade,CO,39.11026,-108.35092,geonames
+Parachute,CO,39.45192,-108.05285,geonames
+Pueblo,CO,38.25445,-104.60914,geonames
+Rifle,CO,39.53470,-107.78312,geonames
+Seibert,CO,39.29916,-102.86910,geonames
+Silt,CO,39.54859,-107.65617,geonames
+Sterling,CO,40.62554,-103.20771,geonames
+Towaoc,CO,37.20444,-108.72954,geonames
+Trinidad,CO,37.16946,-104.50054,geonames
+Walsenburg,CO,37.62418,-104.78026,geonames
+Watkins,CO,39.74526,-104.60747,geonames
+Wellington,CO,40.70387,-105.00859,geonames
+Wheat Ridge,CO,39.76610,-105.07721,geonames
+Wiggins,CO,40.23054,-104.07273,geonames
+Windsor,CO,40.47748,-104.90136,geonames
+Wray,CO,40.07582,-102.22325,geonames
+Yuma,CO,40.12221,-102.72521,geonames
+Branford,CT,41.27954,-72.81510,geonames
+Bridgeport,CT,41.17923,-73.18945,geonames
+Danbury,CT,41.39482,-73.45401,geonames
+Darien,CT,41.07871,-73.46929,geonames
+East Granby,CT,41.94121,-72.72732,geonames
+East Lyme,CT,41.36899,-72.21758,geonames
+East Windsor,CT,41.91232,-72.54509,geonames
+Hartford,CT,41.76371,-72.68509,geonames
+Madison,CT,41.27954,-72.59843,geonames
+Milford,CT,41.22232,-73.05650,geonames
+Milldale,CT,41.56593,-72.89177,geonames
+New Haven,CT,41.30815,-72.92816,geonames
+North Haven,CT,41.39093,-72.85954,geonames
+North Stonington,CT,41.44093,-71.88118,geonames
+Plainfield,CT,41.67649,-71.91507,geonames
+South Windsor,CT,41.82371,-72.62120,geonames
+Waterbury,CT,41.55815,-73.05150,geonames
+West Haven,CT,41.27065,-72.94705,geonames
+Willington,CT,41.48593,-72.35536,geonames
+Bridgeville,DE,38.74261,-75.60437,geonames
+Felton,DE,39.00845,-75.57798,geonames
+Greenwood,DE,38.80706,-75.59132,geonames
+Laurel,DE,38.55650,-75.57131,geonames
+Middletown,DE,39.44956,-75.71632,geonames
+New Castle,DE,39.65948,-75.56359,geonames
+Newark,DE,39.68372,-75.74966,geonames
+Seaford,DE,38.64123,-75.61104,geonames
+Baker,FL,30.16604,-85.68576,geonames
+Bartow,FL,27.89641,-81.84314,geonames
+Blountstown,FL,30.44379,-85.04744,geonames
+Bonita Springs,FL,26.33981,-81.77870,geonames
+Boynton Beach,FL,26.52535,-80.06643,geonames
+Bradenton,FL,27.49893,-82.57482,geonames
+Branford,FL,29.95912,-82.92818,geonames
+Brooksville,FL,28.55554,-82.38991,geonames
+Bushnell,FL,28.66499,-82.11286,geonames
+Callahan,FL,30.56218,-81.83066,geonames
+Chiefland,FL,29.47496,-82.85984,geonames
+Clearwater,FL,27.96585,-82.80010,geonames
+Cocoa,FL,28.38612,-80.74200,geonames
+Cottondale,FL,30.79714,-85.37660,geonames
+Dade City,FL,28.36472,-82.19592,geonames
+Davenport,FL,28.16140,-81.60174,geonames
+Defuniak Springs,FL,30.72102,-86.11522,geonames
+Ellenton,FL,27.52171,-82.52760,geonames
+Fort Lauderdale,FL,26.12231,-80.14338,geonames
+Fort Myers,FL,26.62168,-81.84059,geonames
+Fort Pierce,FL,27.44671,-80.32561,geonames
+Gainesville,FL,29.65163,-82.32483,geonames
+Grand Ridge,FL,30.71291,-85.02328,geonames
+Haines City,FL,28.11450,-81.62009,geonames
+Hastings,FL,29.71802,-81.50813,geonames
+Hawthorne,FL,29.59191,-82.08732,geonames
+Hialeah,FL,25.85760,-80.27811,geonames
+Homestead,FL,25.46872,-80.47756,geonames
+Hosford,FL,30.38705,-84.79943,geonames
+Hudson,FL,28.36445,-82.69343,geonames
+Immokalee,FL,26.41869,-81.41730,geonames
+Jacksonville,FL,30.33218,-81.65565,geonames
+Jasper,FL,30.51827,-82.94819,geonames
+Jennings,FL,30.60410,-83.09792,geonames
+Jupiter,FL,26.93422,-80.09421,geonames
+Kissimmee,FL,28.30468,-81.41667,geonames
+Labelle,FL,26.76173,-81.43841,geonames
+Lake Butler,FL,28.50167,-81.54091,geonames
+Lake City,FL,30.18968,-82.63929,geonames
+Lake Panasoffkee,FL,28.77700,-82.12000,geonames
+Lake Placid,FL,27.29834,-81.37124,geonames
+Lake Wales,FL,27.90141,-81.58591,geonames
+Lakeland,FL,28.03947,-81.94980,geonames
+Lamont,FL,30.37715,-83.81294,geonames
+Land O Lakes,FL,28.21890,-82.45759,geonames
+Lawtey,FL,30.04413,-82.07177,geonames
+Lecanto,FL,28.85165,-82.48760,geonames
+Lee,FL,30.41996,-83.30113,geonames
+Leesburg,FL,28.81082,-81.87786,geonames
+Live Oak,FL,30.29495,-82.98402,geonames
+Macclenny,FL,30.28218,-82.12206,geonames
+Madison,FL,30.46938,-83.41293,geonames
+Marathon,FL,24.71375,-81.09035,geonames
+Marianna,FL,30.77436,-85.22687,geonames
+Mascotte,FL,28.57833,-81.88675,geonames
+Miami,FL,25.77427,-80.19366,geonames
+Middleburg,FL,30.06885,-81.86038,geonames
+Midway,FL,30.49548,-84.45435,geonames
+Milton,FL,30.63241,-87.03969,geonames
+Mims,FL,28.66527,-80.84478,geonames
+Moore Haven,FL,26.83312,-81.09312,geonames
+Nokomis,FL,27.11922,-82.44426,geonames
+North Fort Myers,FL,26.66729,-81.88009,geonames
+Ocala,FL,29.18720,-82.14009,geonames
+Okeechobee,FL,27.24393,-80.82978,geonames
+Opa Locka,FL,25.90232,-80.25033,geonames
+Orlando,FL,28.53834,-81.37924,geonames
+Ormond Beach,FL,29.28581,-81.05589,geonames
+Palatka,FL,29.64858,-81.63758,geonames
+Palm Bay,FL,28.03446,-80.58866,geonames
+Palmetto,FL,27.52143,-82.57232,geonames
+Panama City,FL,30.15946,-85.65983,geonames
+Pensacola,FL,30.42131,-87.21691,geonames
+Perry,FL,30.11766,-83.58274,geonames
+Pierson,FL,29.23942,-81.46563,geonames
+Plant City,FL,28.01888,-82.11469,geonames
+Polk City,FL,28.18251,-81.82397,geonames
+Pompano Beach,FL,26.23786,-80.12477,geonames
+Punta Gorda,FL,26.92978,-82.04537,geonames
+Reddick,FL,29.36664,-82.19732,geonames
+Saint Augustine,FL,29.89469,-81.31452,geonames
+Saint Johns,FL,30.08150,-81.54774,geonames
+San Antonio,FL,28.33611,-82.27453,geonames
+Sebring,FL,27.49559,-81.44091,geonames
+Seffner,FL,27.98363,-82.27565,geonames
+South Bay,FL,26.66396,-80.71617,geonames
+Summerfield,FL,29.00859,-82.03481,geonames
+Tallahassee,FL,30.43826,-84.28073,geonames
+Tampa,FL,27.94752,-82.45843,geonames
+Vero Beach,FL,27.63864,-80.39727,geonames
+Waldo,FL,29.78969,-82.16732,geonames
+Webster,FL,28.60999,-82.05508,geonames
+West Palm Beach,FL,26.71534,-80.05337,geonames
+Wildwood,FL,28.86542,-82.04058,geonames
+Winter Garden,FL,28.56528,-81.58618,geonames
+Youngstown,FL,30.36436,-85.43826,geonames
+Yulee,FL,30.63190,-81.60649,geonames
+Zellwood,FL,28.73111,-81.60118,geonames
+Acworth,GA,34.06635,-84.67837,geonames
+Adairsville,GA,34.36870,-84.93411,geonames
+Adel,GA,31.13727,-83.42408,geonames
+Albany,GA,31.57851,-84.15574,geonames
+Alma,GA,31.53937,-82.46236,geonames
+Alpharetta,GA,34.07538,-84.29409,geonames
+Americus,GA,32.07239,-84.23269,geonames
+Athens,GA,33.96095,-83.37794,geonames
+Atlanta,GA,33.74900,-84.38798,geonames
+Attapulgus,GA,30.74932,-84.48568,geonames
+Augusta,GA,33.47097,-81.97484,geonames
+Bainbridge,GA,30.90380,-84.57547,geonames
+Baxley,GA,31.77825,-82.34846,geonames
+Bethlehem,GA,33.93206,-83.71378,geonames
+Blackshear,GA,31.30605,-82.24207,geonames
+Bloomingdale,GA,32.13242,-81.29900,geonames
+Blythe,GA,33.29264,-82.20151,geonames
+Braselton,GA,34.10927,-83.76267,geonames
+Bremen,GA,33.72122,-85.14550,geonames
+Brunswick,GA,31.15013,-81.49147,geonames
+Buena Vista,GA,32.31904,-84.51714,geonames
+Byron,GA,32.65376,-83.75963,geonames
+Cairo,GA,30.87751,-84.20214,geonames
+Calhoun,GA,34.50259,-84.95105,geonames
+Camilla,GA,31.23129,-84.21046,geonames
+Carnesville,GA,34.36983,-83.23516,geonames
+Cartersville,GA,34.16533,-84.80231,geonames
+Chatsworth,GA,34.76591,-84.76994,geonames
+Clarkesville,GA,34.61260,-83.52489,geonames
+Columbus,GA,32.46098,-84.98771,geonames
+Commerce,GA,34.20400,-83.45711,geonames
+Conley,GA,33.64483,-84.32576,geonames
+Cordele,GA,31.96351,-83.78239,geonames
+Crawfordville,GA,33.55402,-82.89598,geonames
+Cusseta,GA,32.30543,-84.77270,geonames
+Cuthbert,GA,31.77127,-84.78937,geonames
+Dacula,GA,33.98872,-83.89796,geonames
+Dalton,GA,34.76980,-84.97022,geonames
+Darien,GA,31.37023,-81.43399,geonames
+Dawson,GA,31.77382,-84.44800,geonames
+Dawsonville,GA,34.42121,-84.11908,geonames
+Donalsonville,GA,31.04046,-84.87909,geonames
+Douglas,GA,31.50881,-82.84987,geonames
+Dublin,GA,32.54044,-82.90375,geonames
+Dudley,GA,32.54239,-83.07043,geonames
+East Dublin,GA,32.54822,-82.87181,geonames
+Eatonton,GA,33.32680,-83.38850,geonames
+Elberton,GA,34.11159,-82.86863,geonames
+Ellabell,GA,32.12354,-81.48567,geonames
+Ellenwood,GA,33.61011,-84.28798,geonames
+Emerson,GA,34.12704,-84.75549,geonames
+Fairburn,GA,33.56706,-84.58104,geonames
+Folkston,GA,30.83095,-82.01131,geonames
+Forest Park,GA,33.62205,-84.36909,geonames
+Forsyth,GA,33.03430,-83.93824,geonames
+Fort Valley,GA,32.55376,-83.88741,geonames
+Fortson,GA,32.60708,-84.93715,geonames
+Gainesville,GA,34.29788,-83.82407,geonames
+Gordon,GA,32.88209,-83.33238,geonames
+Greensboro,GA,33.57568,-83.18238,geonames
+Griffin,GA,33.24678,-84.26409,geonames
+Grovetown,GA,33.45042,-82.19818,geonames
+Guyton,GA,32.33630,-81.39150,geonames
+Hahira,GA,30.99131,-83.37266,geonames
+Hampton,GA,33.38706,-84.28298,geonames
+Harlem,GA,33.41458,-82.31262,geonames
+Hawkinsville,GA,32.28377,-83.47212,geonames
+Hazlehurst,GA,31.86963,-82.59430,geonames
+Hephzibah,GA,33.31403,-82.09679,geonames
+Hogansville,GA,33.17318,-84.91494,geonames
+Homerville,GA,31.03660,-82.74708,geonames
+Jackson,GA,33.29457,-83.96602,geonames
+Jasper,GA,34.46787,-84.42909,geonames
+Jefferson,GA,34.11705,-83.57239,geonames
+Jeffersonville,GA,32.68765,-83.34656,geonames
+Jesup,GA,31.60785,-81.88634,geonames
+Kingsland,GA,30.79996,-81.68983,geonames
+Lagrange,GA,33.03929,-85.03133,geonames
+Lake Park,GA,30.68215,-83.17959,geonames
+Leesburg,GA,31.73212,-84.17074,geonames
+Lithia Springs,GA,33.79400,-84.66049,geonames
+Lithonia,GA,33.71233,-84.10519,geonames
+Louisville,GA,33.00154,-82.41124,geonames
+Lula,GA,34.38760,-83.66629,geonames
+Lumber City,GA,31.92935,-82.67958,geonames
+Macon,GA,32.84069,-83.63240,geonames
+Madison,GA,33.59568,-83.46794,geonames
+Marietta,GA,33.95260,-84.54993,geonames
+Mcdonough,GA,33.44734,-84.14686,geonames
+Metter,GA,32.39712,-82.06012,geonames
+Midland,GA,32.57486,-84.82715,geonames
+Midway,GA,31.80577,-81.43066,geonames
+Millen,GA,32.80405,-81.94928,geonames
+Monroe,GA,33.79484,-83.71323,geonames
+Moultrie,GA,31.17991,-83.78906,geonames
+Newnan,GA,33.38067,-84.79966,geonames
+Ocilla,GA,31.59447,-83.25130,geonames
+Palmetto,GA,33.51789,-84.66965,geonames
+Pelham,GA,31.12802,-84.15304,geonames
+Perry,GA,32.45821,-83.73157,geonames
+Pinehurst,GA,32.19600,-83.76295,geonames
+Pooler,GA,32.11548,-81.24706,geonames
+Port Wentworth,GA,32.14909,-81.16317,geonames
+Pulaski,GA,32.39018,-81.95678,geonames
+Rabun Gap,GA,34.96049,-83.39318,geonames
+Register,GA,32.36712,-81.88400,geonames
+Resaca,GA,34.58036,-84.94328,geonames
+Richland,GA,32.08793,-84.66742,geonames
+Richmond Hill,GA,31.93827,-81.30344,geonames
+Rincon,GA,32.29603,-81.23539,geonames
+Ringgold,GA,34.91591,-85.10912,geonames
+Rising Fawn,GA,34.76008,-85.53108,geonames
+Rockmart,GA,34.00260,-85.04161,geonames
+Rome,GA,34.25704,-85.16467,geonames
+Saint Marys,GA,30.73051,-81.54649,geonames
+Savannah,GA,32.08354,-81.09983,geonames
+Soperton,GA,32.37712,-82.59236,geonames
+Statesboro,GA,32.44879,-81.78317,geonames
+Stone Mountain,GA,33.80816,-84.17020,geonames
+Surrency,GA,31.72381,-82.19790,geonames
+Sycamore,GA,31.67435,-83.63739,geonames
+Sylvania,GA,32.75044,-81.63678,geonames
+Tallapoosa,GA,33.74455,-85.28801,geonames
+Taylorsville,GA,34.08621,-84.98744,geonames
+Temple,GA,33.73705,-85.03244,geonames
+Tennille,GA,32.93599,-82.81153,geonames
+Thomasville,GA,30.83658,-83.97878,geonames
+Thomson,GA,33.47069,-82.50457,geonames
+Tifton,GA,31.45046,-83.50850,geonames
+Twin City,GA,32.58294,-82.15512,geonames
+Union Point,GA,33.61568,-83.07460,geonames
+Valdosta,GA,30.83334,-83.28032,geonames
+Vidalia,GA,32.21769,-82.41346,geonames
+Vienna,GA,32.09156,-83.79545,geonames
+Villa Rica,GA,33.73205,-84.91911,geonames
+Waco,GA,33.70288,-85.18328,geonames
+Wadley,GA,32.86682,-82.40402,geonames
+Warrenton,GA,33.40708,-82.66208,geonames
+Waycross,GA,31.21368,-82.35570,geonames
+Waynesboro,GA,33.08987,-82.01567,geonames
+West Point,GA,32.87791,-85.18327,geonames
+Whitesburg,GA,33.49400,-84.91383,geonames
+Wildwood,GA,34.96341,-85.41107,geonames
+Willacoochee,GA,31.34076,-83.04598,geonames
+Woodbine,GA,30.96396,-81.72416,geonames
+Wrens,GA,33.20765,-82.39179,geonames
+Wrightsville,GA,32.72933,-82.71986,geonames
+Zebulon,GA,33.10235,-84.34270,geonames
+Ainsworth,IA,41.28891,-91.55238,geonames
+Algona,IA,43.06997,-94.23302,geonames
+Altoona,IA,41.64416,-93.46466,geonames
+Ames,IA,42.03471,-93.61994,geonames
+Anamosa,IA,42.10834,-91.28516,geonames
+Ankeny,IA,41.72971,-93.60577,geonames
+Atalissa,IA,41.57114,-91.16599,geonames
+Audubon,IA,41.71804,-94.93249,geonames
+Avoca,IA,41.47666,-95.33805,geonames
+Batavia,IA,40.99418,-92.16740,geonames
+Bettendorf,IA,41.52448,-90.51569,geonames
+Bevington,IA,41.36055,-93.79078,geonames
+Bondurant,IA,41.70054,-93.46216,geonames
+Brooklyn,IA,41.73361,-92.44546,geonames
+Calmar,IA,43.18358,-91.86405,geonames
+Carroll,IA,42.06582,-94.86693,geonames
+Cedar Falls,IA,42.52776,-92.44547,geonames
+Cedar Rapids,IA,42.00833,-91.64407,geonames
+Center Point,IA,42.19083,-91.78518,geonames
+Centerville,IA,42.09276,-93.93551,geonames
+Chariton,IA,41.01389,-93.30660,geonames
+Charles City,IA,43.06636,-92.67241,geonames
+Clarence,IA,41.88891,-91.05654,geonames
+Clear Lake,IA,43.13802,-93.37937,geonames
+Clinton,IA,41.84447,-90.18874,geonames
+Clive,IA,41.60304,-93.72411,geonames
+Colfax,IA,41.67777,-93.24520,geonames
+Coralville,IA,41.67640,-91.58045,geonames
+Correctionville,IA,42.47499,-95.78557,geonames
+Council Bluffs,IA,41.26194,-95.86083,geonames
+Cresco,IA,43.38136,-92.11405,geonames
+Creston,IA,41.05860,-94.36135,geonames
+Davenport,IA,41.52364,-90.57764,geonames
+De Soto,IA,41.53166,-94.00967,geonames
+De Witt,IA,41.82336,-90.53819,geonames
+Decorah,IA,43.30331,-91.78571,geonames
+Delaware,IA,42.47527,-91.34542,geonames
+Denison,IA,42.01777,-95.35528,geonames
+Denver,IA,42.67137,-92.33740,geonames
+Des Moines,IA,41.60054,-93.60911,geonames
+Dows,IA,42.65664,-93.50104,geonames
+Dubuque,IA,42.50056,-90.66457,geonames
+Duncombe,IA,42.47053,-93.99356,geonames
+Early,IA,42.46137,-95.15194,geonames
+Eddyville,IA,41.15650,-92.63739,geonames
+Ellsworth,IA,42.31276,-93.57882,geonames
+Emmetsburg,IA,43.11274,-94.68304,geonames
+Estherville,IA,43.40163,-94.83276,geonames
+Evansdale,IA,42.46915,-92.28102,geonames
+Floyd,IA,43.12775,-92.73630,geonames
+Forest City,IA,43.26246,-93.63716,geonames
+Fort Dodge,IA,42.49747,-94.16802,geonames
+Fort Madison,IA,40.62976,-91.31515,geonames
+Garner,IA,43.10246,-93.60188,geonames
+Greene,IA,42.89581,-92.80242,geonames
+Grinnell,IA,41.74305,-92.72241,geonames
+Guttenberg,IA,42.78582,-91.09957,geonames
+Hampton,IA,42.74192,-93.20242,geonames
+Hinton,IA,42.62777,-96.29169,geonames
+Holland,IA,42.39887,-92.80048,geonames
+Holstein,IA,42.48915,-95.54500,geonames
+Huxley,IA,41.89527,-93.60077,geonames
+Independence,IA,42.46860,-91.88934,geonames
+Iowa City,IA,41.66113,-91.53017,geonames
+Iowa Falls,IA,42.52248,-93.25131,geonames
+Janesville,IA,42.64609,-92.46296,geonames
+Jefferson,IA,42.01526,-94.37747,geonames
+Latimer,IA,42.76331,-93.36826,geonames
+Le Mars,IA,42.79416,-96.16558,geonames
+Lime Springs,IA,43.44886,-92.28073,geonames
+Manchester,IA,42.48415,-91.45543,geonames
+Manning,IA,41.90915,-95.06499,geonames
+Manson,IA,42.52914,-94.53414,geonames
+Maquoketa,IA,42.06891,-90.66569,geonames
+Marcus,IA,42.82582,-95.80751,geonames
+Marion,IA,42.03417,-91.59768,geonames
+Marshalltown,IA,42.04943,-92.90798,geonames
+Mason City,IA,43.15357,-93.20104,geonames
+Mediapolis,IA,41.00809,-91.16404,geonames
+Milford,IA,43.32469,-95.15000,geonames
+Minden,IA,41.46694,-95.54278,geonames
+Missouri Valley,IA,41.55638,-95.88779,geonames
+Monona,IA,43.05165,-91.38930,geonames
+Monroe,IA,41.52221,-93.10187,geonames
+Monticello,IA,42.23834,-91.18709,geonames
+Mount Ayr,IA,40.71471,-94.23523,geonames
+Mount Pleasant,IA,40.96364,-91.55794,geonames
+Muscatine,IA,41.42447,-91.04321,geonames
+Neola,IA,41.44888,-95.61556,geonames
+Nevada,IA,42.02277,-93.45243,geonames
+New Hampton,IA,43.05914,-92.31768,geonames
+New Virginia,IA,41.18222,-93.72883,geonames
+Newton,IA,41.69971,-93.04798,geonames
+North Liberty,IA,41.74918,-91.59795,geonames
+Northwood,IA,43.44412,-93.22104,geonames
+Odebolt,IA,42.31221,-95.25055,geonames
+Oelwein,IA,42.67332,-91.91350,geonames
+Onawa,IA,42.02665,-96.09724,geonames
+Osceola,IA,41.03389,-93.76550,geonames
+Ottumwa,IA,41.02001,-92.41130,geonames
+Pacific Junction,IA,41.01861,-95.79917,geonames
+Parkersburg,IA,42.57748,-92.78686,geonames
+Pella,IA,41.40805,-92.91631,geonames
+Peosta,IA,42.45056,-90.85041,geonames
+Percival,IA,40.74889,-95.81361,geonames
+Perry,IA,41.83860,-94.10718,geonames
+Polk City,IA,41.77138,-93.71300,geonames
+Postville,IA,43.08470,-91.56820,geonames
+Red Oak,IA,41.00972,-95.22555,geonames
+Riverside,IA,41.47974,-91.58128,geonames
+Rock Rapids,IA,43.42719,-96.17586,geonames
+Rockwell City,IA,42.39526,-94.63387,geonames
+Sheffield,IA,42.89330,-93.21520,geonames
+Shelby,IA,41.51610,-95.45028,geonames
+Sheldon,IA,43.18109,-95.85613,geonames
+Sibley,IA,43.39914,-95.75196,geonames
+Sigourney,IA,41.33334,-92.20463,geonames
+Sioux Center,IA,43.07971,-96.17558,geonames
+Sioux City,IA,42.49999,-96.40031,geonames
+Sloan,IA,42.23277,-96.22808,geonames
+Spencer,IA,43.14136,-95.14444,geonames
+Spirit Lake,IA,43.42218,-95.10222,geonames
+Storm Lake,IA,42.64109,-95.20972,geonames
+Story City,IA,42.18721,-93.59577,geonames
+Stuart,IA,41.50332,-94.31857,geonames
+Tama,IA,41.96666,-92.57686,geonames
+Tiffin,IA,41.70585,-91.66295,geonames
+Tipton,IA,41.76974,-91.12793,geonames
+Toledo,IA,41.99555,-92.57686,geonames
+Underwood,IA,41.38694,-95.67667,geonames
+Urbana,IA,42.22416,-91.87434,geonames
+Urbandale,IA,41.62666,-93.71217,geonames
+Vinton,IA,42.16861,-92.02351,geonames
+Walcott,IA,41.58475,-90.77209,geonames
+Walnut,IA,41.47749,-95.22194,geonames
+Wapello,IA,41.18142,-91.18543,geonames
+Washington,IA,41.29918,-91.69294,geonames
+Waterloo,IA,42.49276,-92.34296,geonames
+Webster City,IA,42.46942,-93.81605,geonames
+Welton,IA,41.90808,-90.59541,geonames
+West Burlington,IA,40.82504,-91.15654,geonames
+West Liberty,IA,41.57002,-91.26377,geonames
+Wever,IA,40.71060,-91.23098,geonames
+Williams,IA,42.48831,-93.54493,geonames
+Williamsburg,IA,41.66112,-92.00907,geonames
+American Falls,ID,42.78602,-112.85444,geonames
+Blackfoot,ID,43.19047,-112.34498,geonames
+Bliss,ID,42.92685,-114.94951,geonames
+Boise,ID,43.61350,-116.20345,geonames
+Bonners Ferry,ID,48.69133,-116.31631,geonames
+Caldwell,ID,43.66294,-116.68736,geonames
+Council,ID,44.72989,-116.43820,geonames
+Downey,ID,42.42853,-112.12441,geonames
+Dubois,ID,44.17630,-112.23082,geonames
+Eden,ID,42.60575,-114.21086,geonames
+Fort Hall,ID,43.03325,-112.43831,geonames
+Franklin,ID,42.01354,-111.80717,geonames
+Fruitland,ID,44.00766,-116.91655,geonames
+Grangeville,ID,45.92655,-116.12237,geonames
+Heyburn,ID,42.55852,-113.76390,geonames
+Idaho Falls,ID,43.46658,-112.03414,geonames
+Jerome,ID,42.72407,-114.51865,geonames
+Lewiston,ID,46.41655,-117.01766,geonames
+Malad City,ID,42.19159,-112.25080,geonames
+Marsing,ID,43.54544,-116.81320,geonames
+Mccammon,ID,42.65047,-112.19302,geonames
+Montpelier,ID,42.32215,-111.29770,geonames
+Mountain Home,ID,43.13295,-115.69120,geonames
+Nampa,ID,43.54072,-116.56346,geonames
+Pocatello,ID,42.87130,-112.44553,geonames
+Post Falls,ID,47.71796,-116.95159,geonames
+Twin Falls,ID,42.56297,-114.46087,geonames
+Wilder,ID,43.67655,-116.91182,geonames
+Addison,IL,41.93170,-87.98896,geonames
+Alsip,IL,41.66892,-87.73866,geonames
+Altamont,IL,39.06199,-88.74811,geonames
+Annawan,IL,41.39726,-89.90455,geonames
+Atkinson,IL,41.42087,-90.01511,geonames
+Atlanta,IL,40.25948,-89.23342,geonames
+Barry,IL,39.69421,-91.03902,geonames
+Batavia,IL,41.85003,-88.31257,geonames
+Bedford Park,IL,41.76281,-87.80006,geonames
+Bellwood,IL,41.88142,-87.88312,geonames
+Belvidere,IL,42.26391,-88.84427,geonames
+Bensenville,IL,41.95503,-87.94007,geonames
+Benton,IL,37.99672,-88.92007,geonames
+Berwyn,IL,41.85059,-87.79367,geonames
+Bloomingdale,IL,41.95753,-88.08090,geonames
+Bloomington,IL,40.48420,-88.99369,geonames
+Bolingbrook,IL,41.69864,-88.06840,geonames
+Bourbonnais,IL,41.15376,-87.88754,geonames
+Bridgeview,IL,41.75003,-87.80422,geonames
+Brighton,IL,39.03977,-90.14066,geonames
+Burbank,IL,41.73392,-87.77950,geonames
+Carol Stream,IL,41.91253,-88.13479,geonames
+Carrollton,IL,39.30227,-90.40706,geonames
+Casey,IL,39.29920,-87.99253,geonames
+Champaign,IL,40.11642,-88.24338,geonames
+Channahon,IL,41.42948,-88.22867,geonames
+Cherry Valley,IL,42.23474,-88.94899,geonames
+Chicago,IL,41.85003,-87.65005,geonames
+Chicago Heights,IL,41.50615,-87.63560,geonames
+Cicero,IL,41.84559,-87.75394,geonames
+Crest Hill,IL,41.55475,-88.09867,geonames
+Crete,IL,41.44448,-87.63143,geonames
+Crystal Lake,IL,42.24113,-88.31620,geonames
+Decatur,IL,39.84031,-88.95480,geonames
+Dekalb,IL,41.92947,-88.75036,geonames
+Des Plaines,IL,42.03336,-87.88340,geonames
+Divernon,IL,39.56561,-89.65732,geonames
+Dixon,IL,41.83892,-89.47955,geonames
+Downs,IL,40.39698,-88.87063,geonames
+Dundee,IL,42.09808,-88.28286,geonames
+Dwight,IL,41.09448,-88.42506,geonames
+East Saint Louis,IL,38.62450,-90.15094,geonames
+Edwards,IL,40.74587,-89.74427,geonames
+Effingham,IL,39.12004,-88.54338,geonames
+El Paso,IL,40.73920,-89.01646,geonames
+Elgin,IL,42.03725,-88.28119,geonames
+Elk Grove Village,IL,42.00392,-87.97035,geonames
+Elwood,IL,41.40392,-88.11172,geonames
+Fairfield,IL,42.21919,-88.06147,geonames
+Farina,IL,38.83421,-88.77228,geonames
+Farmer City,IL,40.24337,-88.64257,geonames
+Farmersville,IL,39.44339,-89.65176,geonames
+Flora,IL,38.66894,-88.48560,geonames
+Frankfort,IL,41.49587,-87.84866,geonames
+Franklin Park,IL,41.93531,-87.86562,geonames
+Galatia,IL,37.84060,-88.60922,geonames
+Galesburg,IL,40.94782,-90.37124,geonames
+Geneseo,IL,41.44809,-90.15428,geonames
+Gilberts,IL,42.10336,-88.37286,geonames
+Gilman,IL,40.76670,-87.99226,geonames
+Goodfield,IL,40.62976,-89.27481,geonames
+Granite City,IL,38.70144,-90.14872,geonames
+Grant Park,IL,41.24114,-87.64615,geonames
+Grayville,IL,38.25755,-87.99364,geonames
+Greenup,IL,39.24782,-88.16337,geonames
+Greenville,IL,38.89227,-89.41314,geonames
+Gurnee,IL,42.37030,-87.90202,geonames
+HICKORY HILLS,IL,41.72559,-87.82506,geonames
+HOMER GLEN,IL,41.60003,-87.93811,geonames
+Hamel,IL,38.88894,-89.84538,geonames
+Hampshire,IL,42.09780,-88.53036,geonames
+Hanover Park,IL,41.99947,-88.14507,geonames
+Harrisburg,IL,37.73838,-88.54061,geonames
+Hartford,IL,38.83338,-90.09594,geonames
+Havana,IL,40.30004,-90.06095,geonames
+Henry,IL,41.11142,-89.35648,geonames
+Heyworth,IL,40.31337,-88.97369,geonames
+Hillsdale,IL,41.61364,-90.17290,geonames
+Hinsdale,IL,41.80086,-87.93701,geonames
+Hoopeston,IL,40.46726,-87.66836,geonames
+Ina,IL,38.15116,-88.90396,geonames
+Itasca,IL,41.97503,-88.00729,geonames
+Jacksonville,IL,39.73394,-90.22901,geonames
+Joliet,IL,41.52519,-88.08340,geonames
+Kankakee,IL,41.12003,-87.86115,geonames
+Knoxville,IL,40.90837,-90.28485,geonames
+La Grange,IL,41.80503,-87.86923,geonames
+La Salle,IL,41.33337,-89.09175,geonames
+Lake Zurich,IL,42.19697,-88.09341,geonames
+Lansing,IL,41.56476,-87.53893,geonames
+Le Roy,IL,40.35198,-88.76424,geonames
+Lemont,IL,41.67364,-88.00173,geonames
+Lexington,IL,40.64142,-88.78340,geonames
+Libertyville,IL,42.28308,-87.95313,geonames
+Lincoln,IL,40.14838,-89.36482,geonames
+Litchfield,IL,39.17533,-89.65426,geonames
+Lockport,IL,41.58948,-88.05784,geonames
+Lombard,IL,41.88003,-88.00784,geonames
+Loves Park,IL,42.32002,-89.05816,geonames
+Macomb,IL,40.45921,-90.67180,geonames
+Mahomet,IL,40.19531,-88.40422,geonames
+Manteno,IL,41.25059,-87.83143,geonames
+Marion,IL,37.73061,-88.93313,geonames
+Marshall,IL,39.39143,-87.69364,geonames
+Martinsville,IL,39.33559,-87.88198,geonames
+Mascoutah,IL,38.49033,-89.79315,geonames
+Mattoon,IL,39.48309,-88.37283,geonames
+Mchenry,IL,42.33335,-88.26675,geonames
+Melrose Park,IL,41.90059,-87.85673,geonames
+Mendota,IL,41.54725,-89.11759,geonames
+Metropolis,IL,37.15117,-88.73200,geonames
+Midlothian,IL,41.62531,-87.71755,geonames
+Minonk,IL,40.90448,-89.03452,geonames
+Minooka,IL,41.45531,-88.26173,geonames
+Mokena,IL,41.52614,-87.88922,geonames
+Monee,IL,41.42003,-87.74171,geonames
+Monmouth,IL,40.91143,-90.64736,geonames
+Monroe Center,IL,42.09836,-89.00065,geonames
+Montgomery,IL,41.73058,-88.34590,geonames
+Morris,IL,41.35725,-88.42118,geonames
+Morrisonville,IL,39.42005,-89.45565,geonames
+Morton,IL,40.61282,-89.45926,geonames
+Mount Vernon,IL,38.31727,-88.90312,geonames
+Mulberry Grove,IL,38.92505,-89.26896,geonames
+Naperville,IL,41.78586,-88.14729,geonames
+Nashville,IL,38.34366,-89.38064,geonames
+New Baden,IL,38.53505,-89.70065,geonames
+New Berlin,IL,39.72533,-89.91066,geonames
+New Lenox,IL,41.51198,-87.96561,geonames
+Normal,IL,40.51420,-88.99063,geonames
+North Chicago,IL,42.32558,-87.84118,geonames
+Oakwood,IL,40.11615,-87.77836,geonames
+Oglesby,IL,41.29531,-89.05953,geonames
+Okawville,IL,38.43422,-89.55037,geonames
+Olney,IL,38.73088,-88.08532,geonames
+Oswego,IL,41.68281,-88.35146,geonames
+Ottawa,IL,41.34559,-88.84258,geonames
+Palatine,IL,42.11030,-88.03424,geonames
+Pana,IL,39.38893,-89.08008,geonames
+Pekin,IL,40.56754,-89.64066,geonames
+Peoria,IL,40.69365,-89.58899,geonames
+Peotone,IL,41.33226,-87.78532,geonames
+Peru,IL,41.32753,-89.12897,geonames
+Plainfield,IL,41.62697,-88.20395,geonames
+Plano,IL,41.66281,-88.53702,geonames
+Poplar Grove,IL,42.36835,-88.82205,geonames
+Posen,IL,41.63170,-87.68144,geonames
+Princeton,IL,41.36809,-89.46481,geonames
+Rantoul,IL,40.30837,-88.15588,geonames
+Riverdale,IL,41.63337,-87.63310,geonames
+Riverton,IL,39.84422,-89.53954,geonames
+Rochelle,IL,41.92392,-89.06871,geonames
+Rockford,IL,42.27113,-89.09400,geonames
+Romeoville,IL,41.64753,-88.08951,geonames
+Roscoe,IL,42.41335,-89.00927,geonames
+Round Lake,IL,42.35336,-88.09341,geonames
+Salem,IL,38.62699,-88.94562,geonames
+Schiller Park,IL,41.95586,-87.87090,geonames
+Shannon,IL,42.15475,-89.73984,geonames
+South Beloit,IL,42.49307,-89.03678,geonames
+South Elgin,IL,41.99419,-88.29230,geonames
+South Holland,IL,41.60087,-87.60699,geonames
+South Pekin,IL,40.49448,-89.65177,geonames
+Springfield,IL,39.80172,-89.64371,geonames
+Stockton,IL,42.34974,-90.00679,geonames
+Sugar Grove,IL,41.76142,-88.44369,geonames
+Tilton,IL,40.09531,-87.64752,geonames
+Tinley Park,IL,41.57337,-87.78449,geonames
+Tonica,IL,41.21587,-89.06675,geonames
+Troy,IL,38.72921,-89.88315,geonames
+Tuscola,IL,39.79920,-88.28310,geonames
+University Park,IL,41.44298,-87.68360,geonames
+Utica,IL,41.34059,-89.01008,geonames
+Vandalia,IL,38.96060,-89.09368,geonames
+Villa Park,IL,41.88975,-87.98895,geonames
+Virginia,IL,39.95116,-90.21234,geonames
+Wadsworth,IL,42.42863,-87.92397,geonames
+Warrenville,IL,41.81781,-88.17340,geonames
+Waukegan,IL,42.36363,-87.84479,geonames
+Wenona,IL,41.05253,-89.05036,geonames
+West Chicago,IL,41.88475,-88.20396,geonames
+West Frankfort,IL,37.89783,-88.93146,geonames
+Williamsville,IL,39.95422,-89.54871,geonames
+Willow Springs,IL,41.74087,-87.86033,geonames
+Wilmington,IL,41.30781,-88.14672,geonames
+Winnebago,IL,42.26613,-89.24122,geonames
+Wood Dale,IL,41.96336,-87.97896,geonames
+Woodhull,IL,41.17893,-90.31596,geonames
+Yorkville,IL,41.64114,-88.44729,geonames
+Angola,IN,41.63477,-84.99941,geonames
+Ashley,IN,41.52620,-85.06678,geonames
+Austin,IN,38.75839,-85.80803,geonames
+Bloomfield,IN,39.02699,-86.93751,geonames
+Bloomington,IN,39.16533,-86.52639,geonames
+Bluffton,IN,40.73866,-85.17164,geonames
+Bourbon,IN,41.29560,-86.11639,geonames
+Brazil,IN,39.52365,-87.12502,geonames
+Bristol,IN,41.72144,-85.81749,geonames
+Butler,IN,41.42977,-84.87135,geonames
+Cambridge City,IN,39.81255,-85.17163,geonames
+Carlisle,IN,38.96838,-87.40557,geonames
+Chesterton,IN,41.61059,-87.06420,geonames
+Cicero,IN,40.12393,-86.01332,geonames
+Clayton,IN,39.68921,-86.52250,geonames
+Cloverdale,IN,39.51477,-86.79390,geonames
+Covington,IN,40.14170,-87.39474,geonames
+Crawfordsville,IN,40.04115,-86.87445,geonames
+Daleville,IN,40.12115,-85.55803,geonames
+Danville,IN,39.76060,-86.52639,geonames
+Decatur,IN,40.83060,-84.92913,geonames
+Demotte,IN,41.19504,-87.19864,geonames
+Dyer,IN,41.49420,-87.52171,geonames
+Edinburgh,IN,39.35422,-85.96666,geonames
+Elkhart,IN,41.68199,-85.97667,geonames
+Evansville,IN,37.97476,-87.55585,geonames
+Fort Wayne,IN,41.13060,-85.12886,geonames
+Fowler,IN,40.61670,-87.32085,geonames
+Frankfort,IN,40.27948,-86.51084,geonames
+Fremont,IN,41.73088,-84.93274,geonames
+Gary,IN,41.59337,-87.34643,geonames
+Gas City,IN,40.48726,-85.61303,geonames
+Gaston,IN,40.31393,-85.50053,geonames
+Geneva,IN,40.59199,-84.95719,geonames
+Georgetown,IN,40.74060,-86.50473,geonames
+Goshen,IN,41.58227,-85.83444,geonames
+Greenfield,IN,39.78504,-85.76942,geonames
+Greensburg,IN,39.33727,-85.48358,geonames
+Greenwood,IN,39.61366,-86.10665,geonames
+Grovertown,IN,41.37504,-86.50473,geonames
+Hammond,IN,41.58337,-87.50004,geonames
+Hanna,IN,41.41199,-86.78002,geonames
+Haubstadt,IN,38.20504,-87.57419,geonames
+Hebron,IN,41.31865,-87.20031,geonames
+Highland,IN,41.55365,-87.45198,geonames
+Hobart,IN,41.53226,-87.25504,geonames
+Howe,IN,41.72144,-85.42054,geonames
+Huntington,IN,40.88310,-85.49748,geonames
+Indianapolis,IN,39.76838,-86.15804,geonames
+Jasper,IN,38.39144,-86.93111,geonames
+Kendallville,IN,41.44144,-85.26498,geonames
+Knightstown,IN,39.79560,-85.52636,geonames
+Kokomo,IN,40.48643,-86.13360,geonames
+La Porte,IN,41.60774,-86.71389,geonames
+Lafayette,IN,40.41670,-86.87529,geonames
+Lake Station,IN,41.57504,-87.23892,geonames
+Lake Village,IN,41.13753,-87.44864,geonames
+Lawrenceburg,IN,39.09089,-84.84995,geonames
+Leavenworth,IN,38.19979,-86.34414,geonames
+Lebanon,IN,40.04837,-86.46917,geonames
+Logansport,IN,40.75448,-86.35667,geonames
+Madison,IN,38.73589,-85.37996,geonames
+Marion,IN,40.55837,-85.65914,geonames
+Martinsville,IN,39.42783,-86.42833,geonames
+Medaryville,IN,41.08060,-86.89196,geonames
+Memphis,IN,38.48340,-85.76163,geonames
+Merrillville,IN,41.48281,-87.33281,geonames
+Michigan City,IN,41.70754,-86.89503,geonames
+Middlebury,IN,41.67533,-85.70610,geonames
+Mitchell,IN,38.73283,-86.47360,geonames
+Monon,IN,40.86782,-86.87890,geonames
+Mooresville,IN,39.61282,-86.37416,geonames
+Muncie,IN,40.19338,-85.38636,geonames
+New Haven,IN,41.07060,-85.01441,geonames
+New Paris,IN,41.50033,-85.82805,geonames
+North Vernon,IN,39.00617,-85.62358,geonames
+Pendleton,IN,39.99754,-85.74664,geonames
+Peru,IN,40.75365,-86.06888,geonames
+Pierceton,IN,41.20032,-85.70554,geonames
+Pittsboro,IN,39.86393,-86.46694,geonames
+Plainfield,IN,39.70421,-86.39944,geonames
+Plymouth,IN,41.34366,-86.30973,geonames
+Portage,IN,41.57587,-87.17615,geonames
+Remington,IN,40.76087,-87.15085,geonames
+Rensselaer,IN,40.93670,-87.15086,geonames
+Richmond,IN,39.82894,-84.89024,geonames
+Rochester,IN,41.06476,-86.21583,geonames
+Rockport,IN,37.88311,-87.04944,geonames
+Rolling Prairie,IN,41.67088,-86.61585,geonames
+Saint Croix,IN,38.22395,-86.58637,geonames
+Saint Paul,IN,39.42810,-85.62831,geonames
+Seymour,IN,38.95922,-85.89025,geonames
+Shelbyville,IN,39.52144,-85.77692,geonames
+South Bend,IN,41.68338,-86.25001,geonames
+Spiceland,IN,39.83838,-85.43886,geonames
+Straughn,IN,39.80894,-85.29136,geonames
+Taylorsville,IN,39.29588,-85.95083,geonames
+Terre Haute,IN,39.46670,-87.41391,geonames
+Tipton,IN,40.28226,-86.04110,geonames
+Valparaiso,IN,41.47309,-87.06114,geonames
+Vincennes,IN,38.67727,-87.52863,geonames
+Wanatah,IN,41.43060,-86.89836,geonames
+Warren,IN,40.68282,-85.42720,geonames
+Washington,IN,38.65922,-87.17279,geonames
+Waterloo,IN,41.43199,-85.01997,geonames
+West Lafayette,IN,40.42587,-86.90807,geonames
+Westville,IN,41.54143,-86.90058,geonames
+Whiteland,IN,39.55005,-86.07971,geonames
+Whitestown,IN,39.99726,-86.34583,geonames
+Winamac,IN,41.05143,-86.60306,geonames
+Woodburn,IN,41.12533,-84.85330,geonames
+Yorktown,IN,40.17365,-85.49414,geonames
+Abilene,KS,38.91722,-97.21391,geonames
+Alma,KS,39.01667,-96.28916,geonames
+Atchison,KS,39.56305,-95.12164,geonames
+Belle Plaine,KS,37.39391,-97.28115,geonames
+Belleville,KS,39.82445,-97.63254,geonames
+Beloit,KS,39.45612,-98.10616,geonames
+Bunker Hill,KS,38.87584,-98.70397,geonames
+Chanute,KS,37.67921,-95.45720,geonames
+Cherryvale,KS,37.27034,-95.55248,geonames
+Clay Center,KS,37.51946,-96.77114,geonames
+Coffeyville,KS,37.03730,-95.61637,geonames
+Colby,KS,39.39584,-101.05238,geonames
+Concordia,KS,39.57084,-97.66254,geonames
+Cunningham,KS,37.64391,-98.43119,geonames
+Dodge City,KS,37.75280,-100.01708,geonames
+Douglass,KS,37.51946,-97.01281,geonames
+Edgerton,KS,38.76473,-95.00802,geonames
+El Dorado,KS,37.81724,-96.86225,geonames
+Ellis,KS,38.93807,-99.56067,geonames
+Ellsworth,KS,38.73056,-98.22811,geonames
+Emporia,KS,38.40390,-96.18166,geonames
+Fairview,KS,39.84111,-95.72804,geonames
+Florence,KS,38.24446,-96.92808,geonames
+Fort Scott,KS,37.83976,-94.70830,geonames
+Fredonia,KS,37.53394,-95.82665,geonames
+Garden City,KS,37.97169,-100.87266,geonames
+Gardner,KS,38.81084,-94.92719,geonames
+Garnett,KS,38.28058,-95.24192,geonames
+Goodland,KS,39.35083,-101.71017,geonames
+Hanover,KS,39.89389,-96.87947,geonames
+Hays,KS,38.87918,-99.32677,geonames
+Hesston,KS,38.13834,-97.43143,geonames
+Hiawatha,KS,39.85250,-95.53582,geonames
+Holcomb,KS,37.98614,-100.98933,geonames
+Hugoton,KS,37.17530,-101.34960,geonames
+Iola,KS,37.92448,-95.39998,geonames
+Johnson,KS,37.57057,-101.75100,geonames
+Junction City,KS,39.02861,-96.83140,geonames
+Kansas City,KS,39.11417,-94.62746,geonames
+Lakin,KS,37.94058,-101.25489,geonames
+Lawrence,KS,38.97167,-95.23525,geonames
+Lebo,KS,38.41668,-95.85304,geonames
+Lenexa,KS,38.95362,-94.73357,geonames
+Leon,KS,37.69030,-96.78225,geonames
+Liberal,KS,37.04308,-100.92100,geonames
+Maple Hill,KS,39.08472,-96.02805,geonames
+Marysville,KS,39.84111,-96.64724,geonames
+Matfield Green,KS,38.15918,-96.56057,geonames
+Mcpherson,KS,38.37084,-97.66421,geonames
+Meade,KS,37.28558,-100.34015,geonames
+Medicine Lodge,KS,37.28113,-98.58036,geonames
+Moran,KS,37.91615,-95.17025,geonames
+Mullinville,KS,37.58613,-99.47567,geonames
+Newton,KS,38.04668,-97.34504,geonames
+Norton,KS,39.83389,-99.89151,geonames
+Oakley,KS,39.13334,-100.86376,geonames
+Oberlin,KS,39.81834,-100.52820,geonames
+Olathe,KS,38.88140,-94.81913,geonames
+Ottawa,KS,38.61557,-95.26775,geonames
+Overbrook,KS,38.78056,-95.55720,geonames
+Parsons,KS,37.34034,-95.26108,geonames
+Phillipsburg,KS,39.75612,-99.32399,geonames
+Pleasanton,KS,38.17781,-94.71135,geonames
+Powhattan,KS,39.76167,-95.62998,geonames
+Pratt,KS,37.64391,-98.73759,geonames
+Prescott,KS,38.06364,-94.69551,geonames
+Russell,KS,38.89527,-98.86103,geonames
+Sabetha,KS,39.90222,-95.80082,geonames
+Saint Marys,KS,39.19416,-96.07110,geonames
+Salina,KS,38.84028,-97.61142,geonames
+Scott City,KS,38.48252,-100.90709,geonames
+Seneca,KS,39.83416,-96.06417,geonames
+Severy,KS,37.62225,-96.22805,geonames
+Smith Center,KS,39.77918,-98.78507,geonames
+South Haven,KS,37.05197,-97.40532,geonames
+South Hutchinson,KS,38.02807,-97.94033,geonames
+Spearville,KS,37.85002,-99.75679,geonames
+Strong City,KS,38.39724,-96.53695,geonames
+Sublette,KS,37.48169,-100.84377,geonames
+Tecumseh,KS,39.04806,-95.57915,geonames
+Tonganoxie,KS,39.10972,-95.08775,geonames
+Topeka,KS,39.04833,-95.67804,geonames
+Tribune,KS,38.46974,-101.75267,geonames
+Ulysses,KS,37.58141,-101.35517,geonames
+Wakeeney,KS,39.02501,-99.87957,geonames
+Washington,KS,39.81806,-97.05086,geonames
+Wathena,KS,39.75916,-94.94969,geonames
+Wellington,KS,37.26530,-97.37171,geonames
+Wellsville,KS,38.71834,-95.08164,geonames
+Wichita,KS,37.69224,-97.33754,geonames
+Albany,KY,36.69090,-85.13468,geonames
+Ashland,KY,38.47841,-82.63794,geonames
+Bardstown,KY,37.80923,-85.46690,geonames
+Beaver Dam,KY,37.40199,-86.87583,geonames
+Benton,KY,36.85728,-88.35031,geonames
+Berea,KY,37.56869,-84.29632,geonames
+Bowling Green,KY,36.99032,-86.44360,geonames
+Calvert City,KY,37.03339,-88.35004,geonames
+Campbellsville,KY,37.34340,-85.34191,geonames
+Caneyville,KY,37.42422,-86.48831,geonames
+Catlettsburg,KY,38.40480,-82.60044,geonames
+Columbia,KY,37.10284,-85.30635,geonames
+Corbin,KY,36.94870,-84.09688,geonames
+East Bernstadt,KY,37.18953,-84.11771,geonames
+Elizabethtown,KY,37.69395,-85.85913,geonames
+Florence,KY,38.99895,-84.62661,geonames
+Frankfort,KY,38.20091,-84.87328,geonames
+Franklin,KY,36.72226,-86.57722,geonames
+Georgetown,KY,38.20980,-84.55883,geonames
+Glencoe,KY,38.71451,-84.82273,geonames
+Glendale,KY,37.60173,-85.90552,geonames
+Grayson,KY,38.33258,-82.94850,geonames
+Greenup,KY,38.57313,-82.83017,geonames
+Hanson,KY,37.41727,-87.48083,geonames
+Henderson,KY,37.83615,-87.59001,geonames
+Hopkinsville,KY,36.86561,-87.49117,geonames
+Horse Cave,KY,37.17950,-85.90692,geonames
+Isom,KY,37.18788,-82.89877,geonames
+Kuttawa,KY,37.05894,-88.13253,geonames
+Lebanon Junction,KY,37.83451,-85.73190,geonames
+Lewisport,KY,37.93700,-86.90221,geonames
+Lexington,KY,37.98869,-84.47772,geonames
+London,KY,37.12898,-84.08326,geonames
+Louisville,KY,38.25424,-85.75941,geonames
+Madisonville,KY,37.32810,-87.49889,geonames
+Mayfield,KY,36.74172,-88.63672,geonames
+Maysville,KY,38.64119,-83.74437,geonames
+Middlesboro,KY,36.60842,-83.71658,geonames
+Morehead,KY,37.27115,-87.17638,geonames
+Morgantown,KY,37.22560,-86.68360,geonames
+Mortons Gap,KY,37.23671,-87.47528,geonames
+Mount Sterling,KY,38.05647,-83.94326,geonames
+Mount Vernon,KY,38.02563,-84.49522,geonames
+Murray,KY,36.61033,-88.31476,geonames
+Nicholasville,KY,37.88063,-84.57300,geonames
+Oak Grove,KY,37.34421,-86.75471,geonames
+Owensboro,KY,37.77422,-87.11333,geonames
+Paducah,KY,37.08339,-88.60005,geonames
+Pendleton,KY,38.46229,-85.30357,geonames
+Richmond,KY,37.74786,-84.29465,geonames
+Russell Springs,KY,37.05618,-85.08857,geonames
+Russellville,KY,36.84532,-86.88722,geonames
+Sadieville,KY,38.38924,-84.53744,geonames
+Scottsville,KY,36.75338,-86.19054,geonames
+Shepherdsville,KY,37.98840,-85.71579,geonames
+Simpsonville,KY,38.22257,-85.35523,geonames
+Smiths Grove,KY,37.05255,-86.20776,geonames
+Somerset,KY,37.09202,-84.60411,geonames
+Sonora,KY,37.52423,-85.89302,geonames
+Sparta,KY,38.67701,-84.90689,geonames
+Tollesboro,KY,38.55952,-83.57603,geonames
+Vanceburg,KY,38.59924,-83.31880,geonames
+Waddy,KY,38.13702,-85.07440,geonames
+Walton,KY,38.87562,-84.61022,geonames
+Williamsburg,KY,36.74342,-84.15966,geonames
+Willisburg,KY,37.80979,-85.12635,geonames
+Winchester,KY,37.99008,-84.17965,geonames
+Alexandria,LA,31.31129,-92.44514,geonames
+Amite,LA,30.72657,-90.50898,geonames
+Arcadia,LA,32.54904,-92.92016,geonames
+Baton Rouge,LA,30.44332,-91.18747,geonames
+Belle Chasse,LA,29.85493,-89.99063,geonames
+Belle Rose,LA,30.05048,-91.04149,geonames
+Berwick,LA,29.69465,-91.21899,geonames
+Bethany,LA,32.37321,-94.04269,geonames
+Bossier City,LA,32.51599,-93.73212,geonames
+Boyce,LA,31.39046,-92.66931,geonames
+Breaux Bridge,LA,30.27353,-91.89928,geonames
+Broussard,LA,30.14715,-91.96123,geonames
+Bunkie,LA,30.95325,-92.18263,geonames
+Calhoun,LA,32.51265,-92.35847,geonames
+Chalmette,LA,29.94296,-89.96537,geonames
+Convent,LA,30.02076,-90.82982,geonames
+Coushatta,LA,32.01488,-93.34212,geonames
+Crowley,LA,30.21409,-92.37458,geonames
+Cut Off,LA,29.54272,-90.33814,geonames
+Delcambre,LA,29.94826,-91.98873,geonames
+Delhi,LA,32.45764,-91.49317,geonames
+Delta,LA,32.32570,-90.92705,geonames
+Denham Springs,LA,30.48740,-90.95753,geonames
+Duson,LA,30.23576,-92.18540,geonames
+Egan,LA,30.23687,-92.50597,geonames
+Eunice,LA,30.49437,-92.41763,geonames
+Farmerville,LA,32.77347,-92.40570,geonames
+Franklin,LA,29.79604,-91.50150,geonames
+Frierson,LA,32.25183,-93.68990,geonames
+Galliano,LA,29.44216,-90.29925,geonames
+Garyville,LA,30.05604,-90.61926,geonames
+Gonzales,LA,30.23853,-90.92010,geonames
+Gramercy,LA,30.04742,-90.68981,geonames
+Grand Coteau,LA,30.41992,-92.04651,geonames
+Gray,LA,29.69771,-90.78648,geonames
+Greensburg,LA,30.83074,-90.67176,geonames
+Greenwood,LA,32.44293,-93.97296,geonames
+Grosse Tete,LA,30.41103,-91.43372,geonames
+Hammond,LA,30.50463,-90.46293,geonames
+Haughton,LA,32.53265,-93.50406,geonames
+Hosston,LA,32.88764,-93.87851,geonames
+Houma,LA,29.59577,-90.71953,geonames
+Ida,LA,33.00430,-93.89490,geonames
+Iowa,LA,30.23687,-93.01376,geonames
+Jennings,LA,30.22243,-92.65708,geonames
+Jonesville,LA,31.62656,-91.81818,geonames
+Kenner,LA,29.99409,-90.24174,geonames
+Kentwood,LA,30.93824,-90.50898,geonames
+La Place,LA,30.06698,-90.48147,geonames
+Lafayette,LA,30.22409,-92.01984,geonames
+Lake Charles,LA,30.21309,-93.20440,geonames
+Larose,LA,29.57244,-90.38175,geonames
+Leesville,LA,31.14352,-93.26100,geonames
+Livingston,LA,30.50213,-90.74787,geonames
+Mansfield,LA,32.03766,-93.70018,geonames
+Mansura,LA,31.05797,-92.04901,geonames
+Marrero,LA,29.89937,-90.10035,geonames
+Mathews,LA,29.68632,-90.54675,geonames
+Minden,LA,32.61543,-93.28684,geonames
+Monroe,LA,32.50931,-92.11930,geonames
+Morgan City,LA,29.69937,-91.20677,geonames
+Natchitoches,LA,31.76072,-93.08627,geonames
+New Iberia,LA,30.00354,-91.81873,geonames
+New Orleans,LA,29.95465,-90.07507,geonames
+Oakdale,LA,30.81603,-92.66042,geonames
+Opelousas,LA,30.53353,-92.08151,geonames
+Pearl River,LA,30.37603,-89.74840,geonames
+Plaquemine,LA,30.29005,-91.23497,geonames
+Port Allen,LA,30.45214,-91.21011,geonames
+Port Barre,LA,30.56020,-91.95401,geonames
+Raceland,LA,29.72743,-90.59898,geonames
+Rayne,LA,30.23493,-92.26846,geonames
+Rayville,LA,32.47736,-91.75485,geonames
+Reserve,LA,30.05381,-90.55175,geonames
+Roanoke,LA,30.23687,-92.74709,geonames
+Ruston,LA,32.52321,-92.63793,geonames
+Saint Francisville,LA,30.77990,-91.37650,geonames
+Saint Gabriel,LA,30.25770,-91.09927,geonames
+Saint James,LA,29.98187,-90.83176,geonames
+Saint Martinville,LA,30.12520,-91.83345,geonames
+Saint Rose,LA,29.94687,-90.32313,geonames
+Schriever,LA,29.74215,-90.81037,geonames
+Shreveport,LA,32.52515,-93.75018,geonames
+Slidell,LA,30.27519,-89.78117,geonames
+Sorrento,LA,30.18436,-90.85926,geonames
+Springhill,LA,33.00597,-93.46684,geonames
+Starks,LA,30.31548,-93.66183,geonames
+Sulphur,LA,30.23659,-93.37738,geonames
+Tallulah,LA,32.40848,-91.18678,geonames
+Thibodaux,LA,29.79576,-90.82287,geonames
+Vidalia,LA,31.56544,-91.42595,geonames
+Ville Platte,LA,30.68797,-92.27152,geonames
+Vinton,LA,30.19076,-93.58127,geonames
+Vivian,LA,32.87153,-93.98740,geonames
+West Monroe,LA,32.51848,-92.14764,geonames
+Westwego,LA,29.90604,-90.14230,geonames
+Winnfield,LA,31.92558,-92.64131,geonames
+Adams,MA,42.62425,-73.11760,geonames
+Ayer,MA,42.56120,-71.58979,geonames
+Berlin,MA,42.38120,-71.63701,geonames
+Blandford,MA,42.18065,-72.92732,geonames
+Boylston,MA,42.39176,-71.70368,geonames
+Bridgewater,MA,41.99038,-70.97504,geonames
+Charlton,MA,42.13565,-71.97007,geonames
+Chicopee,MA,42.14870,-72.60787,geonames
+Fall River,MA,41.70149,-71.15505,geonames
+Framingham,MA,42.27926,-71.41617,geonames
+Lancaster,MA,42.45565,-71.67312,geonames
+Lee,MA,42.30425,-73.24816,geonames
+Leominster,MA,42.52509,-71.75979,geonames
+Lexington,MA,42.44732,-71.22450,geonames
+Ludlow,MA,42.16009,-72.47592,geonames
+Methuen,MA,42.72620,-71.19089,geonames
+Millbury,MA,42.19398,-71.76007,geonames
+Natick,MA,42.28343,-71.34950,geonames
+Newton Lower Falls,MA,42.32926,-71.25367,geonames
+North Billerica,MA,42.58343,-71.28450,geonames
+North Oxford,MA,42.15009,-71.86841,geonames
+Norwood,MA,42.19454,-71.19950,geonames
+Orange,MA,42.59036,-72.30981,geonames
+Peabody,MA,42.52787,-70.92866,geonames
+Plymouth,MA,41.95844,-70.66726,geonames
+Salisbury,MA,42.84176,-70.86061,geonames
+Seekonk,MA,41.80843,-71.33700,geonames
+Shrewsbury,MA,42.29593,-71.71285,geonames
+Springfield,MA,42.10148,-72.58981,geonames
+Sturbridge,MA,42.10843,-72.07869,geonames
+Sutton,MA,42.15010,-71.76285,geonames
+Uxbridge,MA,42.07732,-71.62951,geonames
+Westborough,MA,42.26954,-71.61618,geonames
+Westminster,MA,42.54592,-71.91063,geonames
+Whately,MA,42.43981,-72.63481,geonames
+Wrentham,MA,42.06677,-71.32811,geonames
+Aberdeen,MD,39.50956,-76.16412,geonames
+Accident,MD,39.62870,-79.31976,geonames
+Baltimore,MD,39.29038,-76.61219,geonames
+Beltsville,MD,39.03483,-76.90747,geonames
+Big Pool,MD,39.62371,-78.01583,geonames
+Bladensburg,MD,38.93928,-76.93386,geonames
+Brandywine,MD,38.69678,-76.84775,geonames
+Capitol Heights,MD,38.88511,-76.91581,geonames
+Centreville,MD,39.04178,-76.06633,geonames
+Clinton,MD,38.76511,-76.89831,geonames
+Cumberland,MD,39.65287,-78.76252,geonames
+Curtis Bay,MD,39.22677,-76.58802,geonames
+Denton,MD,38.88456,-75.82716,geonames
+Dundalk,MD,39.25066,-76.52052,geonames
+Edgewood,MD,39.41872,-76.29440,geonames
+Elkridge,MD,39.21261,-76.71358,geonames
+Elkton,MD,39.60678,-75.83327,geonames
+Emmitsburg,MD,39.70454,-77.32693,geonames
+Frederick,MD,39.41427,-77.41054,geonames
+Gaithersburg,MD,39.14344,-77.20137,geonames
+Glen Burnie,MD,39.16261,-76.62469,geonames
+Grantsville,MD,39.69508,-79.15114,geonames
+Hagerstown,MD,39.64176,-77.71999,geonames
+Hancock,MD,39.69898,-78.17973,geonames
+Hunt Valley,MD,39.49983,-76.64108,geonames
+Hurlock,MD,38.62428,-75.85438,geonames
+Hyattsville,MD,38.95594,-76.94553,geonames
+Jessup,MD,39.14927,-76.77525,geonames
+Mardela Springs,MD,38.45984,-75.75910,geonames
+Middle River,MD,39.33427,-76.43941,geonames
+Millersville,MD,39.05955,-76.64802,geonames
+Newburg,MD,38.37735,-76.95331,geonames
+North East,MD,39.60011,-75.94133,geonames
+Nottingham,MD,39.19927,-76.63719,geonames
+Perryville,MD,39.56011,-76.07134,geonames
+Rockville,MD,39.08400,-77.15276,geonames
+Salisbury,MD,38.36067,-75.59937,geonames
+Thurmont,MD,39.62371,-77.41082,geonames
+Upper Marlboro,MD,38.81595,-76.74969,geonames
+Waldorf,MD,38.62456,-76.93914,geonames
+Walkersville,MD,39.48621,-77.35193,geonames
+Westover,MD,38.12401,-75.70632,geonames
+White Marsh,MD,39.38372,-76.43218,geonames
+Williamsport,MD,39.60065,-77.82055,geonames
+Auburn,ME,44.09785,-70.23117,geonames
+Augusta,ME,44.31062,-69.77949,geonames
+Baileyville,ME,45.15702,-67.40472,geonames
+Bangor,ME,44.79884,-68.77265,geonames
+Biddeford,ME,43.49258,-70.45338,geonames
+Brownville,ME,45.30700,-69.03337,geonames
+Canaan,ME,44.76173,-69.56144,geonames
+Corinna,ME,44.92117,-69.26171,geonames
+Corinth,ME,45.00374,-69.02344,nominatim
+Dover Foxcroft,ME,45.18339,-69.22699,geonames
+Fairfield,ME,44.58840,-69.59866,geonames
+Farmington,ME,44.67062,-70.15117,geonames
+Greenville,ME,45.45949,-69.59061,geonames
+Holden,ME,44.75285,-68.67892,geonames
+Houlton,ME,46.12616,-67.84030,geonames
+Kittery,ME,43.08814,-70.73616,geonames
+Liberty,ME,44.38924,-69.30282,geonames
+Lincoln,ME,45.36228,-68.50502,geonames
+Medway,ME,45.60894,-68.53086,geonames
+Newport,ME,44.83534,-69.27394,geonames
+Portland,ME,43.65737,-70.25890,geonames
+Princeton,ME,45.22341,-67.57222,geonames
+Richmond,ME,44.08730,-69.79893,geonames
+Scarborough,ME,43.57814,-70.32172,geonames
+Sherman,ME,45.87116,-68.41781,geonames
+Skowhegan,ME,44.76506,-69.71922,geonames
+Turner,ME,44.25646,-70.25617,geonames
+Warren,ME,44.12036,-69.24005,geonames
+West Paris,ME,44.32423,-70.57395,geonames
+Adrian,MI,41.89755,-84.03717,geonames
+Albion,MI,42.24310,-84.75303,geonames
+Alma,MI,43.37892,-84.65973,geonames
+Battle Creek,MI,42.31730,-85.17816,geonames
+Bay City,MI,43.59447,-83.88886,geonames
+Belleville,MI,42.20476,-83.48521,geonames
+Benton Harbor,MI,42.11671,-86.45419,geonames
+Bessemer,MI,46.48134,-90.05295,geonames
+Big Rapids,MI,43.69808,-85.48366,geonames
+Bridgeport,MI,43.35947,-83.88164,geonames
+Bridgman,MI,41.94310,-86.55697,geonames
+Burton,MI,42.99947,-83.61634,geonames
+Byron Center,MI,42.81225,-85.72281,geonames
+Cadillac,MI,44.25195,-85.40116,geonames
+Caledonia,MI,42.78920,-85.51669,geonames
+Canton,MI,42.30865,-83.48216,geonames
+Capac,MI,43.01253,-82.92799,geonames
+Caro,MI,43.49073,-83.39885,geonames
+Casco,MI,42.75253,-82.67158,geonames
+Cedar Springs,MI,43.22336,-85.55142,geonames
+Champion,MI,46.51382,-87.96347,geonames
+Clare,MI,43.81947,-84.76863,geonames
+Coopersville,MI,43.06391,-85.93477,geonames
+Dearborn,MI,42.32226,-83.17631,geonames
+Detroit,MI,42.33143,-83.04575,geonames
+Dewitt,MI,42.84226,-84.56915,geonames
+Dexter,MI,42.33834,-83.88954,geonames
+Dundee,MI,41.95727,-83.65966,geonames
+Eagle,MI,42.80781,-84.78860,geonames
+Escanaba,MI,45.74525,-87.06458,geonames
+Fenton,MI,42.79781,-83.70495,geonames
+Flint,MI,43.01253,-83.68746,geonames
+Fowlerville,MI,42.66059,-84.07301,geonames
+Gaylord,MI,45.02751,-84.67475,geonames
+Grand Blanc,MI,42.92753,-83.62995,geonames
+Grand Haven,MI,43.06307,-86.22839,geonames
+Grand Ledge,MI,42.75337,-84.74638,geonames
+Grand Rapids,MI,42.96336,-85.66809,geonames
+Grayling,MI,44.66140,-84.71475,geonames
+Gwinn,MI,46.28106,-87.44097,geonames
+Hart,MI,43.69834,-86.36397,geonames
+Holland,MI,42.78752,-86.10893,geonames
+Holly,MI,42.79197,-83.62773,geonames
+Houghton Lake,MI,44.31474,-84.76475,geonames
+Howard City,MI,43.39558,-85.46782,geonames
+Hudsonville,MI,42.87086,-85.86504,geonames
+Imlay City,MI,43.02475,-83.07772,geonames
+Ionia,MI,42.98725,-85.07112,geonames
+Iron Mountain,MI,45.82023,-88.06596,geonames
+Ironwood,MI,46.45467,-90.17101,geonames
+Ithaca,MI,43.29170,-84.60750,geonames
+Jackson,MI,42.24587,-84.40135,geonames
+Kalamazoo,MI,42.29171,-85.58723,geonames
+Lake Odessa,MI,42.78476,-85.13834,geonames
+Lansing,MI,42.73253,-84.55553,geonames
+Lapeer,MI,43.05142,-83.31883,geonames
+Lennon,MI,42.98445,-83.93002,geonames
+Lincoln Park,MI,42.25059,-83.17854,geonames
+Livonia,MI,42.36837,-83.35271,geonames
+Lowell,MI,42.93364,-85.34196,geonames
+Luna Pier,MI,41.80699,-83.44243,geonames
+Manistique,MI,45.95775,-86.24625,geonames
+Marlette,MI,43.32697,-83.08022,geonames
+Marquette,MI,46.54354,-87.39542,geonames
+Marshall,MI,42.27226,-84.96331,geonames
+Mattawan,MI,42.20948,-85.78445,geonames
+Memphis,MI,42.89642,-82.76881,geonames
+Middleton,MI,43.18337,-84.70889,geonames
+Milan,MI,42.08532,-83.68244,geonames
+Monroe,MI,41.91643,-83.39771,geonames
+Mount Morris,MI,43.11864,-83.69496,geonames
+Mount Pleasant,MI,43.59781,-84.76751,geonames
+Muskegon,MI,43.23418,-86.24839,geonames
+New Baltimore,MI,42.68114,-82.73686,geonames
+New Boston,MI,42.16254,-83.40299,geonames
+Newberry,MI,46.35500,-85.50956,geonames
+Newport,MI,42.00227,-83.30854,geonames
+Niles,MI,41.82977,-86.25418,geonames
+Ottawa Lake,MI,41.77362,-83.72732,geonames
+Parma,MI,42.25837,-84.59969,geonames
+Paw Paw,MI,42.21782,-85.89112,geonames
+Perry,MI,42.82642,-84.21941,geonames
+Pinconning,MI,43.85363,-83.96499,geonames
+Port Huron,MI,42.97086,-82.42491,geonames
+Portland,MI,42.86920,-84.90305,geonames
+Rapid River,MI,45.92691,-86.96708,geonames
+Redford,MI,42.38337,-83.29660,geonames
+Reed City,MI,43.87502,-85.51005,geonames
+Riverview,MI,42.17421,-83.17937,geonames
+Rockford,MI,43.12003,-85.56003,geonames
+Romulus,MI,42.22226,-83.39660,geonames
+Roseville,MI,42.49726,-82.93714,geonames
+Saginaw,MI,43.41947,-83.95081,geonames
+Saint Clair,MI,42.82087,-82.48602,geonames
+Saint Ignace,MI,45.86614,-84.72751,geonames
+Sault Sainte Marie,MI,46.49530,-84.34532,geonames
+Sawyer,MI,41.88532,-86.58947,geonames
+Scottville,MI,43.95473,-86.28008,geonames
+Smiths Creek,MI,42.91392,-82.60381,geonames
+Stephenson,MI,45.41525,-87.60762,geonames
+Taylor,MI,42.24087,-83.26965,geonames
+Tekonsha,MI,42.09338,-84.98581,geonames
+Three Rivers,MI,41.94394,-85.63249,geonames
+Traverse City,MI,44.76306,-85.62063,geonames
+Trenton,MI,42.13949,-83.17826,geonames
+Wakefield,MI,46.47523,-89.93989,geonames
+Warren,MI,42.49044,-83.01304,geonames
+Wayland,MI,42.67392,-85.64474,geonames
+Wellston,MI,44.21695,-85.95785,geonames
+West Branch,MI,44.27641,-84.23861,geonames
+White Pigeon,MI,41.79811,-85.64332,geonames
+Whitmore Lake,MI,42.43970,-83.74530,geonames
+Wixom,MI,42.52476,-83.53633,geonames
+Wyoming,MI,42.91336,-85.70531,geonames
+Adrian,MN,43.63497,-95.93280,geonames
+Albert Lea,MN,43.64801,-93.36827,geonames
+Alden,MN,43.67023,-93.57605,geonames
+Alexandria,MN,45.88524,-95.37754,geonames
+Andover,MN,45.23330,-93.29134,geonames
+Anoka,MN,45.19774,-93.38718,geonames
+Appleton,MN,45.19691,-96.01977,geonames
+Austin,MN,43.66663,-92.97464,geonames
+Belle Plaine,MN,44.62274,-93.76857,geonames
+Bemidji,MN,47.47356,-94.88028,geonames
+Blue Earth,MN,43.63746,-94.10218,geonames
+Brainerd,MN,46.35802,-94.20083,geonames
+Buffalo,MN,45.17191,-93.87469,geonames
+Byron,MN,44.03274,-92.64546,geonames
+Caledonia,MN,43.63469,-91.49681,geonames
+Cambridge,MN,45.57274,-93.22439,geonames
+Carlton,MN,46.66383,-92.42491,geonames
+Chatfield,MN,43.84552,-92.18905,geonames
+Chisago City,MN,45.37358,-92.88994,geonames
+Circle Pines,MN,45.14858,-93.15161,geonames
+Clara City,MN,44.95496,-95.36640,geonames
+Clearwater,MN,45.41941,-94.04887,geonames
+Cloquet,MN,46.72161,-92.45936,geonames
+Cohasset,MN,47.26356,-93.62022,geonames
+Cokato,MN,45.07580,-94.18998,geonames
+DUNDAS,MN,44.42941,-93.20188,geonames
+Dakota,MN,43.91358,-91.35986,geonames
+Delano,MN,45.04191,-93.78913,geonames
+Detroit Lakes,MN,46.81718,-95.84533,geonames
+Duluth,MN,46.78327,-92.10658,geonames
+Elk River,MN,45.30385,-93.56718,geonames
+Ellendale,MN,43.87274,-93.30132,geonames
+Erskine,MN,47.66746,-96.01004,geonames
+Eyota,MN,43.98830,-92.22850,geonames
+Fairmont,MN,43.65218,-94.46108,geonames
+Faribault,MN,44.29496,-93.26883,geonames
+Fergus Falls,MN,46.28302,-96.07756,geonames
+Forest Lake,MN,45.27886,-92.98522,geonames
+Gaylord,MN,44.55302,-94.22053,geonames
+Glencoe,MN,44.76913,-94.15164,geonames
+Glyndon,MN,46.87524,-96.57896,geonames
+Hastings,MN,44.74330,-92.85243,geonames
+Heron Lake,MN,43.79496,-95.32028,geonames
+Hinckley,MN,46.01134,-92.94437,geonames
+Hugo,MN,45.15997,-92.99327,geonames
+Hutchinson,MN,44.88774,-94.36971,geonames
+International Falls,MN,48.60105,-93.41098,geonames
+Inver Grove Heights,MN,44.84802,-93.04272,geonames
+Isanti,MN,45.49024,-93.24773,geonames
+Ivanhoe,MN,44.46330,-96.24726,geonames
+Jackson,MN,43.62079,-94.98860,geonames
+Janesville,MN,44.11608,-93.70800,geonames
+Kasson,MN,44.02996,-92.75074,geonames
+Kimball,MN,45.31246,-94.30027,geonames
+Lake City,MN,44.44968,-92.26820,geonames
+Lake Park,MN,46.88635,-96.09450,geonames
+Lakeville,MN,44.64969,-93.24272,geonames
+Little Falls,MN,45.97635,-94.36250,geonames
+Luverne,MN,43.65414,-96.21281,geonames
+Mankato,MN,44.15906,-94.00915,geonames
+Melrose,MN,45.67469,-94.80752,geonames
+Milaca,MN,45.75580,-93.65441,geonames
+Minneapolis,MN,44.97997,-93.26384,geonames
+Minnesota City,MN,44.09385,-91.74960,geonames
+Moose Lake,MN,46.45411,-92.76187,geonames
+Mora,MN,45.87690,-93.29384,geonames
+Motley,MN,46.33663,-94.64612,geonames
+Mountain Lake,MN,43.93885,-94.92971,geonames
+New Prague,MN,44.54330,-93.57607,geonames
+New Ulm,MN,44.31246,-94.46053,geonames
+New York Mills,MN,46.51802,-95.37615,geonames
+North Branch,MN,45.51135,-92.98022,geonames
+Northfield,MN,44.45830,-93.16160,geonames
+Norwood Young America,MN,44.77357,-93.92163,geonames
+Ogilvie,MN,45.83218,-93.42634,geonames
+Oronoco,MN,44.16608,-92.53491,geonames
+Ortonville,MN,45.30469,-96.44478,geonames
+Owatonna,MN,44.08385,-93.22604,geonames
+Park Rapids,MN,46.92218,-95.05863,geonames
+Paynesville,MN,45.38052,-94.71195,geonames
+Perham,MN,46.59440,-95.57254,geonames
+Pillager,MN,46.32997,-94.47417,geonames
+Pine City,MN,45.82607,-92.96854,geonames
+Pipestone,MN,44.00053,-96.31753,geonames
+Plainview,MN,44.16497,-92.17156,geonames
+Princeton,MN,45.56997,-93.58163,geonames
+Randall,MN,46.09108,-94.50362,geonames
+Red Wing,MN,44.56247,-92.53380,geonames
+Redwood Falls,MN,44.53940,-95.11694,geonames
+Rochester,MN,44.02163,-92.46990,geonames
+Rogers,MN,45.18885,-93.55301,geonames
+Roseau,MN,48.84609,-95.76277,geonames
+Rothsay,MN,46.47496,-96.28062,geonames
+Rush City,MN,45.68551,-92.96549,geonames
+Rushford,MN,43.80830,-91.75293,geonames
+Saint Charles,MN,43.96941,-92.06433,geonames
+Saint Cloud,MN,45.56080,-94.16249,geonames
+Saint James,MN,43.98246,-94.62692,geonames
+Saint Joseph,MN,45.56496,-94.31833,geonames
+Saint Michael,MN,45.20996,-93.66496,geonames
+Saint Paul,MN,44.94441,-93.09327,geonames
+Saint Peter,MN,44.32358,-93.95801,geonames
+Sauk Centre,MN,45.73747,-94.95252,geonames
+Sauk Rapids,MN,45.59191,-94.16610,geonames
+Savage,MN,44.77913,-93.33634,geonames
+Shakopee,MN,44.79802,-93.52690,geonames
+Sherburn,MN,43.65218,-94.72692,geonames
+Slayton,MN,43.98774,-95.75585,geonames
+Sleepy Eye,MN,44.29718,-94.72415,geonames
+South Saint Paul,MN,44.89274,-93.03494,geonames
+Stacy,MN,45.39802,-92.98744,geonames
+Stewart,MN,44.72468,-94.48582,geonames
+Stewartville,MN,43.85552,-92.48851,geonames
+Stillwater,MN,45.05636,-92.80604,geonames
+Thief River Falls,MN,48.11914,-96.18115,geonames
+Truman,MN,43.82773,-94.43719,geonames
+Two Harbors,MN,47.02271,-91.67073,geonames
+Waconia,MN,44.85080,-93.78691,geonames
+Waite Park,MN,45.55719,-94.22416,geonames
+Wanamingo,MN,44.30441,-92.79047,geonames
+Willmar,MN,45.12191,-95.04334,geonames
+Windom,MN,43.86635,-95.11694,geonames
+Worthington,MN,43.61996,-95.59640,geonames
+Zumbrota,MN,44.29413,-92.66908,geonames
+Alexandria,MO,40.35949,-91.45543,geonames
+Aurora,MO,36.97089,-93.71798,geonames
+Barnhart,MO,38.34422,-90.39345,geonames
+Bates City,MO,39.00612,-94.07245,geonames
+Bethany,MO,40.26833,-94.02829,geonames
+Bevier,MO,39.74698,-92.56408,geonames
+Bloomsdale,MO,38.00950,-90.21790,geonames
+Bois D Arc,MO,37.25644,-93.50770,nominatim
+Bolivar,MO,37.61448,-93.41047,geonames
+Boonville,MO,38.97364,-92.74324,geonames
+Bowling Green,MO,39.34199,-91.19514,geonames
+Bridgeton,MO,38.76700,-90.41151,geonames
+Brookfield,MO,39.78447,-93.07353,geonames
+Cabool,MO,37.12394,-92.10127,geonames
+California,MO,38.62753,-92.56658,geonames
+Cameron,MO,39.74028,-94.24106,geonames
+Canton,MO,40.12950,-91.51852,geonames
+Cardwell,MO,36.04701,-90.29288,geonames
+Carthage,MO,37.17645,-94.31022,geonames
+Center,MO,39.50810,-91.52877,geonames
+Charleston,MO,36.92089,-89.35063,geonames
+Chillicothe,MO,39.79529,-93.55244,geonames
+Clinton,MO,38.36863,-93.77827,geonames
+Collins,MO,37.89115,-93.62298,geonames
+Columbia,MO,38.95171,-92.33407,geonames
+Concordia,MO,38.98335,-93.56855,geonames
+Cuba,MO,38.06282,-91.40348,geonames
+Dearborn,MO,39.52194,-94.76996,geonames
+Deerfield,MO,37.83865,-94.50607,geonames
+Dexter,MO,36.79589,-89.95787,geonames
+Eagleville,MO,40.46917,-93.98717,geonames
+Eldon,MO,38.34836,-92.58158,geonames
+Ellsinore,MO,36.93422,-90.74679,geonames
+Eolia,MO,39.23588,-91.00819,geonames
+Fair Grove,MO,37.38393,-93.15130,geonames
+Faucett,MO,39.60000,-94.79746,geonames
+Fenton,MO,38.51311,-90.43595,geonames
+Forest City,MO,39.98250,-95.19192,geonames
+Foristell,MO,38.81505,-90.95597,geonames
+Fredericktown,MO,37.55978,-90.29401,geonames
+Fulton,MO,38.84671,-91.94796,geonames
+Gallatin,MO,39.91445,-93.96217,geonames
+Glasgow,MO,39.22725,-92.84658,geonames
+Grain Valley,MO,39.01501,-94.19856,geonames
+Grandview,MO,38.88584,-94.53301,geonames
+Hamilton,MO,39.74362,-93.99827,geonames
+Hannibal,MO,39.70838,-91.35848,geonames
+Harrisonville,MO,38.65334,-94.34884,geonames
+Hayti,MO,36.23368,-89.74953,geonames
+Hazelwood,MO,38.77144,-90.37095,geonames
+Herculaneum,MO,38.26839,-90.38012,geonames
+Higginsville,MO,39.07251,-93.71716,geonames
+Holt,MO,39.45278,-94.34217,geonames
+Jackson,MO,37.38227,-89.66621,geonames
+Jamestown,MO,38.76559,-92.48074,geonames
+Jasper,MO,37.33616,-94.30134,geonames
+Jefferson City,MO,38.57670,-92.17352,geonames
+Jonesburg,MO,38.85338,-91.30599,geonames
+Joplin,MO,37.08423,-94.51328,geonames
+Kansas City,MO,39.09973,-94.57857,geonames
+Kearney,MO,39.36778,-94.36217,geonames
+King City,MO,40.05138,-94.52412,geonames
+Kingdom City,MO,38.95282,-91.93907,geonames
+Koshkonong,MO,36.59589,-91.64570,geonames
+La Plata,MO,40.02337,-92.49158,geonames
+Laddonia,MO,39.24254,-91.64544,geonames
+Lamar,MO,37.49505,-94.27661,geonames
+Lancaster,MO,40.52086,-92.52797,geonames
+Lathrop,MO,39.54834,-94.32995,geonames
+Lebanon,MO,37.68060,-92.66379,geonames
+Liberty,MO,39.24611,-94.41912,geonames
+Louisiana,MO,39.44894,-91.05153,geonames
+Lowry City,MO,38.14003,-93.72688,geonames
+Macon,MO,39.74226,-92.47269,geonames
+Malta Bend,MO,39.19335,-93.36299,geonames
+Mansfield,MO,37.10672,-92.58072,geonames
+Marston,MO,36.51895,-89.61258,geonames
+Maryville,MO,40.34610,-94.87247,geonames
+Matthews,MO,36.75922,-89.58675,geonames
+Mexico,MO,39.16976,-91.88295,geonames
+Milan,MO,40.20224,-93.12521,geonames
+Mineral Point,MO,37.94477,-90.72430,geonames
+Moberly,MO,39.41837,-92.43824,geonames
+Monett,MO,36.92895,-93.92771,geonames
+Mound City,MO,40.13111,-95.23164,geonames
+Mount Vernon,MO,37.10367,-93.81854,geonames
+Mountain View,MO,36.99533,-91.70376,geonames
+Neelyville,MO,36.56172,-90.50622,geonames
+Nelson,MO,38.99474,-93.03270,geonames
+Neosho,MO,36.86896,-94.36800,geonames
+Nevada,MO,37.83921,-94.35467,geonames
+New Florence,MO,38.91032,-91.44822,geonames
+New London,MO,39.58532,-91.40098,geonames
+New Madrid,MO,36.58645,-89.52785,geonames
+Newburg,MO,37.91421,-91.90266,geonames
+Norwood,MO,37.10839,-92.41489,geonames
+Oak Grove,MO,39.00501,-94.12939,geonames
+Owensville,MO,38.34560,-91.50155,geonames
+Ozark,MO,37.02089,-93.20602,geonames
+Pacific,MO,38.48200,-90.74152,geonames
+Palmyra,MO,39.79421,-91.52321,geonames
+Park Hills,MO,37.85422,-90.51818,geonames
+Peculiar,MO,38.71918,-94.45856,geonames
+Perryville,MO,37.72422,-89.86122,geonames
+Pevely,MO,38.28339,-90.39512,geonames
+Platte City,MO,39.37028,-94.78246,geonames
+Poplar Bluff,MO,36.75700,-90.39289,geonames
+Purdy,MO,36.81729,-93.92076,geonames
+Queen City,MO,40.40920,-92.56769,geonames
+Qulin,MO,36.59589,-90.24732,geonames
+Republic,MO,37.12005,-93.48019,geonames
+Rich Hill,MO,38.09642,-94.36106,geonames
+Richland,MO,37.85698,-92.40434,geonames
+Ridgedale,MO,36.50395,-93.22379,geonames
+Rock Port,MO,40.41111,-95.51693,geonames
+Rogersville,MO,37.11700,-93.05573,geonames
+Rolla,MO,37.95143,-91.77127,geonames
+Saint Charles,MO,38.78394,-90.48123,geonames
+Saint James,MO,37.99726,-91.61432,geonames
+Saint Joseph,MO,39.76861,-94.84663,geonames
+Saint Louis,MO,38.62727,-90.19789,geonames
+Saint Peters,MO,38.80033,-90.62651,geonames
+Saint Robert,MO,37.82810,-92.17767,geonames
+Sainte Genevieve,MO,37.98144,-90.04178,geonames
+Salem,MO,37.64560,-91.53598,geonames
+Sarcoxie,MO,37.06923,-94.11660,geonames
+Savannah,MO,39.94166,-94.83025,geonames
+Scott City,MO,37.21672,-89.52453,geonames
+Sedalia,MO,38.70446,-93.22826,geonames
+Seymour,MO,37.14644,-92.76878,geonames
+Shelbina,MO,39.69393,-92.04295,geonames
+Sikeston,MO,36.87672,-89.58786,geonames
+Slater,MO,39.21808,-93.06909,geonames
+Springfield,MO,37.21533,-93.29824,geonames
+Steele,MO,36.08396,-89.82925,geonames
+Strafford,MO,37.26838,-93.11713,geonames
+Sullivan,MO,38.20810,-91.16042,geonames
+Tarkio,MO,40.44028,-95.37776,geonames
+Taylor,MO,39.93810,-91.52377,geonames
+Trenton,MO,40.07890,-93.61661,geonames
+Unionville,MO,40.47696,-93.00326,geonames
+Villa Ridge,MO,38.47255,-90.88680,geonames
+Warrensburg,MO,38.76279,-93.73605,geonames
+Warrenton,MO,38.81144,-91.14154,geonames
+Wayland,MO,40.39449,-91.58321,geonames
+Waynesville,MO,37.82865,-92.20072,geonames
+West Plains,MO,36.72812,-91.85237,geonames
+Willow Springs,MO,36.99228,-91.96987,geonames
+Windsor,MO,38.53224,-93.52215,geonames
+Winston,MO,39.87000,-94.13995,geonames
+Batesville,MS,34.31150,-89.94426,geonames
+Beaumont,MS,31.16935,-88.92004,geonames
+Belden,MS,34.31038,-88.78839,geonames
+Biloxi,MS,30.39603,-88.88531,geonames
+Brookhaven,MS,31.57906,-90.44065,geonames
+Buckatunna,MS,31.53905,-88.52892,geonames
+Byhalia,MS,34.87232,-89.69064,geonames
+Byram,MS,32.17932,-90.24537,geonames
+Canton,MS,32.61264,-90.03675,geonames
+Carthage,MS,32.73264,-89.53618,geonames
+Cleveland,MS,33.74400,-90.72482,geonames
+Coldwater,MS,32.71486,-89.21423,geonames
+Collins,MS,31.64544,-89.55535,geonames
+Columbia,MS,31.25184,-89.83758,geonames
+Columbus,MS,33.49567,-88.42726,geonames
+Como,MS,34.51066,-89.93981,geonames
+Corinth,MS,34.93425,-88.52227,geonames
+Ecru,MS,34.35316,-89.02312,geonames
+Ellisville,MS,31.60405,-89.19561,geonames
+Florence,MS,32.15348,-90.13120,geonames
+Flowood,MS,32.30959,-90.13898,geonames
+Forest,MS,32.36459,-89.47423,geonames
+Greenville,MS,33.40898,-91.05978,geonames
+Greenwood,MS,33.51623,-90.17953,geonames
+Grenada,MS,33.76900,-89.80842,geonames
+Gulfport,MS,30.36742,-89.09282,geonames
+Guntown,MS,34.44316,-88.65978,geonames
+Hattiesburg,MS,31.32712,-89.29034,geonames
+Heidelberg,MS,31.88682,-88.98394,geonames
+Holly Springs,MS,31.31573,-89.97786,geonames
+Houston,MS,33.89845,-88.99923,geonames
+Indianola,MS,33.45095,-90.65509,geonames
+Jackson,MS,32.29876,-90.18481,geonames
+Kosciusko,MS,33.05800,-89.58956,geonames
+Lake,MS,32.34320,-89.32868,geonames
+Lauderdale,MS,32.52069,-88.51170,geonames
+Laurel,MS,31.69405,-89.13061,geonames
+Lawrence,MS,32.32514,-89.23284,geonames
+Leland,MS,33.40539,-90.89760,geonames
+Louisville,MS,33.12374,-89.05506,geonames
+Lucedale,MS,30.92519,-88.59002,geonames
+Lyon,MS,34.21789,-90.54204,geonames
+Madison,MS,32.46181,-90.11536,geonames
+Magee,MS,31.87377,-89.73369,geonames
+Mathiston,MS,33.54012,-89.12423,geonames
+Mccomb,MS,31.24379,-90.45315,geonames
+Meridian,MS,32.36431,-88.70366,geonames
+Morton,MS,32.35376,-89.65452,geonames
+Moss Point,MS,30.41159,-88.53446,geonames
+Mount Pleasant,MS,31.69655,-89.69730,geonames
+Natchez,MS,31.56017,-91.40329,geonames
+New Albany,MS,34.49427,-89.00784,geonames
+New Augusta,MS,31.20263,-89.03668,geonames
+Newton,MS,32.32126,-89.16339,geonames
+Oakland,MS,34.05567,-89.91648,geonames
+Ocean Springs,MS,30.41131,-88.82781,geonames
+Okolona,MS,34.00178,-88.75533,geonames
+Olive Branch,MS,34.96176,-89.82953,geonames
+Oxford,MS,34.36650,-89.51925,geonames
+Pearl,MS,32.27459,-90.13203,geonames
+Pelahatchie,MS,32.31292,-89.79841,geonames
+Picayune,MS,30.52556,-89.67788,geonames
+Pickens,MS,32.88374,-89.97147,geonames
+Poplarville,MS,30.84019,-89.53423,geonames
+Purvis,MS,31.14324,-89.40979,geonames
+Red Banks,MS,34.82815,-89.56453,geonames
+Richland,MS,32.23904,-90.15842,geonames
+Saltillo,MS,34.37649,-88.68172,geonames
+Sandersville,MS,31.78670,-89.03453,geonames
+Scooba,MS,32.82819,-88.47643,geonames
+Senatobia,MS,34.61760,-89.96870,geonames
+Shannon,MS,34.11622,-88.71172,geonames
+Shelby,MS,33.95094,-90.76788,geonames
+Sherman,MS,34.35927,-88.84117,geonames
+Terry,MS,32.09626,-90.29426,geonames
+Tillatoba,MS,33.98484,-89.89676,geonames
+Tishomingo,MS,34.63676,-88.23171,geonames
+Toomsuba,MS,32.41847,-88.50698,geonames
+Tunica,MS,34.68455,-90.38288,geonames
+Tupelo,MS,34.25807,-88.70464,geonames
+Vicksburg,MS,32.35265,-90.87788,geonames
+Walnut,MS,34.94620,-88.89978,geonames
+Water Valley,MS,34.15150,-89.63147,geonames
+West Point,MS,33.60762,-88.65033,geonames
+Wiggins,MS,30.85824,-89.13533,geonames
+Winona,MS,33.48207,-89.72814,geonames
+Belgrade,MT,45.77604,-111.17690,geonames
+Big Timber,MT,45.83494,-109.95546,geonames
+Billings,MT,45.78329,-108.50069,geonames
+Boulder,MT,46.23659,-112.12083,geonames
+Butte,MT,46.01315,-112.53651,nominatim
+Chinook,MT,48.59000,-109.23128,geonames
+Columbia Falls,MT,48.37246,-114.18152,geonames
+Columbus,MT,45.63661,-109.25215,nominatim
+Conrad,MT,48.17025,-111.94613,geonames
+Deer Lodge,MT,46.39576,-112.73004,nominatim
+Dillon,MT,45.21631,-112.63752,geonames
+Glendive,MT,47.10529,-104.71246,geonames
+Great Falls,MT,47.50489,-111.29189,nominatim
+Hardin,MT,45.73248,-107.61203,geonames
+Helena,MT,46.59271,-112.03611,geonames
+Laurel,MT,45.66912,-108.77153,geonames
+Lewistown,MT,47.06247,-109.42824,geonames
+Livingston,MT,45.66244,-110.56104,geonames
+Lolo,MT,46.75881,-114.08094,geonames
+Miles City,MT,46.40834,-105.84056,geonames
+Milltown,MT,46.87131,-113.88177,geonames
+Missoula,MT,46.87215,-113.99400,geonames
+Moore,MT,46.97552,-109.69685,nominatim
+Park City,MT,45.63272,-108.91793,geonames
+Plentywood,MT,48.77475,-104.56246,geonames
+Shelby,MT,48.50526,-111.85697,geonames
+Sidney,MT,47.71668,-104.15633,geonames
+Superior,MT,47.19159,-114.89180,geonames
+Three Forks,MT,45.89261,-111.55145,nominatim
+Whitehall,MT,45.87076,-112.09749,geonames
+Ahoskie,NC,36.28682,-76.98468,geonames
+Apex,NC,35.73265,-78.85029,geonames
+Asheboro,NC,35.70791,-79.81364,geonames
+Belhaven,NC,35.54017,-76.62299,geonames
+Bethel,NC,35.80710,-77.37886,geonames
+Bladenboro,NC,34.53878,-78.78752,geonames
+Burgaw,NC,34.55211,-77.92610,geonames
+Candler,NC,35.53650,-82.69291,geonames
+Candor,NC,35.29514,-79.74532,geonames
+Charlotte,NC,35.22709,-80.84313,geonames
+Chocowinity,NC,35.51266,-77.10051,geonames
+Clinton,NC,34.99795,-78.32333,geonames
+Colfax,NC,36.11264,-80.01448,geonames
+Columbia,NC,35.91766,-76.25215,geonames
+Conover,NC,35.70652,-81.21869,geonames
+Creedmoor,NC,36.12237,-78.68611,geonames
+Delco,NC,34.31572,-78.22472,geonames
+Denver,NC,35.53125,-81.02980,geonames
+Dunn,NC,35.30627,-78.60890,geonames
+Durham,NC,35.99403,-78.89862,geonames
+Edenton,NC,36.05794,-76.60772,geonames
+Elizabeth City,NC,36.29460,-76.25105,geonames
+Elkin,NC,36.24430,-80.84840,geonames
+Evergreen,NC,34.29600,-78.21778,geonames
+Farmville,NC,35.59544,-77.58525,geonames
+Fayetteville,NC,35.05266,-78.87836,geonames
+Flat Rock,NC,35.27123,-82.44151,geonames
+Garner,NC,35.71126,-78.61417,geonames
+Gastonia,NC,35.26208,-81.18730,geonames
+Goldsboro,NC,35.38488,-77.99277,geonames
+Graham,NC,36.06903,-79.40058,geonames
+Grantsboro,NC,35.14044,-76.84244,geonames
+Greensboro,NC,36.07264,-79.79198,geonames
+Greenville,NC,35.61266,-77.36635,geonames
+Hamptonville,NC,36.09847,-80.76035,geonames
+Harrisburg,NC,35.32395,-80.65784,geonames
+Haw River,NC,36.09153,-79.36419,geonames
+Hendersonville,NC,35.31873,-82.46095,geonames
+Hertford,NC,36.19016,-76.46605,geonames
+Hickory,NC,35.73319,-81.34120,geonames
+High Point,NC,35.95569,-80.00532,geonames
+Hope Mills,NC,34.97044,-78.94531,geonames
+Jacksonville,NC,34.75405,-77.43024,geonames
+Jonesville,NC,36.23930,-80.84452,geonames
+Kannapolis,NC,35.48736,-80.62173,geonames
+Kenly,NC,35.59627,-78.12416,geonames
+Kernersville,NC,36.11986,-80.07365,geonames
+Kinston,NC,35.26266,-77.58164,geonames
+Leland,NC,34.25628,-78.04471,geonames
+Lewiston Woodville,NC,36.12293,-77.17663,geonames
+Lexington,NC,35.82403,-80.25338,geonames
+Lillington,NC,35.39933,-78.81585,geonames
+Linwood,NC,35.75069,-80.31783,geonames
+Lumberton,NC,34.61834,-79.01045,geonames
+Marion,NC,35.68401,-82.00927,geonames
+Maxton,NC,34.73516,-79.34893,geonames
+Mc Leansville,NC,36.10736,-79.65864,geonames
+Mebane,NC,36.09597,-79.26696,geonames
+Midland,NC,35.22737,-80.50062,geonames
+Mocksville,NC,35.89403,-80.56145,geonames
+Monroe,NC,34.98543,-80.54951,geonames
+Morehead City,NC,34.72294,-76.72604,geonames
+Mount Airy,NC,36.49930,-80.60729,geonames
+New Bern,NC,35.10849,-77.04411,geonames
+Newport,NC,34.78655,-76.85911,geonames
+Newton,NC,35.66986,-81.22147,geonames
+Oak City,NC,35.96377,-77.30802,geonames
+Pilot Mountain,NC,36.38653,-80.46950,geonames
+Pinetops,NC,35.78849,-77.63775,geonames
+Pleasant Hill,NC,35.87347,-79.48169,geonames
+Plymouth,NC,35.86683,-76.74856,geonames
+Princeton,NC,35.46599,-78.16055,geonames
+Raeford,NC,34.98100,-79.22420,geonames
+Raleigh,NC,35.77210,-78.63861,geonames
+Reidsville,NC,36.35486,-79.66447,geonames
+Rich Square,NC,36.27404,-77.28441,geonames
+Richlands,NC,34.89933,-77.54663,geonames
+Riegelwood,NC,34.33989,-78.22528,geonames
+Rocky Mount,NC,35.93821,-77.79053,geonames
+Rocky Point,NC,34.43517,-77.88776,geonames
+Rural Hall,NC,36.24042,-80.29338,geonames
+Saint Pauls,NC,34.80655,-78.97114,geonames
+Salisbury,NC,35.67097,-80.47423,geonames
+Saluda,NC,35.23623,-82.34928,geonames
+Sanford,NC,35.47988,-79.18030,geonames
+Seaboard,NC,36.49015,-77.44136,geonames
+Selma,NC,35.53655,-78.28444,geonames
+Shelby,NC,35.29235,-81.53565,geonames
+Siler City,NC,35.72347,-79.46224,geonames
+Spring Hope,NC,35.94515,-78.11193,geonames
+Spring Lake,NC,35.16794,-78.97281,geonames
+Statesville,NC,35.78264,-80.88730,geonames
+Stedman,NC,35.01350,-78.69391,geonames
+Stokesdale,NC,36.23708,-79.97948,geonames
+Supply,NC,34.01767,-78.26750,geonames
+Swansboro,NC,34.68766,-77.11912,geonames
+Tar Heel,NC,34.73322,-78.79002,geonames
+Troutman,NC,35.70069,-80.88813,geonames
+Union Grove,NC,35.66516,-76.60910,geonames
+Vanceboro,NC,35.30850,-77.15412,geonames
+Wade,NC,35.16294,-78.73613,geonames
+Wadesboro,NC,34.96821,-80.07673,geonames
+Wake Forest,NC,35.97987,-78.50972,geonames
+Warsaw,NC,34.99933,-78.09110,geonames
+Waynesville,NC,35.48871,-82.98875,geonames
+Whitakers,NC,36.10543,-77.71275,geonames
+Whiteville,NC,34.33878,-78.70307,geonames
+Whitsett,NC,36.07125,-79.56447,geonames
+Wilkesboro,NC,36.14596,-81.16064,geonames
+Williamston,NC,35.85460,-77.05551,geonames
+Wilmington,NC,34.23556,-77.94604,geonames
+Wilson,NC,35.72127,-77.91554,geonames
+Windsor,NC,35.99849,-76.94606,geonames
+Winnabow,NC,34.14934,-78.09360,geonames
+Winston Salem,NC,36.09986,-80.24422,geonames
+Winton,NC,36.39571,-76.93190,geonames
+Youngsville,NC,36.02487,-78.47444,geonames
+Alexander,ND,47.84308,-103.64270,geonames
+Beach,ND,46.91807,-104.00437,geonames
+Belfield,ND,46.88529,-103.19962,geonames
+Bismarck,ND,46.80833,-100.78374,geonames
+Bowman,ND,46.18306,-103.39491,geonames
+Carpio,ND,48.44252,-101.71461,geonames
+Carrington,ND,47.44972,-99.12622,geonames
+Casselton,ND,46.90053,-97.21120,geonames
+Devils Lake,ND,48.11278,-98.86512,geonames
+Dickinson,ND,46.87918,-102.78962,nominatim
+Drayton,ND,48.57110,-97.17785,geonames
+Dunseith,ND,48.81306,-100.06097,geonames
+Fargo,ND,46.87719,-96.78980,geonames
+Fessenden,ND,47.64917,-99.62929,geonames
+Grand Forks,ND,47.92526,-97.03285,geonames
+Grassy Butte,ND,47.39251,-103.24797,geonames
+Hankinson,ND,46.06968,-96.90175,geonames
+Harwood,ND,46.97941,-96.88064,geonames
+Jamestown,ND,46.91054,-98.70844,geonames
+Kenmare,ND,48.67475,-102.08266,geonames
+Killdeer,ND,47.37196,-102.75408,geonames
+Leeds,ND,48.28889,-99.43764,geonames
+Mandan,ND,46.82666,-100.88958,geonames
+Minot,ND,48.23251,-101.29627,geonames
+New Salem,ND,46.84500,-101.41125,geonames
+New Town,ND,47.98085,-102.49018,geonames
+Oakes,ND,46.13858,-98.09038,geonames
+Pembina,ND,48.96638,-97.24368,geonames
+Richardton,ND,46.88390,-102.31573,geonames
+Rugby,ND,48.36889,-99.99625,geonames
+Stanley,ND,48.31724,-102.39045,geonames
+Steele,ND,46.85471,-99.91594,geonames
+Sterling,ND,46.81388,-100.29150,nominatim
+Tioga,ND,48.39724,-102.93824,geonames
+Tower City,ND,46.92275,-97.67399,geonames
+Valley City,ND,46.92331,-98.00315,geonames
+Wahpeton,ND,46.26524,-96.60591,geonames
+Watford City,ND,47.80224,-103.28325,geonames
+West Fargo,ND,46.87497,-96.90036,geonames
+Williston,ND,48.14697,-103.61797,geonames
+Wilton,ND,47.15860,-100.78347,geonames
+Alda,NE,40.87112,-98.46812,geonames
+Alliance,NE,42.09719,-102.87071,nominatim
+Alma,NE,40.09751,-99.36204,geonames
+Aurora,NE,40.86723,-98.00422,geonames
+Beatrice,NE,40.26806,-96.74697,geonames
+Bennet,NE,40.68000,-96.50640,geonames
+Big Springs,NE,41.06138,-102.07435,geonames
+Broken Bow,NE,41.40195,-99.63928,geonames
+Burwell,NE,41.78167,-99.13315,geonames
+Cairo,NE,41.00112,-98.60757,geonames
+Cambridge,NE,40.28195,-100.16569,geonames
+Central City,NE,41.11585,-98.00172,geonames
+Chadron,NE,42.82942,-102.99991,geonames
+Columbus,NE,41.42973,-97.36838,geonames
+Cozad,NE,40.85973,-99.98734,geonames
+Crete,NE,40.62778,-96.96142,geonames
+Doniphan,NE,40.77196,-98.36951,geonames
+Eagle,NE,40.81667,-96.43029,geonames
+Elgin,NE,41.98334,-98.08368,geonames
+Elm Creek,NE,40.71945,-99.37204,geonames
+Fairmont,NE,40.63695,-97.58533,geonames
+Falls City,NE,40.06084,-95.60193,geonames
+Fremont,NE,41.43333,-96.49808,geonames
+Geneva,NE,40.52695,-97.59588,geonames
+Genoa,NE,41.44862,-97.73061,geonames
+Gibbon,NE,40.74835,-98.84480,geonames
+Gordon,NE,42.80472,-102.20322,geonames
+Gothenburg,NE,40.92773,-100.16199,nominatim
+Grand Island,NE,40.92501,-98.34201,geonames
+Greenwood,NE,40.96278,-96.44112,geonames
+Gretna,NE,41.14083,-96.23974,geonames
+Hastings,NE,40.58612,-98.38839,geonames
+Hebron,NE,40.16639,-97.58588,geonames
+Henderson,NE,40.77973,-97.81227,geonames
+Hershey,NE,41.15861,-101.00265,geonames
+Holdrege,NE,40.44029,-99.36982,geonames
+Jackson,NE,42.44861,-96.56476,geonames
+Laurel,NE,42.42944,-97.08977,geonames
+Lexington,NE,40.78084,-99.74150,geonames
+Lincoln,NE,40.80000,-96.66696,geonames
+Milford,NE,40.77445,-97.05059,geonames
+Norfolk,NE,42.02834,-97.41700,geonames
+North Platte,NE,41.12389,-100.76542,geonames
+Ogallala,NE,41.12483,-101.71896,nominatim
+Omaha,NE,41.25626,-95.94043,geonames
+Oneill,NE,42.45778,-98.64759,geonames
+Ord,NE,41.60334,-98.92620,geonames
+Overton,NE,40.73862,-99.53761,geonames
+Palmyra,NE,40.70445,-96.38751,geonames
+Plainview,NE,42.34973,-97.79201,geonames
+Roca,NE,40.65750,-96.65807,geonames
+Saint Paul,NE,41.21473,-98.45812,geonames
+Schuyler,NE,41.44723,-97.05948,geonames
+Scottsbluff,NE,41.86663,-103.66717,geonames
+Seward,NE,40.90695,-97.09892,geonames
+Shelby,NE,41.19224,-97.42532,geonames
+Sidney,NE,41.14487,-102.97674,nominatim
+South Sioux City,NE,42.47388,-96.41364,geonames
+Superior,NE,40.02085,-98.07004,geonames
+Syracuse,NE,40.65722,-96.18640,geonames
+Tecumseh,NE,40.36667,-96.19612,geonames
+Trenton,NE,40.17555,-101.01294,geonames
+Valentine,NE,42.87278,-100.55097,geonames
+Valley,NE,41.31278,-96.34614,geonames
+Waco,NE,40.89696,-97.46338,geonames
+Wahoo,NE,41.21139,-96.62030,geonames
+Wayne,NE,42.23056,-97.01782,geonames
+West Point,NE,41.84167,-96.70864,geonames
+Wisner,NE,41.98722,-96.91421,geonames
+Wood River,NE,40.82057,-98.60007,geonames
+York,NE,40.86807,-97.59200,geonames
+Auburn,NH,43.00453,-71.34840,geonames
+Barrington,NH,43.22286,-71.04701,geonames
+Bow,NH,43.13203,-71.54924,geonames
+Candia,NH,43.07786,-71.27673,geonames
+Concord,NH,43.20814,-71.53757,geonames
+Enfield,NH,43.64063,-72.14398,geonames
+Epping,NH,43.03342,-71.07423,geonames
+Gorham,NH,44.38784,-71.17313,geonames
+Greenland,NH,43.03620,-70.83283,geonames
+Hudson,NH,42.76481,-71.43979,geonames
+Lebanon,NH,43.64229,-72.25176,geonames
+Londonderry,NH,42.86509,-71.37395,geonames
+Merrimack,NH,42.86509,-71.49340,geonames
+New Hampton,NH,43.60563,-71.65424,geonames
+Northwood,NH,43.19425,-71.15090,geonames
+Portsmouth,NH,43.07704,-70.75766,geonames
+Raymond,NH,43.03620,-71.18340,geonames
+Walpole,NH,43.07952,-72.42592,geonames
+Warner,NH,43.28063,-71.81675,geonames
+West Chesterfield,NH,42.90425,-72.51564,geonames
+Avenel,NJ,40.58038,-74.28515,geonames
+Bloomsbury,NJ,40.65399,-75.08656,geonames
+Bordentown,NJ,40.14622,-74.71183,geonames
+Bound Brook,NJ,40.56844,-74.53849,geonames
+Budd Lake,NJ,40.87121,-74.73405,geonames
+Burlington,NJ,40.07122,-74.86489,geonames
+Carlstadt,NJ,40.84038,-74.09070,geonames
+Carteret,NJ,40.57733,-74.22820,geonames
+Cherry Hill,NJ,39.93484,-75.03073,geonames
+Clementon,NJ,39.81150,-74.98294,geonames
+Clinton,NJ,40.63677,-74.90989,geonames
+Columbia,NJ,40.92621,-75.09268,geonames
+Cranbury,NJ,40.31622,-74.51376,geonames
+Delaware,NJ,40.89288,-75.06462,geonames
+East Brunswick,NJ,40.42788,-74.41598,geonames
+East Rutherford,NJ,40.83399,-74.09709,geonames
+Edison,NJ,40.51872,-74.41210,geonames
+Elizabeth,NJ,40.66399,-74.21070,geonames
+Elizabethport,NJ,40.65010,-74.18709,geonames
+Fairfield,NJ,40.88371,-74.30598,geonames
+Flemington,NJ,40.51233,-74.85933,geonames
+Franklinville,NJ,39.61817,-75.07573,geonames
+Hampton,NJ,40.70704,-74.95600,geonames
+Hillsborough,NJ,40.50600,-74.67400,geonames
+Jersey City,NJ,40.72816,-74.07764,geonames
+Kearny,NJ,40.76843,-74.14542,geonames
+Ledgewood,NJ,40.88121,-74.65599,geonames
+Linden,NJ,40.62205,-74.24459,geonames
+Mahwah,NJ,41.08871,-74.14376,geonames
+Monmouth Junction,NJ,40.37900,-74.54654,geonames
+Monroe Township,NJ,40.31789,-74.41182,geonames
+Montague,NJ,41.30315,-74.79350,geonames
+Mount Holly,NJ,39.99289,-74.78766,geonames
+Mount Laurel,NJ,39.93400,-74.89100,geonames
+Newark,NJ,40.73566,-74.17237,geonames
+Newfield,NJ,39.54688,-75.02636,geonames
+North Bergen,NJ,40.80427,-74.01208,geonames
+North Brunswick,NJ,40.45400,-74.48200,geonames
+Palisades Park,NJ,40.84816,-73.99764,geonames
+Palmyra,NJ,40.00706,-75.02823,geonames
+Paulsboro,NJ,39.83039,-75.24046,geonames
+Penns Grove,NJ,39.72956,-75.46797,geonames
+Pennsauken,NJ,39.95622,-75.05795,geonames
+Perth Amboy,NJ,40.50677,-74.26542,geonames
+Phillipsburg,NJ,40.69371,-75.19018,geonames
+Richwood,NJ,39.72261,-75.16546,geonames
+Ridgefield,NJ,40.83427,-74.00875,geonames
+Ringoes,NJ,40.42899,-74.86767,geonames
+Riverton,NJ,40.01150,-75.01489,geonames
+Roebling,NJ,40.11594,-74.78627,geonames
+Rosenhayn,NJ,39.47817,-75.13129,geonames
+Secaucus,NJ,40.78955,-74.05653,geonames
+South Amboy,NJ,40.47788,-74.29070,geonames
+South Plainfield,NJ,40.57927,-74.41154,geonames
+Thorofare,NJ,39.84234,-75.19629,geonames
+Trenton,NJ,40.21705,-74.74294,geonames
+Vineland,NJ,39.48623,-75.02573,geonames
+Woodbridge,NJ,40.55760,-74.28459,geonames
+Alamogordo,NM,32.89953,-105.96027,geonames
+Albuquerque,NM,35.08449,-106.65114,geonames
+Algodones,NM,35.38059,-106.47919,geonames
+Artesia,NM,32.84233,-104.40330,geonames
+Aztec,NM,36.82223,-107.99285,geonames
+Belen,NM,34.66284,-106.77642,geonames
+Bernalillo,NM,35.30004,-106.55114,geonames
+Carlsbad,NM,32.42067,-104.22884,geonames
+Carrizozo,NM,33.64174,-105.87721,geonames
+Casa Blanca,NM,35.04560,-107.47144,geonames
+Clayton,NM,36.45169,-103.18410,geonames
+Clines Corners,NM,35.00950,-105.66918,geonames
+Clovis,NM,34.40480,-103.20523,geonames
+Deming,NM,32.26870,-107.75864,geonames
+Eunice,NM,32.43734,-103.15908,geonames
+Farmington,NM,36.72806,-108.21869,geonames
+Flora Vista,NM,36.79445,-108.08035,geonames
+Gallup,NM,35.52808,-108.74258,geonames
+Hatch,NM,32.66536,-107.15307,geonames
+Hobbs,NM,32.70261,-103.13604,geonames
+Jal,NM,32.11318,-103.19351,geonames
+Jamestown,NM,35.47080,-108.44206,geonames
+Las Cruces,NM,32.31232,-106.77834,geonames
+Las Vegas,NM,35.59393,-105.22390,geonames
+Lemitar,NM,34.15979,-106.91031,geonames
+Logan,NM,35.36533,-103.41079,geonames
+Lordsburg,NM,32.35036,-108.70866,geonames
+Los Lunas,NM,34.80617,-106.73336,geonames
+Loving,NM,32.28623,-104.09577,geonames
+Lovington,NM,32.94401,-103.34855,geonames
+Melrose,NM,34.43035,-103.63246,geonames
+Milan,NM,35.16976,-107.89089,geonames
+Moriarty,NM,34.99005,-106.04919,geonames
+Portales,NM,34.18619,-103.33440,geonames
+Raton,NM,36.90336,-104.43915,geonames
+Roswell,NM,33.39437,-104.52491,geonames
+San Jon,NM,35.10756,-103.32856,geonames
+Santa Rosa,NM,34.93867,-104.68249,geonames
+Santa Teresa,NM,31.85594,-106.63916,geonames
+Springer,NM,36.36114,-104.59527,geonames
+Tatum,NM,33.25706,-103.31773,geonames
+Texico,NM,34.38869,-103.05134,geonames
+Tinnie,NM,33.37065,-105.22637,geonames
+Tucumcari,NM,35.17191,-103.72686,geonames
+Tularosa,NM,33.07397,-106.01860,geonames
+Vado,NM,32.11176,-106.66250,geonames
+Vaughn,NM,34.60173,-105.20833,geonames
+Battle Mountain,NV,40.64213,-116.93427,geonames
+Carlin,NV,40.71381,-116.10397,geonames
+Carson City,NV,39.16380,-119.76740,geonames
+Elko,NV,40.83242,-115.76312,geonames
+Ely,NV,39.24744,-114.88863,geonames
+Fallon,NV,39.47353,-118.77737,geonames
+Fernley,NV,39.60797,-119.25183,geonames
+Gardnerville,NV,38.94130,-119.74962,geonames
+Hawthorne,NV,38.52464,-118.62458,geonames
+Henderson,NV,36.03970,-114.98194,geonames
+Imlay,NV,40.66074,-118.15042,geonames
+Indian Springs,NV,36.56968,-115.67058,geonames
+Jackpot,NV,41.98324,-114.67476,geonames
+Jean,NV,35.77887,-115.32388,geonames
+Las Vegas,NV,36.17497,-115.13722,geonames
+Lovelock,NV,40.18013,-118.47473,nominatim
+MC DERMITT,NV,41.99739,-117.71820,geonames
+Mesquite,NV,36.80553,-114.06719,geonames
+Minden,NV,38.95407,-119.76573,geonames
+Moapa,NV,36.67580,-114.62082,geonames
+North Las Vegas,NV,36.19886,-115.11750,geonames
+Reno,NV,39.52963,-119.81380,geonames
+Searchlight,NV,35.46527,-114.91970,geonames
+Sparks,NV,39.53491,-119.75269,geonames
+Tonopah,NV,38.06716,-117.23008,geonames
+Wells,NV,41.11159,-114.96449,geonames
+West Wendover,NV,40.73910,-114.07335,geonames
+Winnemucca,NV,40.97296,-117.73568,geonames
+Yerington,NV,38.98575,-119.16293,geonames
+Albany,NY,42.65258,-73.75623,geonames
+Apalachin,NY,42.06952,-76.15465,geonames
+Avon,NY,42.91201,-77.74556,geonames
+Bath,NY,42.33702,-77.31776,geonames
+Belmont,NY,42.22312,-78.03445,geonames
+Bergen,NY,43.08534,-77.94223,geonames
+Binghamton,NY,42.09869,-75.91797,geonames
+Brewerton,NY,43.23812,-76.14076,geonames
+Bronx,NY,40.84985,-73.86641,geonames
+Buffalo,NY,42.88645,-78.87837,geonames
+Campbell,NY,42.23313,-77.19747,geonames
+Canaan,NY,42.41203,-73.44706,geonames
+Canajoharie,NY,42.90563,-74.57181,geonames
+Canastota,NY,43.07951,-75.75074,geonames
+Castle Creek,NY,42.22758,-75.91825,geonames
+Castleton On Hudson,NY,42.51841,-73.75123,geonames
+Cayuta,NY,42.28174,-76.69689,geonames
+Central Square,NY,43.28674,-76.14604,geonames
+Champlain,NY,44.98643,-73.44653,geonames
+Clifton Park,NY,42.86563,-73.77095,geonames
+Copiague,NY,40.68149,-73.39984,geonames
+Corfu,NY,42.96006,-78.40558,geonames
+Dansville,NY,42.56090,-77.69611,geonames
+East Syracuse,NY,43.06534,-76.07853,geonames
+Elmira,NY,42.08980,-76.80773,geonames
+Fort Ann,NY,43.41424,-73.48761,geonames
+Fort Edward,NY,43.26702,-73.58456,geonames
+Fultonville,NY,42.94785,-74.37041,geonames
+Gansevoort,NY,43.19618,-73.65178,geonames
+Glenmont,NY,42.60480,-73.76957,geonames
+Harpursville,NY,42.17841,-75.62463,geonames
+Henrietta,NY,43.05923,-77.61222,geonames
+Hogansburg,NY,44.97394,-74.66324,geonames
+Horseheads,NY,42.16702,-76.82051,geonames
+Irving,NY,42.56756,-79.11282,geonames
+Islandia,NY,40.80426,-73.16900,geonames
+Jamestown,NY,42.09700,-79.23533,geonames
+Jordan,NY,43.06534,-76.47299,geonames
+La Fayette,NY,42.89229,-76.10520,geonames
+Lancaster,NY,42.90061,-78.67031,geonames
+Lewis,NY,44.27505,-73.56569,geonames
+Limestone,NY,42.02729,-78.62947,geonames
+Liverpool,NY,43.10646,-76.21770,geonames
+Livingston,NY,42.14203,-73.77791,geonames
+Mc Graw,NY,42.59618,-76.09326,geonames
+Medford,NY,40.81760,-73.00011,geonames
+Montezuma,NY,43.01006,-76.70328,geonames
+Montgomery,NY,41.52759,-74.23682,geonames
+New Hampton,NY,41.41093,-74.40710,geonames
+Newburgh,NY,41.50343,-74.01042,geonames
+Niagara Falls,NY,43.09450,-79.05671,geonames
+Nichols,NY,42.02174,-76.36688,geonames
+Oneonta,NY,42.45286,-75.06377,geonames
+Otego,NY,42.39730,-75.17350,geonames
+Painted Post,NY,42.16202,-77.09414,geonames
+Parish,NY,43.40618,-76.12576,geonames
+Peru,NY,44.57838,-73.52680,geonames
+Phelps,NY,42.95756,-77.05747,geonames
+Plattsburgh,NY,44.69949,-73.45291,geonames
+Pulaski,NY,43.56701,-76.12770,geonames
+Queensbury,NY,43.37729,-73.61317,geonames
+Randolph,NY,42.16201,-78.97532,geonames
+Red Creek,NY,43.24729,-76.72356,geonames
+Ripley,NY,42.26700,-79.71060,geonames
+Rochester,NY,43.15478,-77.61556,geonames
+Rome,NY,43.21285,-75.45573,geonames
+Salamanca,NY,42.15784,-78.71503,geonames
+Sanborn,NY,43.13672,-78.88476,geonames
+Sangerfield,NY,42.91396,-75.37906,geonames
+Schenectady,NY,42.81424,-73.93957,geonames
+Seneca Falls,NY,42.91062,-76.79662,geonames
+Syracuse,NY,43.04812,-76.14742,geonames
+Ticonderoga,NY,43.84867,-73.42345,geonames
+Tully,NY,42.79812,-76.10937,geonames
+Utica,NY,43.10090,-75.23266,geonames
+Waterloo,NY,42.90479,-76.86274,geonames
+Watertown,NY,43.97478,-75.91076,geonames
+Weedsport,NY,43.04868,-76.56272,geonames
+West Coxsackie,NY,42.36064,-73.81679,geonames
+Wolcott,NY,43.22062,-76.81496,geonames
+Yorkshire,NY,42.53006,-78.47280,geonames
+Akron,OH,41.08144,-81.51901,geonames
+Alvada,OH,41.05033,-83.40187,geonames
+Amherst,OH,41.39782,-82.22238,geonames
+Anna,OH,40.39449,-84.17272,geonames
+Ashland,OH,40.86867,-82.31822,geonames
+Ashville,OH,39.71562,-82.95296,geonames
+Austinburg,OH,41.77200,-80.85453,geonames
+Avon,OH,41.45171,-82.03542,geonames
+Barberton,OH,41.01283,-81.60512,geonames
+Beaverdam,OH,40.83339,-83.97661,geonames
+Bedford,OH,41.39311,-81.53651,geonames
+Bellefontaine,OH,40.36116,-83.75966,geonames
+Bellville,OH,40.62006,-82.51072,geonames
+Belmont,OH,39.72950,-84.13966,geonames
+Berea,OH,41.36616,-81.85430,geonames
+Bidwell,OH,38.91869,-82.29904,geonames
+Bradner,OH,41.32422,-83.43854,geonames
+Broadview Heights,OH,41.31394,-81.68513,geonames
+Brookville,OH,39.83672,-84.41134,geonames
+Bucyrus,OH,40.80839,-82.97546,geonames
+Burbank,OH,40.98867,-81.99487,geonames
+Caldwell,OH,39.74785,-81.51651,geonames
+Cambridge,OH,40.03118,-81.58846,geonames
+Canton,OH,40.79895,-81.37845,geonames
+Carey,OH,40.95256,-83.38242,geonames
+Carroll,OH,39.79895,-82.70100,geonames
+Carrollton,OH,40.57284,-81.08565,geonames
+Chillicothe,OH,39.33312,-82.98240,geonames
+Cincinnati,OH,39.12711,-84.51439,geonames
+Circleville,OH,39.60062,-82.94601,geonames
+Cleveland,OH,41.49950,-81.69541,geonames
+Clyde,OH,41.30422,-82.97519,geonames
+Columbus,OH,39.96118,-82.99879,geonames
+Conneaut,OH,41.94756,-80.55424,geonames
+Coolville,OH,39.22174,-81.79736,geonames
+Coshocton,OH,40.27202,-81.85958,geonames
+Dalton,OH,40.79894,-81.69541,geonames
+Dayton,OH,39.75895,-84.19161,geonames
+Delaware,OH,40.29867,-83.06797,geonames
+Delphos,OH,40.84338,-84.34162,geonames
+Delta,OH,41.57366,-84.00522,geonames
+Diamond,OH,41.09895,-81.02287,geonames
+Dover,OH,40.52062,-81.47401,geonames
+Eaton,OH,39.74394,-84.63662,geonames
+Edon,OH,41.55644,-84.76885,geonames
+Elyria,OH,41.36838,-82.10765,geonames
+Etna,OH,39.95729,-82.68183,geonames
+Fairborn,OH,39.82089,-84.01938,geonames
+Findlay,OH,41.04422,-83.64993,geonames
+Franklin,OH,39.55895,-84.30411,geonames
+Fremont,OH,41.35033,-83.12186,geonames
+Galion,OH,40.73367,-82.78990,geonames
+Gallipolis,OH,38.80980,-82.20237,geonames
+Geneva,OH,39.66201,-82.43349,geonames
+Genoa,OH,40.78284,-81.46651,geonames
+Girard,OH,41.15395,-80.70147,geonames
+Grafton,OH,41.27255,-82.05459,geonames
+Greenville,OH,40.10283,-84.63301,geonames
+Groveport,OH,39.87840,-82.88379,geonames
+Hannibal,OH,39.66730,-80.87204,geonames
+Harrison,OH,39.26200,-84.81995,geonames
+Hebron,OH,39.96173,-82.49127,geonames
+Holland,OH,41.62172,-83.71160,geonames
+Hubbard,OH,41.15645,-80.56924,geonames
+Ironton,OH,38.53675,-82.68294,geonames
+Jackson,OH,39.05202,-82.63655,geonames
+Jeffersonville,OH,39.65367,-83.56381,geonames
+Kent,OH,41.15367,-81.35789,geonames
+Kingsville,OH,41.89089,-80.67619,geonames
+Lancaster,OH,39.71368,-82.59933,geonames
+Lebanon,OH,39.43534,-84.20299,geonames
+Lima,OH,40.74255,-84.10523,geonames
+Lockbourne,OH,39.80923,-82.97240,geonames
+London,OH,39.88645,-83.44825,geonames
+Lore City,OH,39.98479,-81.45845,geonames
+Lowellville,OH,41.03534,-80.53646,geonames
+Madison,OH,41.77116,-81.04982,geonames
+Malvern,OH,40.69173,-81.18121,geonames
+Mansfield,OH,40.75839,-82.51545,geonames
+Mantua,OH,41.28394,-81.22399,geonames
+Marengo,OH,40.40089,-82.81073,geonames
+Marietta,OH,39.41535,-81.45484,geonames
+Marion,OH,40.58867,-83.12852,geonames
+Mason,OH,39.36006,-84.30994,geonames
+Massillon,OH,40.79672,-81.52151,geonames
+Maumee,OH,41.56283,-83.65382,geonames
+Mendon,OH,40.67338,-84.51884,geonames
+Middletown,OH,39.51506,-84.39828,geonames
+Millbury,OH,41.56616,-83.42465,geonames
+Millersport,OH,39.90006,-82.53405,geonames
+Monroe,OH,39.44034,-84.36216,geonames
+Monroeville,OH,41.24422,-82.69629,geonames
+Montpelier,OH,41.58450,-84.60551,geonames
+Mount Eaton,OH,40.69450,-81.70318,geonames
+Mount Gilead,OH,40.54923,-82.82740,geonames
+Napoleon,OH,41.39227,-84.12522,geonames
+New Carlisle,OH,39.93617,-84.02549,geonames
+New Concord,OH,39.99368,-81.73402,geonames
+New Paris,OH,39.85699,-84.79329,geonames
+New Philadelphia,OH,40.48979,-81.44567,geonames
+New Springfield,OH,40.91728,-80.60618,geonames
+Newcomerstown,OH,40.27229,-81.60595,geonames
+Newton Falls,OH,41.18839,-80.97815,geonames
+North Baltimore,OH,41.18283,-83.67827,geonames
+North Canton,OH,40.87589,-81.40234,geonames
+North Jackson,OH,41.10006,-80.85731,geonames
+North Lima,OH,40.94839,-80.65896,geonames
+Norwalk,OH,41.24255,-82.61573,geonames
+Oregon,OH,41.64366,-83.48688,geonames
+Orrville,OH,40.84367,-81.76402,geonames
+Parkman,OH,41.37061,-81.06510,geonames
+Paulding,OH,41.13811,-84.58051,geonames
+Perrysburg,OH,41.55700,-83.62716,geonames
+Port Clinton,OH,41.51200,-82.93769,geonames
+Quaker City,OH,39.97007,-81.29928,geonames
+Ravenna,OH,41.15756,-81.24205,geonames
+Richfield,OH,41.23978,-81.63818,geonames
+Rittman,OH,40.97811,-81.78208,geonames
+Rockbridge,OH,39.57979,-82.52210,geonames
+Rossford,OH,41.60977,-83.56438,geonames
+Sandusky,OH,41.44894,-82.70796,geonames
+Sardinia,OH,39.00784,-83.80854,geonames
+Seville,OH,41.01006,-81.86236,geonames
+Shelby,OH,40.88145,-82.66184,geonames
+Sidney,OH,40.28422,-84.15550,geonames
+South Vienna,OH,39.92700,-83.61242,geonames
+Springfield,OH,39.92423,-83.80882,geonames
+Steubenville,OH,40.36979,-80.63396,geonames
+Strasburg,OH,40.59478,-81.52679,geonames
+Sunbury,OH,40.24256,-82.85907,geonames
+Tiffin,OH,41.11450,-83.17797,geonames
+Tipp City,OH,39.95839,-84.17216,geonames
+Toledo,OH,41.66394,-83.55521,geonames
+Troy,OH,40.03950,-84.20328,geonames
+Twinsburg,OH,41.31256,-81.44011,geonames
+Upper Sandusky,OH,40.82728,-83.28131,geonames
+Vandalia,OH,39.89061,-84.19883,geonames
+Wadsworth,OH,41.02561,-81.72985,geonames
+Wapakoneta,OH,40.56783,-84.19356,geonames
+Warren,OH,41.23756,-80.81842,geonames
+Waterville,OH,41.50089,-83.71827,geonames
+Wauseon,OH,41.54922,-84.14161,geonames
+Waverly,OH,39.12673,-82.98546,geonames
+West Unity,OH,41.58616,-84.43495,geonames
+Willard,OH,41.05311,-82.72629,geonames
+Willoughby,OH,41.63977,-81.40650,geonames
+Wilmington,OH,39.44534,-83.82854,geonames
+Wooster,OH,40.80517,-81.93646,geonames
+Youngstown,OH,41.09978,-80.64952,geonames
+Zanesville,OH,39.94035,-82.01319,geonames
+Ada,OK,34.77453,-96.67834,geonames
+Afton,OK,36.69369,-94.96302,geonames
+Allen,OK,34.87898,-96.41251,geonames
+Altus,OK,34.63813,-99.33398,geonames
+Alva,OK,36.80499,-98.66718,geonames
+Anadarko,OK,35.07256,-98.24366,geonames
+Ardmore,OK,34.17426,-97.14363,geonames
+Arnett,OK,36.13504,-99.77484,geonames
+Atoka,OK,34.38593,-96.12833,geonames
+Bartlesville,OK,36.74731,-95.98082,geonames
+Big Cabin,OK,36.53787,-95.22136,geonames
+Billings,OK,36.52892,-97.44394,geonames
+Blackwell,OK,36.80448,-97.28282,geonames
+Boise City,OK,36.72947,-102.51324,geonames
+Braman,OK,36.92364,-97.33366,geonames
+Broken Arrow,OK,36.05260,-95.79082,geonames
+Broken Bow,OK,34.02928,-94.73910,geonames
+CHANDLER,OK,35.70173,-96.88086,geonames
+Calera,OK,33.93454,-96.42860,geonames
+Calumet,OK,35.60116,-98.11867,geonames
+Checotah,OK,35.47010,-95.52304,geonames
+Cherokee,OK,36.75447,-98.35674,geonames
+Chickasha,OK,35.05257,-97.93643,geonames
+Choctaw,OK,35.49756,-97.26892,geonames
+Chouteau,OK,36.18593,-95.34302,geonames
+Clinton,OK,35.51561,-98.96731,geonames
+Copan,OK,36.89758,-95.92609,geonames
+Davis,OK,34.50453,-97.11946,geonames
+Dewey,OK,36.79592,-95.93554,geonames
+Drumright,OK,35.98840,-96.60113,geonames
+Duncan,OK,34.50230,-97.95781,geonames
+Durant,OK,33.99399,-96.37082,geonames
+Edmond,OK,35.65283,-97.47810,geonames
+El Reno,OK,35.53227,-97.95505,geonames
+Elk City,OK,35.41199,-99.40426,geonames
+Enid,OK,36.39559,-97.87839,geonames
+Erick,OK,35.21533,-99.86649,geonames
+Eufaula,OK,35.28722,-95.58250,geonames
+Geary,OK,35.63116,-98.31729,geonames
+Grant,OK,33.94316,-95.51357,geonames
+Guthrie,OK,35.87894,-97.42532,geonames
+Guymon,OK,36.68280,-101.48155,geonames
+Heavener,OK,34.88927,-94.60078,geonames
+Hennessey,OK,36.10920,-97.89867,geonames
+Henryetta,OK,35.43983,-95.98194,geonames
+Hinton,OK,35.47144,-98.35562,geonames
+Hooker,OK,36.86003,-101.21350,geonames
+Hugo,OK,34.01066,-95.50968,geonames
+Idabel,OK,33.89566,-94.82633,geonames
+Kingfisher,OK,35.86143,-97.93172,geonames
+Kiowa,OK,34.72065,-95.89916,geonames
+Lawton,OK,34.60869,-98.39033,geonames
+Lindsay,OK,34.83480,-97.60253,geonames
+Madill,OK,34.09038,-96.77167,geonames
+Marietta,OK,33.93704,-97.11668,geonames
+Marlow,OK,34.64813,-97.95809,geonames
+McAlester,OK,34.93343,-95.76971,geonames
+Muldrow,OK,35.40620,-94.59883,geonames
+Muskogee,OK,35.74788,-95.36969,geonames
+Newcastle,OK,35.24729,-97.59976,geonames
+Newkirk,OK,36.88225,-97.05337,geonames
+Ninnekah,OK,34.94785,-97.92393,geonames
+Norman,OK,35.22257,-97.43948,geonames
+Nowata,OK,36.70065,-95.63803,geonames
+Okemah,OK,35.43259,-96.30501,geonames
+Oklahoma City,OK,35.46756,-97.51643,geonames
+Okmulgee,OK,35.62344,-95.96055,geonames
+Oologah,OK,36.44704,-95.70832,geonames
+Pauls Valley,OK,34.74008,-97.22225,geonames
+Pawnee,OK,36.33783,-96.80392,geonames
+Perkins,OK,35.97394,-97.03364,geonames
+Perry,OK,36.28949,-97.28810,geonames
+Poteau,OK,35.05371,-94.62356,geonames
+Pryor,OK,36.30843,-95.31691,geonames
+Randlett,OK,34.17731,-98.46367,geonames
+Red Rock,OK,36.45921,-97.17893,geonames
+Roland,OK,35.42120,-94.51466,geonames
+S Coffeyville,OK,36.99452,-95.62026,nominatim
+Sapulpa,OK,35.99870,-96.11417,geonames
+Sayre,OK,35.29116,-99.64010,geonames
+Seiling,OK,36.14810,-98.92426,geonames
+Seminole,OK,35.22452,-96.67057,geonames
+Shattuck,OK,36.27614,-99.88276,geonames
+Shawnee,OK,35.32729,-96.92530,geonames
+Springer,OK,34.31454,-97.14279,geonames
+Stillwater,OK,36.11561,-97.05837,geonames
+Stringtown,OK,34.46676,-96.05333,geonames
+Stroud,OK,35.74868,-96.65807,geonames
+Texhoma,OK,36.50503,-101.78294,geonames
+Thackerville,OK,33.79344,-97.14307,geonames
+Thomas,OK,35.74422,-98.74758,geonames
+Tonkawa,OK,36.67837,-97.31004,geonames
+Tulsa,OK,36.15398,-95.99277,geonames
+Tupelo,OK,34.60481,-96.42417,geonames
+Union City,OK,35.39172,-97.94144,geonames
+Valliant,OK,34.00233,-95.09384,geonames
+Vinita,OK,36.63869,-95.15413,geonames
+Walters,OK,34.35981,-98.30783,geonames
+Warner,OK,35.49426,-95.30552,geonames
+Watonga,OK,35.84477,-98.41313,geonames
+Watts,OK,36.10925,-94.57022,geonames
+Waurika,OK,34.16704,-97.99754,geonames
+Weatherford,OK,35.52616,-98.70757,geonames
+Webbers Falls,OK,35.51093,-95.12996,geonames
+Welch,OK,36.87369,-95.09580,geonames
+Woodward,OK,36.43365,-99.39039,geonames
+Wynnewood,OK,34.64342,-97.16447,geonames
+Yukon,OK,35.50672,-97.76254,geonames
+Albany,OR,44.63651,-123.10593,nominatim
+Aurora,OR,45.23105,-122.75504,nominatim
+Baker City,OR,44.77487,-117.83438,geonames
+Boardman,OR,45.83986,-119.70058,geonames
+Halsey,OR,44.38401,-123.10981,geonames
+Hermiston,OR,45.84041,-119.28946,geonames
+Huntington,OR,44.35127,-117.26657,geonames
+La Grande,OR,45.32458,-118.08772,geonames
+Madras,OR,44.63345,-121.12949,geonames
+Ontario,OR,44.02655,-116.96294,geonames
+Pendleton,OR,45.67207,-118.78860,geonames
+Portland,OR,45.52345,-122.67621,geonames
+Salem,OR,44.94290,-123.03510,geonames
+Stanfield,OR,45.78041,-119.21724,geonames
+Troutdale,OR,45.53929,-122.38731,nominatim
+Umatilla,OR,45.91735,-119.34252,geonames
+Wasco,OR,45.59179,-120.69811,geonames
+Alexandria,PA,40.55646,-78.09778,geonames
+Allentown,PA,40.60843,-75.49018,geonames
+Altoona,PA,40.51868,-78.39474,geonames
+Annville,PA,40.32954,-76.51524,geonames
+Ashland,PA,40.78175,-76.34578,geonames
+Avis,PA,41.18479,-77.31386,geonames
+Baden,PA,40.63507,-80.22812,geonames
+Bedford,PA,40.01869,-78.50391,geonames
+Bellefonte,PA,40.91339,-77.77833,geonames
+Bensalem,PA,40.10455,-74.95128,geonames
+Bentleyville,PA,40.11674,-80.00839,geonames
+Bethel,PA,40.47454,-76.29134,geonames
+Blairsville,PA,40.43118,-79.26087,geonames
+Blakeslee,PA,41.09259,-75.59269,geonames
+Bloomsburg,PA,41.00370,-76.45495,geonames
+Blossburg,PA,41.67952,-77.06386,geonames
+Bowmansville,PA,40.19676,-76.01744,geonames
+Breezewood,PA,39.99925,-78.23862,geonames
+Brogue,PA,39.87177,-76.48302,geonames
+Brookville,PA,41.16117,-79.08309,geonames
+Carlisle,PA,40.20148,-77.18887,geonames
+Chambersburg,PA,39.93759,-77.66110,geonames
+Clairton,PA,40.29229,-79.88171,geonames
+Claysburg,PA,40.29674,-78.44974,geonames
+Clearfield,PA,41.02728,-78.43919,geonames
+Cochranton,PA,41.52005,-80.04839,geonames
+Coopersburg,PA,40.51149,-75.39046,geonames
+Coudersport,PA,41.77479,-78.02056,geonames
+Croydon,PA,40.08733,-74.90350,geonames
+Dalton,PA,41.53424,-75.73603,geonames
+Donegal,PA,40.11257,-79.38254,geonames
+Douglassville,PA,40.25787,-75.72630,geonames
+Drums,PA,41.01814,-75.99493,geonames
+Du Bois,PA,41.11923,-78.76003,geonames
+Duncannon,PA,40.39814,-77.02303,geonames
+Duncansville,PA,40.42341,-78.43390,geonames
+East Berlin,PA,39.93760,-76.97859,geonames
+East Earl,PA,40.11010,-76.03272,geonames
+East Freedom,PA,40.35757,-78.42974,geonames
+Ebensburg,PA,40.48507,-78.72474,geonames
+Eighty Four,PA,40.18174,-80.13311,geonames
+Elverson,PA,40.15676,-75.83271,geonames
+Emlenton,PA,41.17728,-79.70783,geonames
+Erie,PA,42.12922,-80.08506,geonames
+Etters,PA,40.15259,-76.75025,geonames
+Everett,PA,40.01147,-78.37335,geonames
+Fairless Hills,PA,40.17955,-74.85516,geonames
+Falls Creek,PA,41.14506,-78.80447,geonames
+Fayetteville,PA,39.91120,-77.54999,geonames
+Feasterville Trevose,PA,40.15242,-74.98655,geonames
+Fleetwood,PA,40.45398,-75.81798,geonames
+Gap,PA,39.98732,-76.02051,geonames
+Gettysburg,PA,39.83093,-77.23110,geonames
+Gouldsboro,PA,41.24453,-75.45602,geonames
+Greencastle,PA,39.79037,-77.72777,geonames
+Greentown,PA,41.32176,-75.30546,geonames
+Hamburg,PA,40.55565,-75.98188,geonames
+Harford,PA,41.78230,-75.70158,geonames
+Harrisburg,PA,40.27370,-76.88442,geonames
+Harrisville,PA,41.13673,-80.00922,geonames
+Hazleton,PA,40.95842,-75.97465,geonames
+Hermitage,PA,41.23339,-80.44868,geonames
+Hershey,PA,40.28592,-76.65025,geonames
+Jim Thorpe,PA,40.87592,-75.73241,geonames
+Jonestown,PA,40.41370,-76.47830,geonames
+Kane,PA,41.66284,-78.81114,geonames
+King Of Prussia,PA,40.08927,-75.39602,geonames
+Kutztown,PA,40.51732,-75.77742,geonames
+Lake Ariel,PA,41.45397,-75.38268,geonames
+Lamar,PA,41.01618,-77.53110,geonames
+Lancaster,PA,40.03788,-76.30551,geonames
+Lawrenceville,PA,40.46757,-79.96061,geonames
+Lebanon,PA,40.34093,-76.41135,geonames
+Leesport,PA,40.44704,-75.96632,geonames
+Leola,PA,40.08787,-76.18495,geonames
+Levittown,PA,40.15511,-74.82877,geonames
+Liberty,PA,40.32535,-79.85616,geonames
+Lock Haven,PA,41.13701,-77.44693,geonames
+Loganton,PA,41.03424,-77.30664,geonames
+Loretto,PA,40.50313,-78.63030,geonames
+Manheim,PA,40.16343,-76.39496,geonames
+Marietta,PA,40.05704,-76.55219,geonames
+Mc Kees Rocks,PA,40.46562,-80.06561,nominatim
+Mechanicsburg,PA,40.21426,-77.00859,geonames
+Mercersburg,PA,39.82787,-77.90333,geonames
+Middlebury Center,PA,41.84368,-77.27442,geonames
+Middletown,PA,40.19981,-76.73108,geonames
+Mifflintown,PA,40.56980,-77.39693,geonames
+Mifflinville,PA,41.03231,-76.30799,geonames
+Milesburg,PA,40.94173,-77.78500,geonames
+Mill Hall,PA,41.10729,-77.48443,geonames
+Milroy,PA,40.71396,-77.59055,geonames
+Milton,PA,41.01203,-76.84774,geonames
+Monaca,PA,40.68729,-80.27145,geonames
+Monroeton,PA,41.71258,-76.47466,geonames
+Monroeville,PA,40.42118,-79.78810,geonames
+Morrisville,PA,40.21150,-74.78794,geonames
+Mount Morris,PA,39.73313,-80.06784,geonames
+Mountain Top,PA,41.16953,-75.87742,geonames
+Mountville,PA,40.03926,-76.43080,geonames
+Muncy,PA,41.20564,-76.78552,geonames
+Myerstown,PA,40.37454,-76.30273,geonames
+Nanty Glo,PA,40.47229,-78.83336,geonames
+Natrona Heights,PA,40.62340,-79.72977,geonames
+New Alexandria,PA,40.39868,-79.42198,geonames
+New Cumberland,PA,40.23231,-76.88470,geonames
+New Milford,PA,41.87258,-75.72713,geonames
+New Stanton,PA,40.21924,-79.60948,geonames
+Newburg,PA,40.13731,-77.55471,geonames
+North East,PA,42.21561,-79.83422,geonames
+Orwigsburg,PA,40.65481,-76.10077,geonames
+Perryopolis,PA,40.08702,-79.75060,geonames
+Philadelphia,PA,39.95238,-75.16362,geonames
+Pine Grove,PA,40.54842,-76.38468,geonames
+Pittsburgh,PA,40.44062,-79.99589,geonames
+Pittston,PA,41.32591,-75.78936,geonames
+Plainfield,PA,40.20314,-77.28998,geonames
+Portersville,PA,40.92284,-80.14228,geonames
+Reedsville,PA,40.66396,-77.59583,geonames
+Ronks,PA,40.02621,-76.16857,geonames
+Saint Thomas,PA,39.91759,-77.79777,geonames
+Sayre,PA,41.97896,-76.51550,geonames
+Sharon Hill,PA,39.90650,-75.27157,geonames
+Shippensburg,PA,40.05065,-77.52026,geonames
+Shippenville,PA,41.25034,-79.45949,geonames
+Shoemakersville,PA,40.50093,-75.96993,geonames
+Slippery Rock,PA,41.06395,-80.05645,geonames
+Smithton,PA,40.15396,-79.74115,geonames
+Snow Shoe,PA,41.03089,-77.94945,geonames
+Somerset,PA,40.00841,-79.07808,geonames
+Stockertown,PA,40.75399,-75.26212,geonames
+Strasburg,PA,39.98316,-76.18412,geonames
+Tafton,PA,41.40453,-75.18295,geonames
+Tamaqua,PA,40.79731,-75.96937,geonames
+Towanda,PA,41.76758,-76.44272,geonames
+Troy,PA,40.91506,-78.21640,geonames
+Tunkhannock,PA,41.53869,-75.94659,geonames
+Uniontown,PA,39.90008,-79.71643,geonames
+Verona,PA,40.50646,-79.84310,geonames
+Warren,PA,41.84395,-79.14504,geonames
+Waterfall,PA,40.12758,-78.06278,geonames
+Wayne,PA,40.04400,-75.38769,geonames
+Waynesburg,PA,39.89646,-80.17923,geonames
+White Haven,PA,41.06064,-75.77408,geonames
+Wrightsville,PA,40.02565,-76.52997,geonames
+Wysox,PA,41.77452,-76.39938,geonames
+York,PA,39.96260,-76.72774,geonames
+York Springs,PA,40.00898,-77.11554,geonames
+Johnston,RI,41.82186,-71.50675,geonames
+West Greenwich,RI,41.63700,-71.66004,geonames
+Abbeville,SC,34.17817,-82.37901,geonames
+Aiken,SC,33.56042,-81.71955,geonames
+Anderson,SC,34.50344,-82.65013,geonames
+Aynor,SC,33.99989,-79.19949,geonames
+Batesburg,SC,33.90792,-81.54733,geonames
+Beech Island,SC,33.42736,-81.89095,geonames
+Bennettsville,SC,34.61738,-79.68478,geonames
+Bishopville,SC,34.21821,-80.24841,geonames
+Blacksburg,SC,35.12124,-81.51592,geonames
+Blythewood,SC,34.21432,-80.97398,geonames
+Bowman,SC,33.34877,-80.68287,geonames
+Branchville,SC,33.25127,-80.81565,geonames
+Campobello,SC,35.11567,-82.15011,geonames
+Cayce,SC,33.96571,-81.07398,geonames
+Charleston,SC,32.77632,-79.93275,geonames
+Chesnee,SC,35.14845,-81.86094,geonames
+Clinton,SC,34.47263,-81.88066,geonames
+Columbia,SC,34.00071,-81.03481,geonames
+Conway,SC,33.83600,-79.04781,geonames
+Cowpens,SC,35.01679,-81.80399,geonames
+Darlington,SC,34.29988,-79.87617,geonames
+Dillon,SC,34.41655,-79.37116,geonames
+Duncan,SC,34.93790,-82.14511,geonames
+Elgin,SC,34.67293,-80.71896,geonames
+Enoree,SC,34.65652,-81.96510,geonames
+Fair Play,SC,34.51121,-82.98543,geonames
+Florence,SC,34.19543,-79.76256,geonames
+Fort Mill,SC,35.00737,-80.94508,geonames
+Fountain Inn,SC,34.68901,-82.19567,geonames
+Gaffney,SC,35.07179,-81.64982,geonames
+Gaston,SC,33.81710,-81.10093,geonames
+Georgetown,SC,33.37683,-79.29450,geonames
+Gilbert,SC,33.92431,-81.39371,geonames
+Graniteville,SC,33.56375,-81.80789,geonames
+Greenville,SC,34.85262,-82.39401,geonames
+Greenwood,SC,34.19540,-82.16179,geonames
+Greer,SC,34.93873,-82.22706,geonames
+Hardeeville,SC,32.28714,-81.08067,geonames
+Harleyville,SC,33.21461,-80.44787,geonames
+Hartsville,SC,34.37404,-80.07340,geonames
+Hemingway,SC,33.75378,-79.44756,geonames
+Honea Path,SC,34.44650,-82.39151,geonames
+Inman,SC,35.04706,-82.09011,geonames
+Jamestown,SC,33.28600,-79.69257,geonames
+Johns Island,SC,32.76900,-80.10200,geonames
+Ladson,SC,32.98573,-80.10981,geonames
+Lancaster,SC,34.72043,-80.77090,geonames
+Latta,SC,34.33710,-79.43116,geonames
+Laurens,SC,34.49901,-82.01426,geonames
+Leesville,SC,33.91653,-81.51344,geonames
+Lexington,SC,33.98154,-81.23621,geonames
+Longs,SC,33.93851,-78.73307,geonames
+Loris,SC,34.05628,-78.89030,geonames
+Lugoff,SC,34.22737,-80.68925,geonames
+Manning,SC,33.69516,-80.21091,geonames
+Marion,SC,34.17822,-79.40061,geonames
+Moncks Corner,SC,33.19632,-80.01429,geonames
+Newberry,SC,34.27458,-81.61872,geonames
+North Augusta,SC,33.50180,-81.96512,geonames
+North Charleston,SC,32.85462,-79.97481,geonames
+Orangeburg,SC,33.49182,-80.85565,geonames
+Pageland,SC,34.77321,-80.39173,geonames
+Pelzer,SC,34.64234,-82.45596,geonames
+Piedmont,SC,34.70234,-82.46457,geonames
+Prosperity,SC,34.20931,-81.53316,geonames
+Ravenel,SC,32.76323,-80.25010,geonames
+Richburg,SC,34.71597,-81.01953,geonames
+Rock Hill,SC,34.92487,-81.02508,geonames
+Roebuck,SC,34.87957,-81.96621,geonames
+Round O,SC,32.93712,-80.54094,geonames
+Saint George,SC,33.18600,-80.57565,geonames
+Saint Matthews,SC,33.66488,-80.77787,geonames
+Saint Stephen,SC,33.40433,-79.92174,geonames
+Simpsonville,SC,34.73706,-82.25428,geonames
+Society Hill,SC,34.51266,-79.85090,geonames
+Spartanburg,SC,34.94957,-81.93205,geonames
+Summerton,SC,33.60822,-80.35120,geonames
+Summerville,SC,33.01850,-80.17565,geonames
+Sumter,SC,33.92044,-80.34147,geonames
+Timmonsville,SC,34.13488,-79.93979,geonames
+Townville,SC,34.56371,-82.89848,geonames
+Travelers Rest,SC,34.96762,-82.44345,geonames
+Trenton,SC,33.74402,-81.84067,geonames
+Walterboro,SC,32.90517,-80.66677,geonames
+West Columbia,SC,33.99349,-81.07398,geonames
+Williston,SC,33.40265,-81.42011,geonames
+Winnsboro,SC,34.38070,-81.08648,geonames
+Yemassee,SC,32.69018,-80.85066,geonames
+Aberdeen,SD,45.46470,-98.48648,geonames
+Belle Fourche,SD,44.67137,-103.85215,geonames
+Beresford,SD,43.08054,-96.77366,geonames
+Blunt,SD,44.51220,-99.99207,geonames
+Box Elder,SD,44.11249,-103.06823,geonames
+Brandon,SD,43.59470,-96.57199,geonames
+Brookings,SD,44.31136,-96.79839,geonames
+Burbank,SD,42.74528,-96.82921,geonames
+Chamberlain,SD,43.81083,-99.33066,geonames
+Colman,SD,43.98247,-96.81450,geonames
+Elk Point,SD,42.68333,-96.68365,geonames
+Fort Pierre,SD,44.35359,-100.37374,geonames
+Freeman,SD,43.35249,-97.43729,geonames
+Harrisburg,SD,43.43137,-96.69727,geonames
+Hartford,SD,43.62303,-96.94255,geonames
+Hermosa,SD,43.83971,-103.19102,geonames
+Hot Springs,SD,43.43165,-103.47436,geonames
+Huron,SD,44.36332,-98.21426,geonames
+Kadoka,SD,43.83388,-101.50987,nominatim
+Kimball,SD,43.74667,-98.95843,geonames
+Lennox,SD,43.35415,-96.89200,geonames
+Milbank,SD,45.21913,-96.63562,geonames
+Mitchell,SD,43.70943,-98.02980,geonames
+Murdo,SD,43.88832,-100.71291,geonames
+New Underwood,SD,44.09332,-102.83628,geonames
+North Sioux City,SD,42.52722,-96.48309,geonames
+Piedmont,SD,44.23165,-103.38908,geonames
+Pierre,SD,44.36832,-100.35097,geonames
+Plankinton,SD,43.71555,-98.48509,geonames
+Rapid City,SD,44.08054,-103.23101,geonames
+Selby,SD,45.50638,-100.03207,geonames
+Sioux Falls,SD,43.54369,-96.72796,geonames
+Spencer,SD,43.72748,-97.59312,geonames
+Summit,SD,45.30441,-97.03647,geonames
+Tea,SD,43.44637,-96.83588,geonames
+Vivian,SD,43.92693,-100.29208,geonames
+Volga,SD,44.32358,-96.92645,geonames
+Watertown,SD,44.89941,-97.11507,geonames
+Winfred,SD,43.99720,-97.36229,geonames
+Wolsey,SD,44.40776,-98.47482,geonames
+Yankton,SD,42.87111,-97.39728,geonames
+Antioch,TN,35.78979,-88.97423,geonames
+Ardmore,TN,34.99203,-86.84667,geonames
+Athens,TN,35.44285,-84.59299,geonames
+Baxter,TN,36.15367,-85.64359,geonames
+Bristol,TN,36.59511,-82.18874,geonames
+Bulls Gap,TN,36.25704,-83.08600,geonames
+Cedar Grove,TN,35.64424,-86.62611,geonames
+Charleston,TN,35.28730,-84.75827,geonames
+Chattanooga,TN,35.04563,-85.30968,geonames
+Christiana,TN,35.71007,-86.39944,geonames
+Clarksville,TN,36.52977,-87.35945,geonames
+Cleveland,TN,35.15952,-84.87661,geonames
+Clinton,TN,36.10341,-84.13186,geonames
+Columbia,TN,35.61507,-87.03528,geonames
+Cookeville,TN,36.16284,-85.50164,geonames
+Cornersville,TN,35.36146,-86.83972,geonames
+Cross Plains,TN,36.54866,-86.69611,geonames
+Crossville,TN,35.94896,-85.02690,geonames
+Crump,TN,35.22175,-88.31809,geonames
+Cumberland City,TN,36.39339,-87.63641,geonames
+Dandridge,TN,36.01537,-83.41489,geonames
+Dayton,TN,35.49396,-85.01245,geonames
+Denmark,TN,36.33839,-87.72919,geonames
+Dickson,TN,36.07700,-87.38779,geonames
+Dyersburg,TN,36.03452,-89.38563,geonames
+Fairview,TN,35.98201,-87.12140,geonames
+Fayetteville,TN,35.15203,-86.57055,geonames
+Franklin,TN,35.92506,-86.86889,geonames
+Goodlettsville,TN,36.32311,-86.71333,geonames
+Gordonsville,TN,36.17256,-85.92971,geonames
+Greeneville,TN,36.16316,-82.83099,geonames
+Hartford,TN,35.81676,-83.14321,geonames
+Heiskell,TN,36.08175,-84.05380,geonames
+Hillsboro,TN,35.41258,-85.97026,geonames
+Holladay,TN,35.87062,-88.14587,geonames
+Hurricane Mills,TN,35.97117,-87.78197,geonames
+Jackson,TN,35.61452,-88.81395,geonames
+Jasper,TN,35.07424,-85.62608,geonames
+Joelton,TN,36.31311,-86.86528,geonames
+Kingsport,TN,36.54843,-82.56182,geonames
+Kingston,TN,35.88091,-84.50854,geonames
+Kingston Springs,TN,36.10200,-87.11501,geonames
+Knoxville,TN,35.96064,-83.92074,geonames
+Kodak,TN,35.97453,-83.62684,geonames
+La Vergne,TN,36.01562,-86.58194,geonames
+Lawrenceburg,TN,35.24230,-87.33474,geonames
+Lebanon,TN,36.20811,-86.29110,geonames
+Lenoir City,TN,35.79730,-84.25603,geonames
+Loudon,TN,35.73285,-84.33381,geonames
+Manchester,TN,35.48174,-86.08860,geonames
+Maryville,TN,35.75647,-83.97046,geonames
+Mason,TN,35.41175,-89.53285,geonames
+Mc Donald,TN,35.11341,-84.98273,geonames
+Memphis,TN,35.14953,-90.04898,geonames
+Monteagle,TN,35.24008,-85.83970,geonames
+Morrison,TN,35.60285,-85.91971,geonames
+Morristown,TN,36.21398,-83.29489,geonames
+Mosheim,TN,36.18954,-82.95849,geonames
+Mount Juliet,TN,36.20005,-86.51861,geonames
+Murfreesboro,TN,35.84562,-86.39027,geonames
+Nashville,TN,36.16589,-86.78444,geonames
+Newport,TN,35.96704,-83.18766,geonames
+Niota,TN,35.51341,-84.54521,geonames
+Paris,TN,36.30200,-88.32671,geonames
+Pioneer,TN,36.41758,-84.31410,geonames
+Pleasant View,TN,36.39422,-87.03667,geonames
+Portland,TN,36.58171,-86.51638,geonames
+Pulaski,TN,35.19980,-87.03084,geonames
+Ramer,TN,35.06953,-88.62227,geonames
+Ripley,TN,35.74536,-89.52980,geonames
+Selmer,TN,35.17008,-88.59227,geonames
+Smyrna,TN,35.98284,-86.51860,geonames
+Stanton,TN,35.46230,-89.40202,geonames
+Sweetwater,TN,35.60146,-84.46104,geonames
+Tazewell,TN,36.45425,-83.56935,geonames
+Unicoi,TN,36.19539,-82.34958,geonames
+Union City,TN,36.42423,-89.05701,geonames
+White House,TN,36.47032,-86.65138,geonames
+White Pine,TN,36.10759,-83.28683,geonames
+Wildersville,TN,35.78145,-88.36032,geonames
+Abbott,TX,31.88488,-97.07334,geonames
+Abilene,TX,32.44874,-99.73314,geonames
+Aledo,TX,32.69596,-97.60225,geonames
+Alice,TX,27.75225,-98.06972,geonames
+Alvarado,TX,32.40653,-97.21168,geonames
+Alvord,TX,33.35845,-97.69475,geonames
+Amarillo,TX,35.22200,-101.83130,geonames
+Anahuac,TX,29.77300,-94.68270,geonames
+Andrews,TX,32.31872,-102.54572,geonames
+Anna,TX,33.34900,-96.54860,geonames
+Anthony,TX,31.99927,-106.60555,geonames
+Asherton,TX,28.44193,-99.76033,geonames
+Aspermont,TX,33.13343,-100.22733,geonames
+Aubrey,TX,33.30428,-96.98612,geonames
+Austin,TX,30.26715,-97.74306,geonames
+Azle,TX,32.89513,-97.54586,geonames
+Baird,TX,32.39402,-99.39424,geonames
+Ballinger,TX,31.73821,-99.94731,geonames
+Bangs,TX,31.71710,-99.13255,geonames
+Bastrop,TX,30.11049,-97.31527,geonames
+Beaumont,TX,30.08605,-94.10185,geonames
+Beeville,TX,28.40095,-97.74974,geonames
+Belton,TX,31.05601,-97.46445,geonames
+Benjamin,TX,33.58398,-99.79231,geonames
+Big Lake,TX,31.19154,-101.46039,geonames
+Big Spring,TX,32.25040,-101.47874,geonames
+Blanco,TX,30.09799,-98.42141,geonames
+Bogata,TX,33.47067,-95.21384,geonames
+Borger,TX,35.66782,-101.39739,geonames
+Bowie,TX,33.55900,-97.84865,geonames
+Brady,TX,31.13517,-99.33506,geonames
+Breckenridge,TX,32.75568,-98.90229,geonames
+Brenham,TX,30.16688,-96.39774,geonames
+Bridgeport,TX,33.21012,-97.75476,geonames
+Bronte,TX,31.88737,-100.29176,geonames
+Brownfield,TX,33.18120,-102.27435,geonames
+Brownsville,TX,25.90175,-97.49748,geonames
+Brownwood,TX,31.70932,-98.99116,geonames
+Bryan,TX,30.67436,-96.36996,geonames
+Buda,TX,30.08521,-97.84028,geonames
+Buffalo,TX,31.46379,-96.05802,geonames
+Buna,TX,30.43298,-93.96240,geonames
+Burnet,TX,30.75824,-98.22836,geonames
+Caddo Mills,TX,33.06567,-96.22776,geonames
+Caldwell,TX,30.53132,-96.69303,geonames
+Cameron,TX,30.85325,-96.97693,geonames
+Canadian,TX,35.91282,-100.38208,geonames
+Canton,TX,32.55652,-95.86330,geonames
+Canutillo,TX,31.91149,-106.60027,geonames
+Canyon,TX,34.98033,-101.91880,geonames
+Carrizo Springs,TX,28.52193,-99.86061,geonames
+Carrollton,TX,32.95373,-96.89028,geonames
+Carthage,TX,32.15738,-94.33742,geonames
+Castroville,TX,29.35579,-98.87864,geonames
+Catarina,TX,28.34555,-99.61338,geonames
+Cedar Creek,TX,30.08716,-97.50083,geonames
+Centerville,TX,31.25796,-95.97829,geonames
+Chappell Hill,TX,30.14272,-96.25691,geonames
+Childress,TX,34.42645,-100.20400,geonames
+Chillicothe,TX,34.25647,-99.51676,geonames
+Cisco,TX,32.38819,-98.97923,geonames
+Clarendon,TX,34.93783,-100.88820,geonames
+Claude,TX,35.11172,-101.36322,geonames
+Clifton,TX,31.78238,-97.57669,geonames
+Clint,TX,31.59234,-106.22414,geonames
+Clyde,TX,32.40596,-99.49369,geonames
+Coleman,TX,31.82737,-99.42645,geonames
+Colorado City,TX,32.38817,-100.86456,geonames
+Comanche,TX,31.89737,-98.60366,geonames
+Combes,TX,26.24869,-97.73388,geonames
+Comfort,TX,29.96771,-98.90503,geonames
+Converse,TX,29.51801,-98.31612,geonames
+Corpus Christi,TX,27.80058,-97.39638,geonames
+Corrigan,TX,30.99686,-94.82715,geonames
+Corsicana,TX,32.09543,-96.46887,geonames
+Cotulla,TX,28.43693,-99.23503,geonames
+Crane,TX,31.39736,-102.35014,geonames
+Cross Plains,TX,32.12625,-99.16534,geonames
+Crowell,TX,33.98397,-99.72482,geonames
+Cuero,TX,29.09387,-97.28916,geonames
+Daingerfield,TX,33.03179,-94.72187,geonames
+Dalhart,TX,36.05948,-102.51325,geonames
+Dallas,TX,32.78306,-96.80667,geonames
+De Leon,TX,32.11097,-98.53588,geonames
+Decatur,TX,33.23428,-97.58614,geonames
+Del Rio,TX,29.36273,-100.89676,geonames
+Denison,TX,33.75566,-96.53666,geonames
+Denton,TX,33.21484,-97.13307,geonames
+Denver City,TX,32.96455,-102.82910,geonames
+Devine,TX,29.13996,-98.90531,geonames
+Diboll,TX,31.18713,-94.78104,geonames
+Dilley,TX,28.66748,-99.17059,geonames
+Donna,TX,26.17035,-98.05195,geonames
+Dripping Springs,TX,30.19021,-98.08668,geonames
+Dublin,TX,32.08514,-98.34199,geonames
+Dumas,TX,35.86559,-101.97324,geonames
+Eagle Pass,TX,28.70914,-100.49952,geonames
+Early,TX,31.74210,-98.94561,geonames
+Eastland,TX,32.40152,-98.81756,geonames
+Eden,TX,31.21628,-99.84563,geonames
+Edinburg,TX,26.30174,-98.16334,geonames
+El Paso,TX,31.75872,-106.48693,geonames
+Electra,TX,34.02926,-98.91896,geonames
+Elgin,TX,30.34965,-97.37027,geonames
+Elmendorf,TX,29.25607,-98.33279,geonames
+Encinal,TX,28.04112,-99.35448,geonames
+Ennis,TX,32.32931,-96.62527,geonames
+Fabens,TX,31.50234,-106.15859,geonames
+Fairfield,TX,31.72461,-96.16525,geonames
+Falfurrias,TX,27.22699,-98.14417,geonames
+Flatonia,TX,29.68773,-97.10860,geonames
+Floresville,TX,29.13358,-98.15612,geonames
+Fort Stockton,TX,30.89404,-102.87932,geonames
+Fort Worth,TX,32.72541,-97.32085,geonames
+Franklin,TX,31.02602,-96.48524,geonames
+Freer,TX,27.88280,-98.61779,geonames
+Friona,TX,34.64173,-102.72410,geonames
+Fritch,TX,35.63977,-101.60323,geonames
+Gainesville,TX,33.62594,-97.13335,geonames
+Garland,TX,32.91262,-96.63888,geonames
+Gatesville,TX,31.43516,-97.74391,geonames
+George West,TX,28.33250,-98.11751,geonames
+Georgetown,TX,30.63269,-97.67723,geonames
+Giddings,TX,30.18272,-96.93637,geonames
+Glen Rose,TX,32.23459,-97.75531,geonames
+Godley,TX,32.44903,-97.52669,geonames
+Goldthwaite,TX,31.44989,-98.57088,geonames
+Gonzales,TX,29.50163,-97.45249,geonames
+Gordon,TX,32.54846,-98.36922,geonames
+Granbury,TX,32.44208,-97.79420,geonames
+Grand Prairie,TX,32.74596,-96.99778,geonames
+Haltom City,TX,32.79957,-97.26918,geonames
+Hamilton,TX,31.70377,-98.12392,geonames
+Hamshire,TX,29.86161,-94.31241,geonames
+Hankamer,TX,29.85828,-94.62686,geonames
+Harlingen,TX,26.19063,-97.69610,geonames
+Harrold,TX,34.08065,-99.03230,geonames
+Haskell,TX,33.15760,-99.73370,geonames
+Haslet,TX,32.97485,-97.34780,geonames
+Hawley,TX,32.61206,-99.81426,geonames
+Hearne,TX,30.87852,-96.59303,geonames
+Hebbronville,TX,27.30688,-98.68032,geonames
+Henrietta,TX,33.81732,-98.19532,geonames
+Hereford,TX,34.81521,-102.39932,geonames
+Hermleigh,TX,32.63511,-100.75928,geonames
+Hewitt,TX,31.46239,-97.19584,geonames
+Hidalgo,TX,26.10035,-98.26307,geonames
+Hillsboro,TX,32.01099,-97.13001,geonames
+Hondo,TX,29.34746,-99.14142,geonames
+Hooks,TX,33.46623,-94.28853,geonames
+Horseshoe Bay,TX,30.54429,-98.37394,geonames
+Huntsville,TX,30.72353,-95.55078,geonames
+Hutchins,TX,32.64930,-96.71305,geonames
+Hutto,TX,30.54270,-97.54667,geonames
+Idalou,TX,33.66647,-101.68294,geonames
+Ingleside,TX,27.87780,-97.21166,geonames
+Iowa Park,TX,33.95148,-98.66867,geonames
+Irving,TX,32.81402,-96.94889,geonames
+Italy,TX,32.18404,-96.88472,geonames
+Jacksboro,TX,33.21845,-98.15866,geonames
+Jacksonville,TX,31.96378,-95.27050,geonames
+Jarrell,TX,30.82491,-97.60445,geonames
+Jasper,TX,30.92020,-93.99658,geonames
+Jefferson,TX,32.75736,-94.34519,geonames
+Joaquin,TX,31.96578,-94.05499,geonames
+Jourdanton,TX,28.91803,-98.54641,geonames
+Junction,TX,30.48936,-99.77201,geonames
+Karnes City,TX,28.88498,-97.90084,geonames
+Kemp,TX,32.44264,-96.22998,geonames
+Kermit,TX,31.85763,-103.09267,geonames
+Killeen,TX,31.11712,-97.72780,geonames
+Kingsville,TX,27.51587,-97.85611,geonames
+Kosse,TX,31.30768,-96.63192,geonames
+Kyle,TX,29.98911,-97.87723,geonames
+La Feria,TX,26.15896,-97.82389,geonames
+La Vernia,TX,29.35635,-98.11556,geonames
+La Villa,TX,26.29868,-97.92861,geonames
+Lamesa,TX,32.73760,-101.95099,geonames
+Lampasas,TX,31.06378,-98.18170,geonames
+Laredo,TX,27.50641,-99.50754,geonames
+Leakey,TX,29.72884,-99.76145,geonames
+Lenorah,TX,32.30456,-101.87625,geonames
+Liberty,TX,30.05799,-94.79548,geonames
+Liberty Hill,TX,30.66491,-97.92252,geonames
+Lindale,TX,32.51570,-95.40940,geonames
+Littlefield,TX,33.91731,-102.32490,geonames
+Livingston,TX,30.71103,-94.93299,geonames
+Llano,TX,30.75935,-98.67504,geonames
+Longview,TX,32.50070,-94.74049,geonames
+Lorena,TX,31.38656,-97.21556,geonames
+Lott,TX,31.20351,-97.03666,geonames
+Lubbock,TX,33.57786,-101.85517,geonames
+Lufkin,TX,31.33824,-94.72910,geonames
+Luling,TX,29.68051,-97.64750,geonames
+Lumberton,TX,30.26577,-94.19963,geonames
+Lytle,TX,29.23329,-98.79641,geonames
+Madisonville,TX,30.94991,-95.91162,geonames
+Marble Falls,TX,30.57841,-98.27507,geonames
+Marion,TX,29.57134,-98.14029,geonames
+Marlin,TX,31.30629,-96.89804,geonames
+Marshall,TX,32.54487,-94.36742,geonames
+Mason,TX,30.74879,-99.23061,geonames
+Mathis,TX,28.09446,-97.82805,geonames
+Maxwell,TX,29.88105,-97.79334,geonames
+Mcallen,TX,26.20341,-98.23001,geonames
+Memphis,TX,34.72478,-100.53401,geonames
+Mentone,TX,31.70513,-103.59935,geonames
+Mercedes,TX,26.14980,-97.91361,geonames
+Meridian,TX,31.92321,-97.65669,geonames
+Merkel,TX,32.47068,-100.01287,geonames
+Mesquite,TX,32.76680,-96.59916,geonames
+Mexia,TX,31.67989,-96.48220,geonames
+Midland,TX,31.99735,-102.07791,geonames
+Midlothian,TX,32.48236,-96.99445,geonames
+Milford,TX,32.12460,-96.94528,geonames
+Millsap,TX,32.74819,-98.00921,geonames
+Mineral Wells,TX,32.80846,-98.11282,geonames
+Mission,TX,26.21591,-98.32529,geonames
+Monahans,TX,31.59430,-102.89265,geonames
+Moore,TX,29.05524,-99.01031,geonames
+Morton,TX,33.72510,-102.75938,geonames
+Mount Enterprise,TX,31.91795,-94.68104,geonames
+Mount Pleasant,TX,33.15679,-94.96827,geonames
+Mount Vernon,TX,33.18873,-95.22133,geonames
+Muleshoe,TX,34.22647,-102.72383,geonames
+Nacogdoches,TX,31.60351,-94.65549,geonames
+Natalia,TX,29.18968,-98.86253,geonames
+Navasota,TX,30.38798,-96.08773,geonames
+Nederland,TX,29.97438,-93.99240,geonames
+New Boston,TX,33.45984,-94.41548,geonames
+New Braunfels,TX,29.70300,-98.12445,geonames
+New Deal,TX,33.73731,-101.83656,geonames
+Nixon,TX,29.26746,-97.76444,geonames
+Odem,TX,27.95057,-97.58222,geonames
+Odessa,TX,31.84568,-102.36764,geonames
+Odonnell,TX,32.96371,-101.83265,geonames
+Olmito,TX,26.02174,-97.53415,geonames
+Orange,TX,30.09299,-93.73655,geonames
+Orange Grove,TX,27.95668,-97.93694,geonames
+Orla,TX,31.82513,-103.90881,geonames
+Ozona,TX,30.71017,-101.20067,geonames
+Paige,TX,30.21021,-97.11499,geonames
+Palmer,TX,32.43125,-96.66777,geonames
+Pampa,TX,35.53616,-100.95987,geonames
+Panhandle,TX,35.34560,-101.38044,geonames
+Paris,TX,33.66094,-95.55551,geonames
+Pearsall,TX,28.89219,-99.09503,geonames
+Pecos,TX,31.42291,-103.49323,geonames
+Perryton,TX,36.40003,-100.80265,geonames
+Pflugerville,TX,30.43937,-97.62000,geonames
+Pharr,TX,26.19480,-98.18362,geonames
+Plains,TX,33.18871,-102.82799,geonames
+Plainview,TX,34.18479,-101.70684,geonames
+Pleasanton,TX,28.96719,-98.47863,geonames
+Post,TX,33.19122,-101.37900,geonames
+Prairie Hill,TX,31.65517,-96.78888,geonames
+Premont,TX,27.36059,-98.12362,geonames
+Pyote,TX,31.53486,-103.12627,geonames
+Quanah,TX,34.29785,-99.74037,geonames
+Queen City,TX,33.14874,-94.15019,geonames
+Ranger,TX,32.46985,-98.67895,geonames
+Rankin,TX,31.22265,-101.93791,geonames
+Red Oak,TX,32.51764,-96.80444,geonames
+Refugio,TX,28.30528,-97.27527,geonames
+Rhome,TX,33.05346,-97.47197,geonames
+Rice,TX,32.24376,-96.49860,geonames
+Rio Grande City,TX,26.37979,-98.82030,geonames
+Riviera,TX,27.29865,-97.81500,geonames
+Roanoke,TX,33.00401,-97.22585,geonames
+Roans Prairie,TX,30.58437,-95.94384,geonames
+Robert Lee,TX,31.89237,-100.48482,geonames
+Robstown,TX,27.79030,-97.66888,geonames
+Rockport,TX,28.02077,-97.05601,geonames
+Rockwall,TX,32.93123,-96.45971,geonames
+Ropesville,TX,33.41342,-102.15434,geonames
+Roscoe,TX,32.44595,-100.53872,geonames
+Round Mountain,TX,30.43158,-98.34474,geonames
+Royse City,TX,32.97512,-96.33248,geonames
+Salado,TX,30.94713,-97.53862,geonames
+San Angelo,TX,31.46377,-100.43704,geonames
+San Antonio,TX,29.42412,-98.49363,geonames
+San Augustine,TX,31.52990,-94.10603,geonames
+San Marcos,TX,29.88327,-97.94139,geonames
+Sanger,TX,33.36317,-97.17390,geonames
+Santa Anna,TX,31.74209,-99.32173,geonames
+Santo,TX,32.60319,-98.21532,geonames
+Schertz,TX,29.55217,-98.26973,geonames
+Seagoville,TX,32.63958,-96.53832,geonames
+Seguin,TX,29.56884,-97.96473,geonames
+Seminole,TX,32.71899,-102.64491,geonames
+Seymour,TX,33.59426,-99.26035,geonames
+Shamrock,TX,35.21422,-100.24901,geonames
+Sierra Blanca,TX,31.17457,-105.35718,geonames
+Silverton,TX,34.47423,-101.30461,geonames
+Sinton,TX,28.03668,-97.50916,geonames
+Slaton,TX,33.43731,-101.64349,geonames
+Smyer,TX,33.58426,-102.16323,geonames
+Snyder,TX,32.71789,-100.91762,geonames
+Sonora,TX,30.56685,-100.64343,geonames
+Sour Lake,TX,30.14021,-94.41102,geonames
+Springtown,TX,32.96596,-97.68364,geonames
+Spur,TX,33.47648,-100.85569,geonames
+Stamford,TX,32.94539,-99.80287,geonames
+Stanton,TX,32.12929,-101.78846,geonames
+Stephenville,TX,32.22070,-98.20226,geonames
+Sterling City,TX,31.83625,-100.98483,geonames
+Stockdale,TX,29.23691,-97.96000,geonames
+Stratford,TX,36.33614,-102.07212,geonames
+Sudan,TX,34.06786,-102.52436,geonames
+Sulphur Springs,TX,33.13845,-95.60107,geonames
+Sweetwater,TX,32.47095,-100.40594,geonames
+Teague,TX,31.62711,-96.28386,geonames
+Temple,TX,31.09823,-97.34278,geonames
+Tenaha,TX,31.94378,-94.24409,geonames
+Terrell,TX,32.73596,-96.27526,geonames
+Texarkana,TX,33.42513,-94.04769,geonames
+Texline,TX,36.37781,-103.02410,geonames
+Three Rivers,TX,28.46027,-98.18251,geonames
+Tilden,TX,28.46194,-98.54918,geonames
+Timpson,TX,31.90378,-94.39520,geonames
+Trenton,TX,33.43067,-96.33859,geonames
+Trinity,TX,30.94519,-95.37550,geonames
+Troy,TX,31.20684,-97.30278,geonames
+Tulia,TX,34.53589,-101.75852,geonames
+Tuscola,TX,32.20958,-99.79675,geonames
+Tye,TX,32.45762,-99.87148,geonames
+Uvalde,TX,29.20968,-99.78617,geonames
+Van Horn,TX,31.04029,-104.83073,geonames
+Vega,TX,35.24283,-102.42826,geonames
+Vernon,TX,34.15536,-99.26628,geonames
+Vidor,TX,30.13160,-94.01545,geonames
+Von Ormy,TX,29.28913,-98.64446,geonames
+Waco,TX,31.54933,-97.14667,geonames
+Wall,TX,31.37405,-100.30759,geonames
+Waxahachie,TX,32.38653,-96.84833,geonames
+Weatherford,TX,32.75930,-97.79725,geonames
+Weslaco,TX,26.15952,-97.99084,geonames
+White Deer,TX,35.43532,-101.17294,geonames
+Whitesboro,TX,33.65622,-96.90695,geonames
+Whitney,TX,31.95182,-97.32140,geonames
+Wichita Falls,TX,33.91371,-98.49339,geonames
+Wickett,TX,31.57013,-103.00099,geonames
+Wilmer,TX,32.58902,-96.68527,geonames
+Winfield,TX,33.16734,-95.11188,geonames
+Wink,TX,31.75124,-103.15989,geonames
+Winnie,TX,29.82022,-94.38408,geonames
+Winters,TX,31.95653,-99.96231,geonames
+Wolfforth,TX,33.50592,-102.00906,geonames
+Woodville,TX,30.77520,-94.41548,geonames
+Woodway,TX,31.50600,-97.20501,geonames
+Wylie,TX,33.01512,-96.53888,geonames
+American Fork,UT,40.37690,-111.79576,geonames
+Beaver,UT,38.27691,-112.64105,geonames
+Brigham City,UT,41.51021,-112.01550,geonames
+Castle Dale,UT,39.21219,-111.01961,geonames
+Cedar City,UT,37.67748,-113.06189,geonames
+Clearfield,UT,41.11078,-112.02605,geonames
+Corinne,UT,41.55104,-112.11023,geonames
+Draper,UT,39.54246,-111.64936,geonames
+Fillmore,UT,38.96885,-112.32355,geonames
+Green River,UT,38.99525,-110.16180,geonames
+Gunnison,UT,39.15524,-111.81826,geonames
+Helper,UT,39.68413,-110.85461,geonames
+Logan,UT,41.73131,-111.83491,nominatim
+Magna,UT,40.70911,-112.10161,geonames
+Moab,UT,38.57332,-109.54984,geonames
+Mona,UT,39.81607,-111.85549,geonames
+Monticello,UT,37.87138,-109.34289,geonames
+Myton,UT,40.19440,-110.06182,geonames
+Nephi,UT,39.71023,-111.83632,geonames
+North Salt Lake,UT,40.84856,-111.90688,geonames
+Ogden,UT,41.22300,-111.97383,geonames
+Orem,UT,40.29690,-111.69465,geonames
+Park City,UT,40.64609,-111.49800,nominatim
+Parowan,UT,37.84220,-112.82800,geonames
+Plymouth,UT,41.87548,-112.14412,nominatim
+Richfield,UT,38.77247,-112.08409,geonames
+Riverton,UT,40.52189,-111.93910,geonames
+Roosevelt,UT,40.29940,-109.98876,geonames
+Saint George,UT,37.10415,-113.58412,geonames
+Salina,UT,38.95774,-111.85993,geonames
+Salt Lake City,UT,40.76078,-111.89105,geonames
+Santaquin,UT,39.97551,-111.78521,geonames
+Scipio,UT,39.24496,-112.10410,geonames
+Snowville,UT,41.96541,-112.71034,nominatim
+Springville,UT,40.16523,-111.61075,geonames
+Tooele,UT,40.53078,-112.29828,geonames
+Tremonton,UT,41.71187,-112.16551,geonames
+Vernal,UT,40.45552,-109.52875,geonames
+Washington,UT,37.13054,-113.50829,geonames
+Wellington,UT,39.54247,-110.73543,geonames
+Wellsville,UT,41.63854,-111.93383,geonames
+Wendover,UT,40.73715,-114.03751,geonames
+West Jordan,UT,40.60967,-111.93910,geonames
+Willard,UT,41.40855,-112.03819,nominatim
+Woods Cross,UT,40.87457,-111.90173,nominatim
+Amelia Court House,VA,37.34293,-77.98056,geonames
+Ashland,VA,37.75903,-77.47998,geonames
+Atkins,VA,36.86734,-81.42344,geonames
+Austinville,VA,36.85123,-80.91202,geonames
+Bassett,VA,36.75930,-79.99032,geonames
+Bastian,VA,37.15206,-81.15009,geonames
+Bealeton,VA,38.57179,-77.76388,geonames
+Blairs,VA,36.67986,-79.37308,geonames
+Bland,VA,37.10206,-81.11620,geonames
+Bracey,VA,36.59959,-78.14305,geonames
+Bristol,VA,36.59649,-82.18847,geonames
+Broadway,VA,38.61317,-78.79891,geonames
+Cape Charles,VA,37.27008,-76.01649,geonames
+Chantilly,VA,38.89428,-77.43110,geonames
+Charlottesville,VA,38.02931,-78.47668,geonames
+Chesapeake,VA,36.81904,-76.27494,geonames
+Chester,VA,37.35682,-77.44165,geonames
+Chesterfield,VA,37.37709,-77.50582,geonames
+Christiansburg,VA,37.12985,-80.40894,geonames
+Clear Brook,VA,39.25649,-78.09611,geonames
+Colonial Heights,VA,37.26804,-77.40726,geonames
+Covington,VA,37.79346,-79.99395,geonames
+Cross Junction,VA,39.32038,-78.29334,geonames
+Culpeper,VA,38.47318,-77.99666,geonames
+Danville,VA,36.58597,-79.39502,geonames
+Disputanta,VA,37.12432,-77.22581,geonames
+Doswell,VA,37.86014,-77.46415,geonames
+Drewryville,VA,36.71571,-77.30636,geonames
+Dublin,VA,37.10568,-80.68534,geonames
+Duffield,VA,36.71898,-82.79600,geonames
+Elliston,VA,37.21652,-80.23254,geonames
+Emporia,VA,36.68598,-77.54248,geonames
+Fairfax,VA,38.84622,-77.30637,geonames
+Fancy Gap,VA,36.66596,-80.69229,geonames
+Franklin,VA,36.67765,-76.92246,geonames
+Fredericksburg,VA,38.30318,-77.46054,geonames
+Front Royal,VA,38.91817,-78.19444,geonames
+Glade Spring,VA,36.79122,-81.77123,geonames
+Gladstone,VA,37.54681,-78.84946,geonames
+Gordonsville,VA,38.13736,-78.18778,geonames
+Gum Spring,VA,37.77570,-77.89666,geonames
+Hampton,VA,37.02987,-76.34522,geonames
+Harrisonburg,VA,38.44957,-78.86892,geonames
+Henrico,VA,36.59264,-78.61611,geonames
+Hillsville,VA,36.76263,-80.73479,geonames
+Hopewell,VA,37.30432,-77.28720,geonames
+Keysville,VA,37.04043,-78.48333,geonames
+King George,VA,38.26818,-77.18442,geonames
+Lambsburg,VA,36.58541,-80.76118,geonames
+Lanexa,VA,37.42376,-76.90108,geonames
+Leesburg,VA,39.11566,-77.56360,geonames
+Lexington,VA,37.78402,-79.44282,geonames
+Lorton,VA,38.70428,-77.22776,geonames
+Lynchburg,VA,37.41375,-79.14225,geonames
+Madison Heights,VA,37.43098,-79.12308,geonames
+Manassas,VA,38.75095,-77.47527,geonames
+Martinsville,VA,36.69153,-79.87254,geonames
+Max Meadows,VA,36.97040,-80.94953,geonames
+Meadowview,VA,36.76039,-81.86290,geonames
+Midlothian,VA,37.50598,-77.64916,geonames
+Montvale,VA,37.38458,-79.73115,geonames
+Mount Crawford,VA,38.35707,-78.94086,geonames
+Mount Jackson,VA,38.74595,-78.64224,geonames
+New Church,VA,37.97901,-75.53104,geonames
+Newport News,VA,36.98038,-76.42975,geonames
+Norfolk,VA,36.84681,-76.28522,geonames
+Orange,VA,38.24541,-78.11083,geonames
+Petersburg,VA,37.22793,-77.40193,geonames
+Portsmouth,VA,36.83543,-76.29827,geonames
+Pound,VA,37.12371,-82.60127,geonames
+Powhatan,VA,37.33987,-79.24780,geonames
+Providence Forge,VA,37.44181,-77.04358,geonames
+Quinton,VA,37.53376,-77.12108,geonames
+Raphine,VA,37.93735,-79.23281,geonames
+Richmond,VA,37.55376,-77.46026,geonames
+Ridgeway,VA,36.98931,-79.48253,geonames
+Roanoke,VA,37.27097,-79.94143,geonames
+Rockville,VA,37.72598,-77.67832,geonames
+Rocky Mount,VA,36.99764,-79.89198,geonames
+Rosedale,VA,36.95928,-81.93124,geonames
+Ruckersville,VA,38.23319,-78.36917,geonames
+Rural Retreat,VA,36.89373,-81.27593,geonames
+Rustburg,VA,37.27681,-79.10085,geonames
+Ruther Glen,VA,37.92875,-77.45582,geonames
+Salem,VA,37.29347,-80.05476,geonames
+Sandston,VA,37.52348,-77.31581,geonames
+Skippers,VA,36.61182,-77.54665,geonames
+South Boston,VA,36.69875,-78.90140,geonames
+South Hill,VA,36.72653,-78.12889,geonames
+Springfield,VA,38.78928,-77.18720,geonames
+Staunton,VA,38.14991,-79.07320,geonames
+Sterling,VA,39.00622,-77.42860,geonames
+Stony Creek,VA,36.94793,-77.40081,geonames
+Suffolk,VA,36.72836,-76.58496,geonames
+Toms Brook,VA,38.94650,-78.43917,geonames
+Townsend,VA,37.18459,-75.95826,geonames
+Troutville,VA,37.41819,-79.87476,geonames
+Troy,VA,37.95097,-78.24639,geonames
+Virginia Beach,VA,36.85293,-75.97799,geonames
+Warfield,VA,36.89570,-77.82583,geonames
+Warrenton,VA,38.71345,-77.79527,geonames
+Warsaw,VA,37.95874,-76.75801,geonames
+Waynesboro,VA,38.06847,-78.88947,geonames
+Winchester,VA,39.18566,-78.16333,geonames
+Woodford,VA,38.11319,-77.40887,geonames
+Wytheville,VA,36.94845,-81.08481,geonames
+Alburgh,VT,44.97504,-73.30013,geonames
+Bellows Falls,VT,43.13341,-72.44398,geonames
+Brattleboro,VT,42.85092,-72.55787,geonames
+Derby,VT,44.94782,-72.13288,geonames
+Fair Haven,VT,43.59479,-73.26567,geonames
+Ferrisburgh,VT,44.20561,-73.24623,geonames
+Montpelier,VT,44.26006,-72.57539,geonames
+Rutland,VT,43.61062,-72.97261,geonames
+Saint Albans,VT,44.81088,-73.08319,geonames
+Saint Johnsbury,VT,44.41922,-72.01509,geonames
+Springfield,VT,43.29841,-72.48231,geonames
+Swanton,VT,44.91810,-73.12430,geonames
+Wells River,VT,44.15423,-72.04704,geonames
+Arlington,WA,48.19871,-122.12514,geonames
+Bellingham,WA,48.75955,-122.48822,geonames
+Blaine,WA,48.99372,-122.74712,geonames
+Castle Rock,WA,46.27511,-122.90761,geonames
+Chehalis,WA,46.65997,-122.96343,nominatim
+Ellensburg,WA,46.99651,-120.54785,geonames
+Federal Way,WA,47.31349,-122.33931,nominatim
+Ferndale,WA,48.84650,-122.59101,geonames
+George,WA,47.07902,-119.85588,geonames
+Granger,WA,46.34207,-120.18727,geonames
+Kalama,WA,46.00767,-122.84436,geonames
+Kent,WA,47.38269,-122.22703,nominatim
+Longview,WA,46.13817,-122.93817,geonames
+Marysville,WA,48.05174,-122.17682,nominatim
+Moses Lake,WA,47.13014,-119.27808,geonames
+North Bend,WA,47.49566,-121.78678,geonames
+Olympia,WA,47.04491,-122.90169,geonames
+Omak,WA,48.41099,-119.52755,geonames
+Pasco,WA,46.23958,-119.10057,geonames
+Prosser,WA,46.20676,-119.76916,nominatim
+Ritzville,WA,47.12755,-118.37999,geonames
+Rock Island,WA,47.37707,-120.14395,geonames
+Seattle,WA,47.60621,-122.33207,geonames
+Spokane,WA,47.65719,-117.42351,nominatim
+Sprague,WA,47.30016,-117.97551,geonames
+Sumner,WA,47.20316,-122.24040,geonames
+Sunnyside,WA,46.32374,-120.00865,geonames
+Tacoma,WA,47.25288,-122.44429,geonames
+Thorp,WA,47.06790,-120.67118,geonames
+Toledo,WA,46.44010,-122.84676,nominatim
+Toppenish,WA,46.37735,-120.30867,geonames
+Tumwater,WA,47.00732,-122.90931,geonames
+Wapato,WA,46.44763,-120.42034,geonames
+Wenatchee,WA,47.42346,-120.31035,nominatim
+Yakima,WA,46.60207,-120.50590,geonames
+Abbotsford,WI,44.94636,-90.31597,geonames
+Adams,WI,43.95608,-89.81818,geonames
+Altoona,WI,44.80468,-91.44321,geonames
+Amery,WI,45.30691,-92.36214,geonames
+Antigo,WI,45.14025,-89.15234,geonames
+Appleton,WI,44.26193,-88.41538,geonames
+Arcadia,WI,44.25274,-91.50154,geonames
+Ashland,WI,46.59244,-90.88380,geonames
+Baldwin,WI,44.96663,-92.37436,geonames
+Baraboo,WI,43.47109,-89.74429,geonames
+Barneveld,WI,43.01555,-89.89540,geonames
+Barron,WI,45.40135,-91.84906,geonames
+Bear Creek,WI,44.53137,-88.72649,geonames
+Beaver Dam,WI,43.45777,-88.83733,geonames
+Belgium,WI,43.49972,-87.85037,geonames
+Belleville,WI,42.85972,-89.53818,geonames
+Belmont,WI,42.73611,-90.33429,geonames
+Beloit,WI,42.50835,-89.03178,geonames
+Berlin,WI,43.96804,-88.94345,geonames
+Big Bend,WI,42.88140,-88.20676,geonames
+Black Earth,WI,43.13722,-89.74679,geonames
+Black River Falls,WI,44.29468,-90.85153,geonames
+Blair,WI,44.29440,-91.23516,geonames
+Bloomer,WI,45.10024,-91.48877,geonames
+Bonduel,WI,44.74027,-88.44482,geonames
+Boscobel,WI,43.13443,-90.70540,geonames
+Brillion,WI,44.17721,-88.06427,geonames
+Bristol,WI,42.55891,-88.04925,geonames
+Brodhead,WI,42.61834,-89.37623,geonames
+Brownsville,WI,43.61638,-88.49066,geonames
+Burlington,WI,42.67807,-88.27620,geonames
+Butler,WI,43.10584,-88.06953,geonames
+Cadott,WI,44.94802,-91.15070,geonames
+Cameron,WI,45.40857,-91.74406,geonames
+Camp Douglas,WI,43.92247,-90.27152,geonames
+Cedar Grove,WI,43.56972,-87.82342,geonames
+Chilton,WI,44.02888,-88.16288,geonames
+Chippewa Falls,WI,44.93691,-91.39293,geonames
+Clintonville,WI,44.62053,-88.76232,geonames
+Colgate,WI,43.19306,-88.20676,geonames
+Coloma,WI,44.03553,-89.52151,geonames
+Columbus,WI,43.33805,-89.01539,geonames
+Combined Locks,WI,44.26582,-88.31427,geonames
+Cottage Grove,WI,43.07611,-89.19956,geonames
+Crivitz,WI,45.23248,-88.00761,geonames
+Cumberland,WI,45.53218,-92.01935,geonames
+Curtiss,WI,44.95525,-90.43458,geonames
+Darien,WI,42.60168,-88.70760,geonames
+Darlington,WI,42.68306,-90.11763,geonames
+De Pere,WI,44.44888,-88.06038,geonames
+Denmark,WI,44.34777,-87.82732,geonames
+Dodgeville,WI,42.96027,-90.13012,geonames
+Durand,WI,44.62635,-91.96573,geonames
+East Troy,WI,42.78529,-88.40510,geonames
+Eau Claire,WI,44.81135,-91.49849,geonames
+Edgar,WI,44.92719,-89.96346,geonames
+Edgerton,WI,42.83528,-89.06761,geonames
+Elkhorn,WI,42.67279,-88.54454,geonames
+Endeavor,WI,43.71581,-89.46623,geonames
+Fennimore,WI,42.98360,-90.65540,geonames
+Fond Du Lac,WI,43.77500,-88.43883,geonames
+Fort Atkinson,WI,42.92889,-88.83705,geonames
+Fox Lake,WI,43.56554,-88.90650,geonames
+Francis Creek,WI,44.19944,-87.72148,geonames
+Franksville,WI,42.76002,-87.91341,geonames
+Fremont,WI,44.25970,-88.86483,geonames
+Friendship,WI,43.97053,-89.81679,geonames
+Green Bay,WI,44.51916,-88.01983,geonames
+Hartford,WI,43.31778,-88.37899,geonames
+Hartland,WI,43.10501,-88.34204,geonames
+Hayward,WI,46.01301,-91.48462,geonames
+Hixton,WI,44.38579,-91.01432,geonames
+Holmen,WI,43.96330,-91.25625,geonames
+Horicon,WI,43.45138,-88.63121,geonames
+Hortonville,WI,44.33470,-88.63816,geonames
+Hudson,WI,44.97469,-92.75687,geonames
+Janesville,WI,42.68279,-89.01872,geonames
+Jefferson,WI,43.00556,-88.80733,geonames
+Johnson Creek,WI,43.07611,-88.77427,geonames
+Kaukauna,WI,44.27804,-88.27205,geonames
+Kenosha,WI,42.58474,-87.82119,geonames
+Kewaskum,WI,43.52083,-88.22899,geonames
+Kieler,WI,42.58139,-90.60263,geonames
+La Crosse,WI,43.80136,-91.23958,geonames
+Ladysmith,WI,45.46302,-91.10404,geonames
+Lake Mills,WI,43.08139,-88.91177,geonames
+Larsen,WI,44.19165,-88.62400,geonames
+Lena,WI,44.95110,-88.04677,geonames
+Little Chute,WI,44.27999,-88.31844,geonames
+Lomira,WI,43.59138,-88.44371,geonames
+Luxemburg,WI,44.53861,-87.70398,geonames
+Lyndon Station,WI,43.71220,-89.89957,geonames
+Madison,WI,43.07305,-89.40123,geonames
+Manitowoc,WI,44.08861,-87.65758,geonames
+Maribel,WI,44.27638,-87.80731,geonames
+Marinette,WI,45.09998,-87.63066,geonames
+Marshall,WI,43.16833,-89.06678,geonames
+Marshfield,WI,44.66885,-90.17180,geonames
+Mauston,WI,43.79719,-90.07735,geonames
+Medford,WI,45.13858,-90.34014,geonames
+Menasha,WI,44.20221,-88.44650,geonames
+Menomonie,WI,44.87552,-91.91934,geonames
+Merrill,WI,45.18052,-89.68346,geonames
+Middleton,WI,43.09722,-89.50429,geonames
+Milton,WI,42.77556,-88.94400,geonames
+Milwaukee,WI,43.03890,-87.90647,geonames
+Mondovi,WI,44.56774,-91.67099,geonames
+Monroe,WI,42.60112,-89.63845,geonames
+Mount Horeb,WI,43.00861,-89.73846,geonames
+Mukwonago,WI,42.86668,-88.33343,geonames
+Necedah,WI,44.02608,-90.07402,geonames
+Neenah,WI,44.18582,-88.46261,geonames
+Neillsville,WI,44.55996,-90.59625,geonames
+New Berlin,WI,42.97640,-88.10842,geonames
+New Holstein,WI,43.94999,-88.08426,geonames
+New Lisbon,WI,43.87914,-90.16541,geonames
+New London,WI,44.39276,-88.73983,geonames
+New Richmond,WI,45.12302,-92.53659,geonames
+Oak Creek,WI,42.88585,-87.86314,geonames
+Oakdale,WI,43.95969,-90.38180,geonames
+Omro,WI,44.03943,-88.74428,geonames
+Onalaska,WI,43.88441,-91.23514,geonames
+Oostburg,WI,43.62277,-87.79453,geonames
+Osceola,WI,45.32052,-92.70493,geonames
+Oshkosh,WI,44.02471,-88.54261,geonames
+Osseo,WI,44.57218,-91.22738,geonames
+Park Falls,WI,45.93440,-90.44155,geonames
+Peshtigo,WI,45.05443,-87.74927,geonames
+Pewaukee,WI,43.08057,-88.26120,geonames
+Phillips,WI,45.69663,-90.40043,geonames
+Plainfield,WI,44.21386,-89.49234,geonames
+Platteville,WI,42.73416,-90.47846,geonames
+Plover,WI,44.45636,-89.54401,geonames
+Plymouth,WI,43.74861,-87.97704,geonames
+Portage,WI,43.53915,-89.46262,geonames
+Poynette,WI,43.39026,-89.40290,geonames
+Prairie Du Chien,WI,43.05165,-91.14124,geonames
+Prairie Du Sac,WI,43.28693,-89.72401,geonames
+Prentice,WI,45.54607,-90.28654,geonames
+Pulaski,WI,44.67222,-88.24260,geonames
+Redgranite,WI,44.04192,-89.09845,geonames
+Reedsburg,WI,43.53248,-90.00263,geonames
+Rhinelander,WI,45.63662,-89.41208,geonames
+Rice Lake,WI,45.50607,-91.73823,geonames
+Richfield,WI,43.25612,-88.19398,geonames
+Richland Center,WI,43.33471,-90.38679,geonames
+Ripon,WI,43.84220,-88.83594,geonames
+River Falls,WI,44.86136,-92.62381,geonames
+Roberts,WI,44.98386,-92.55603,geonames
+Saint Croix Falls,WI,45.40996,-92.63965,geonames
+Saukville,WI,43.38167,-87.94065,geonames
+Schofield,WI,44.90969,-89.60457,geonames
+Seymour,WI,44.51499,-88.33038,geonames
+Sheboygan,WI,43.75083,-87.71453,geonames
+Sheboygan Falls,WI,43.73197,-87.82213,geonames
+Shullsburg,WI,42.57334,-90.23096,geonames
+Somerset,WI,45.12441,-92.67354,geonames
+Sparta,WI,43.94413,-90.81291,geonames
+Spencer,WI,44.75774,-90.29680,geonames
+Spooner,WI,45.82245,-91.88934,geonames
+Stanley,WI,44.95997,-90.93708,geonames
+Stevens Point,WI,44.52358,-89.57456,geonames
+Sturgeon Bay,WI,44.83416,-87.37704,geonames
+Sturtevant,WI,42.69807,-87.89452,geonames
+Suamico,WI,44.63194,-88.03927,geonames
+Superior,WI,46.72077,-92.10408,geonames
+Sussex,WI,43.13390,-88.22204,geonames
+Thorp,WI,44.96108,-90.79986,geonames
+Tomah,WI,43.97858,-90.50402,geonames
+Trego,WI,45.89967,-91.82101,geonames
+Turtle Lake,WI,45.39440,-92.14241,geonames
+Two Rivers,WI,44.15388,-87.56925,geonames
+Verona,WI,42.99083,-89.53318,geonames
+Viroqua,WI,43.55692,-90.88874,geonames
+Watertown,WI,43.19472,-88.72899,geonames
+Waukesha,WI,43.01168,-88.23148,geonames
+Waupaca,WI,44.35803,-89.08595,geonames
+Waupun,WI,43.63332,-88.72955,geonames
+Wausau,WI,44.95914,-89.63012,geonames
+West Bend,WI,43.42528,-88.18343,geonames
+West Salem,WI,43.89913,-91.08125,geonames
+Whitewater,WI,42.83362,-88.73233,geonames
+Wilson,WI,44.95358,-92.17352,geonames
+Windsor,WI,43.21833,-89.34151,geonames
+Winneconne,WI,44.11082,-88.71261,geonames
+Wisconsin Dells,WI,43.62748,-89.77096,geonames
+Wisconsin Rapids,WI,44.38358,-89.81735,geonames
+Wittenberg,WI,44.82720,-89.16956,geonames
+Wonewoc,WI,43.65275,-90.22346,geonames
+Woodruff,WI,45.89634,-89.69904,geonames
+Beckley,WV,37.77817,-81.18816,geonames
+Bruceton Mills,WV,39.65869,-79.64116,geonames
+Buckhannon,WV,38.99399,-80.23203,geonames
+Charleston,WV,38.34982,-81.63262,geonames
+Chester,WV,40.61312,-80.56285,geonames
+Elkins,WV,38.92594,-79.84673,geonames
+Ellenboro,WV,39.26452,-81.05622,geonames
+Fairmont,WV,39.48508,-80.14258,geonames
+Falling Waters,WV,39.55926,-77.89083,geonames
+Gassaway,WV,38.67315,-80.77482,geonames
+Huntington,WV,38.41925,-82.44515,geonames
+Hurricane,WV,38.43259,-82.02014,geonames
+Inwood,WV,39.35788,-78.04000,geonames
+Ivydale,WV,38.53565,-81.03483,geonames
+Jane Lew,WV,39.10982,-80.40676,geonames
+Kearneysville,WV,39.38816,-77.88555,geonames
+Martinsburg,WV,39.45621,-77.96389,geonames
+Mineral Wells,WV,39.17800,-81.51207,geonames
+Moorefield,WV,39.06233,-78.96947,geonames
+Morgantown,WV,39.62953,-79.95590,geonames
+Mount Nebo,WV,38.20011,-80.85121,geonames
+New Martinsville,WV,39.64452,-80.85760,geonames
+Nitro,WV,38.41481,-81.84402,geonames
+Parkersburg,WV,39.26674,-81.56151,geonames
+Richwood,WV,38.22484,-80.53314,geonames
+Ripley,WV,38.81870,-81.71069,geonames
+Sutton,WV,38.66454,-80.70982,geonames
+Teays,WV,38.44176,-81.95291,geonames
+Valley Grove,WV,40.08757,-80.57035,geonames
+West Union,WV,39.29647,-80.77705,geonames
+Alpine,WY,43.16353,-111.01802,geonames
+Buffalo,WY,44.34831,-106.69894,geonames
+Burns,WY,41.19276,-104.35912,geonames
+Casper,WY,42.85012,-106.32514,nominatim
+Cheyenne,WY,41.13998,-104.82025,nominatim
+Cokeville,WY,42.08244,-110.95519,geonames
+Douglas,WY,42.75957,-105.38262,nominatim
+Evanston,WY,41.26828,-110.96324,geonames
+Evansville,WY,42.85997,-106.26836,geonames
+Fort Bridger,WY,41.31683,-110.38496,nominatim
+Gillette,WY,44.29109,-105.50222,geonames
+Green River,WY,41.52858,-109.46625,geonames
+Laramie,WY,41.31164,-105.59179,nominatim
+Little America,WY,41.54357,-109.85903,geonames
+Lovell,WY,44.83745,-108.38956,geonames
+Lusk,WY,42.76247,-104.45217,nominatim
+Lyman,WY,41.32737,-110.29283,nominatim
+Midwest,WY,43.41136,-106.28002,geonames
+Mills,WY,42.84193,-106.36794,nominatim
+Moorcroft,WY,44.26331,-104.95025,nominatim
+Newcastle,WY,43.85470,-104.20494,geonames
+Pine Bluffs,WY,41.17968,-104.06678,nominatim
+Rawlins,WY,41.79079,-107.23918,nominatim
+Riverton,WY,43.02472,-108.38073,nominatim
+Rock Springs,WY,41.58606,-109.21945,nominatim
+Sheridan,WY,44.79719,-106.95618,geonames
+Sinclair,WY,41.77918,-107.11625,nominatim
+Thayne,WY,42.92076,-111.00216,geonames
+Thermopolis,WY,43.64607,-108.21204,geonames
+Torrington,WY,42.06246,-104.18439,geonames
+Wamsutter,WY,41.67293,-107.97922,nominatim
+Wheatland,WY,42.05407,-104.95295,geonames
+Worland,WY,44.01690,-107.95537,geonames
+Wright,WY,43.75124,-105.49201,geonames
